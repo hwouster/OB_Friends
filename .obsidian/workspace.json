@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "ab89317ba2ffbbab",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c6e7552e8f60bc1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c47eb7c5163c7f57",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "episodes/s01e03.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "s01e03"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "839aeff712a34400",
+    "type": "split",
+    "children": [
+      {
+        "id": "17410b961b7d555a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70e47f4dffa1f95f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "22a4e2177decc898",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4d4cccef3f03aa24",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c060e2cfb53a93df",
+    "type": "split",
+    "children": [
+      {
+        "id": "a48c36799fdda825",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c89e9e674ef7e89",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "episodes/s01e01.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "s01e01 的反向链接列表"
+            }
+          },
+          {
+            "id": "9e8a17eca99e3e17",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "episodes/s01e01.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "s01e01 的出链列表"
+            }
+          },
+          {
+            "id": "7957e41c33910aed",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4303669f865dd0ff",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "faa4ed78441501fa",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "episodes/s01e01.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "s01e01 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-to-anki-plugin:Obsidian_to_Anki - Scan Vault": false
+    }
+  },
+  "active": "c47eb7c5163c7f57",
+  "lastOpenFiles": [
+    "episodes/s01e02.md",
+    "episodes/s01e01.md",
+    "episodes/s01e03.md",
+    "raw/transcripts/s01e03.md",
+    "raw/transcripts/s01e02.md",
+    "queries/debug-addnote-console.js.v5",
+    "queries/debug-addnote-console.js.v4",
+    "queries/debug-addnote-console.js.v3",
+    "queries/debug-addnote-console.js.v1",
+    "queries/notetype-table-troubleshooting.md",
+    "queries/anki-note-type-final-guide.md",
+    "queries/debug-addnote-console.js",
+    "queries/integration-checklist.md",
+    "queries/ankiweb-sync-warning.md",
+    "queries/anki-note-type-install-guide.md",
+    "queries/note-type-table-guide.md",
+    "queries/manual-plugin-install-guide.md",
+    "Template/Episode.md",
+    "raw/transcripts/s01e01.md",
+    "SCHEMA.md",
+    "patterns/greetings.md",
+    "index.md",
+    "entities/characters/chandler.md",
+    "concepts/slangs.md",
+    "concepts/phrasal-verbs.md",
+    "concepts/hedges.md",
+    "concepts/fillers.md",
+    "concepts/discourse-markers.md",
+    "concepts/cultural-references.md",
+    "concepts/contractions.md",
+    "欢迎.md",
+    "Template",
+    "queries",
+    "patterns",
+    "concepts",
+    "entities/characters"
+  ]
+}

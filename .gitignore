@@ -1,0 +1,18 @@
+# Obsidian plugin cache
+.obsidian/plugins/obsidian-to-anki-plugin/data.json
+.obsidian/plugins/*/data.json
+
+# AnkiWeb sync artifacts
+*.bak
+*.bak_*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tina debug scripts
+queries/debug-addnote-console.js
+queries/debug-*.js
+
+# Optional: 不上传 Tina 自己加的笔记
+# my-notes/
