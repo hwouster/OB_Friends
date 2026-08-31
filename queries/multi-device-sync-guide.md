@@ -1,7 +1,12 @@
 # 多设备 GitHub Vault 同步指南
 
-> 让任何电脑上的 Hermes Agent 都能透过 GitHub 同步 Friends vault
-> 适用：languageteacher profile 的 Tina / 任何其他 Hermes Agent
+> **📌 这份是早期版本。完整版请看 [[agent-onboarding-sop]]**
+> 包含 vault clone + Obsidian + Anki + Note Type + 每集 SOP + 排错
+>
+> 本份仅保留作为 SSH / git config 速查。
+
+让任何电脑上的 Hermes Agent 都能透过 GitHub 同步 Friends vault
+适用：languageteacher profile 的 Tina / 任何其他 Hermes Agent
 
 ---
 
