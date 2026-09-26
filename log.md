@@ -497,3 +497,10 @@ var p = app.plugins.plugins["obsidian-to-anki-plugin"];
 1. 打开 Obsidian, 看 episodes/s01e03.md
 2. 点 ribbon Anki 图示 → Scan vault
 3. 这次应该会产生 15 张新卡 (tagged Friends::S01E03)
+
+## [2026-09-26] process | S01E04 - The One With George Stephanopoulos
+- 抓取 `season/0104.html` → `raw/transcripts/s01e04.md`（SHA256: `bc0d2af0...`）
+- 寫 `episodes/s01e04.md`：劇情摘要 + 5 場景 + 15 張 Anki 卡片
+- 難度分布：A1=3, A2=7, B1=4, B2=1
+- 重點卡片：omnipotent / the glass is half empty / consummate / pitch / whaddya say
+- 更新 index.md：S01 進度 3→4 (16%)

@@ -1,10 +1,10 @@
 # Friends Wiki Index
 
 > 全集清单与速查。每集一行 summary。
-> Last updated: 2026-07-02 | Total pages: 28 | Episodes: 3/236 processed
+> Last updated: 2026-09-26 | Total pages: 28 | Episodes: 4/236 processed
 >
 > **架构完成度：** SCHEMA ✓ | index ✓ | log ✓ | 6 角色 ✓ | 7 concepts ✓ | 5 patterns ✓ | Template ✓ | integration-checklist ✓ | manual-plugin-install-guide ✓ | note-type-table-guide ✓ | anki-note-type-install-guide ✓ | anki-note-type-final-guide ✓ | ankiweb-sync-warning ✓ | notetype-table-troubleshooting ✓ | debug-addnote-console.js ✓
-> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
+> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | **S01E04 ✓** | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
 
 ## 🎯 学习重点
 - **日常寒暄**（Daily Greetings / Small Talk）
@@ -13,7 +13,7 @@
 ## 📊 处理进度
 | 季数 | 总集数 | 已处理 | 进度 |
 |------|--------|--------|------|
-| S01  | 24     | **3**   | 12%  |
+| S01  | 24     | **4**   | 16%  |
 | S02  | 24     | 0      | 0%   |
 | S03  | 25     | 0      | 0%   |
 | S04  | 24     | 0      | 0%   |
