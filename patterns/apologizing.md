@@ -1,7 +1,7 @@
 ---
 title: Apologizing & Making Amends（道歉与弥补）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: pattern
 tags: [apologize, politeness, intermediate]
 ---
@@ -82,8 +82,80 @@ How can I make it up to you? (弥补)
 
 每集视情境抽 0-1 张，重点是「小事道歉的轻松用语」。
 
-## 出现集数（待累积）
-- （待累积）
+## 📊 S01E01–E06 實測道歉台詞（2026-10-22 從真實台詞整理）
+
+### A. 三種重量
+
+| 重量 | 英文 | 集 | 實際台詞 | 說話人 |
+|------|------|----|----------|--------|
+| **輕** | "Sorry." / "'scuse me." | [[s01e05]] | *"Oh, 'scuse me. I was kinda using that machine."* | [[rachel]] |
+| **輕** | "Sorry." (單字帶語助) | [[s01e04]] | *"Sorry, sorry... Uh-oh."* | [[ross]] |
+| **中** | "I'm sorry, but..." | [[s01e02]] | *"Look, I'm sorry, guys, I just don't wanna give them any more ammunition than they already have."* | [[monica]] |
+| **中** | "I'm sorry too" | [[s01e03]] | *"Yeah, I'm sorry too. But, I gotta tell you, I am a little relieved."* | [[alan]] |
+| **重** | "I'm so sorry" | [[s01e05]] | *"Oh, my god, Joey, for all we know this guy could be horribly..."* | [[monica]]（預告式道歉） |
+| **重** | "Sorry. .." (停頓後說) | [[s01e03]] | *"Sorry. ..Y'know, those stupid soda people gave me seven thousand dollars for the thumb."* | [[phoebe]] |
+
+### B. 不道歉的「假道歉」 ★（本 vault 精華）
+
+這是英文裡最有趣的一類 —— 說了 "sorry" 但完全不是在道歉：
+
+| 集 | 實際台詞 | 說話人 | 真正意思 |
+|----|----------|--------|----------|
+| [[s01e02]] | *"She's already fluffed that pillow... Monica, you know, you've already fluffed that- (Monica glares at her.) -but, it's fine!"* | [[phoebe]] | **踩一腳後補救** |
+| [[s01e05]] | *"Well, maybe I am a little."* （接 *"I'm not proud of this."*） | [[joey]] | **承認但不完全道歉** |
+| [[s01e06]] | *"Based on this play? ...Based on this play!"* | [[phoebe]] | **用重複代替反駁** |
+| [[s01e06]] | *"I'm sorry, but..."* 後立刻接 *"He's in the bathroom. I don't think you wanna go in there!"* | [[monica]] | **警告而非道歉** |
+| [[s01e06]] | *"I'm sorry, but..."* 後立刻接 *"He's in the bathroom. I don't think you wanna go in there!"* | [[monica]] | **警告而非道歉** |
+| [[s01e07]] | *"Sorry, it's not."* | [[jill]] | ★ **輕到極致的道歉**（只為口香糖不是無糖） |
+| [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **說完錯話後用自問代替道歉** |
+| [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **說完錯話後用自問代替道歉** |
+| [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] | ★★ **「Look, I'm sorry...」+ 結巴** = 事後補來的尷尬道歉 |
+| [[s01e08]] | *"Sorry. ..Y'know..."* 類型：Mrs. Geller: *"Me? I'm fine, fine."* | [[mrs-geller]] | ★ **先否認再補一句**：聲明自己沒事才怪 |
+
+### C. 拒絕 / 婉拒時的軟化
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e03]] | *"Yeah, well, I had a great time with you.. I just can't stand your friends."* | [[alan]] | **先誇再拒** = 拒絕的完整模板 |
+| [[s01e05]] | *"Eww, I don't wanna do that."* | [[phoebe]] | **I don't wanna = 拒絕的最低姿態** |
+| [[s01e01]] | *"Okay, look, this is probably for the best, y'know? Independence."* | [[monica]] | **用「為你好」框架迴避道歉** |
+| [[s01e01]] | *"Okay, look, this is probably for the best, y'know? Independence."* | [[monica]] | **用「為你好」框架迴避道歉** |
+| [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **用自我質問代替道歉**（WTF 讓自己不用說 sorry） |
+
+### D. 接受道歉 / 不接受
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e05]] | *"I warned you..."* | [[monica]] | **預警式拒絕接受** |
+| [[s01e06]] | *"No, I don't think this was your shot. I mean, I don't even think you just get one shot."* | [[phoebe]] | **不接受安慰，重新定義前提** |
+
+### 🔑 從六集提煉的道歉／拒絕公式
+
+1. **最自然的輕道歉**：`Oh, 'scuse me.` —— 美式口語的 default
+2. **拒絕的完整模板**：`I had a great time with you.. I just can't stand your friends.` —— 先誇再拒
+3. **假道歉（踩一腳後補救）**：先說出事實，被瞪後立刻 `but, it's fine!`
+4. **預警式道歉**：`I warned you...` —— 對方犯的錯，你事先講過
+5. **不接受安慰**：`I don't even think you just get one shot.` —— 重新定義前提
+5. **不接受安慰**：`I don't even think you just get one shot.` —— 重新定義前提
+6. **用自問代替道歉**：`Oh, then no thanks. What the hell was that?` —— 把尷尬轉成自我吐槽（[[s01e07]]）
+6. **用自問代替道歉**：`Oh, then no thanks. What the hell was that?` —— 把尷尬轉成自我吐槽（[[s01e07]]）
+7. **第三人稱自嘲**：`Good, Shelley. I'm just gonna go flush myself down the toilet now.` —— 用第三人稱把尷尬推遠（[[s01e08]]）
+8. **邊退邊道別**：`Okay, goodbye...` —— 尷尬退場的最小單位（[[s01e08]]）
+
+## 出现集数
+- [[s01e01]] — Monica 用「為你好」框架避免道歉；Monica 讲 Paul 的谎言
+- [[s01e02]] — Phoebe 的「but it's fine!」假道歉；Monica「I just don't wanna give them ammunition」
+- [[s01e03]] — Phoebe「Sorry. ..」；Alan「I'm sorry too. But... I am a little relieved.」
+- [[s01e04]] — Ross「Sorry, sorry... Uh-oh.」連續道歉
+- [[s01e05]] — Rachel「'scuse me」；Joey「Well, maybe I am a little.」；Monica「I warned you...」
+- [[s01e06]] — Monica「He's in the bathroom. I don't think you wanna go in there!」；Phoebe 拒绝安慰 Joey
+
+## 相关连结
+- [[hedges]] — 道歉的 hedge 版本（I'm sorta sorry）
+- [[patterns/disagreeing]] — 拒绝别人时先加 sorry
+- [[phoebe]] — 「but it's fine!」的发明人
+- [[alan]] — 先夸再拒的模板提供者
+- [[s01e03]] — 本 vault 最多「真的道歉」的集数
 
 ## 相关连结
 - [[hedges]] — 道歉时的 hedge

@@ -1,7 +1,7 @@
 ---
 title: Phrasal Verbs（片语动词）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: concept
 tags: [phrasal-verb, intermediate, must-know]
 ---
@@ -56,11 +56,63 @@ tags: [phrasal-verb, intermediate, must-know]
 
 每集抽 3 张 phrasal verb 卡，**优先选职场、日常常用**的。
 
-## 出现集数（待累积）
-- [[s01e01]] — "go out with"、"walk out on"、"figure out"、"calm down"
-- （其他）
+## 📊 S01E01–E06 實測片語動詞（2026-10-22 掃描）
+
+> ⚠️ **重要觀察：S01E01–E06 的片語動詞密度其實不高。** 逐集掃描後，總計出現 2 次以上的只有少數幾個。Friends 的口語主力是 **contractions（58 次 gonna / 57 次 y'know）** 和 **fillers（122 次 uh）**，而不是片語動詞。
+
+| 片語動詞 | 中文 | 出處實例 |
+|----------|------|----------|
+| **hold on** | 等等／打斷 | [[s01e05]] Chandler: *"Oh. Well, **hold on** camper, are you sure you've thought this thing through?"* / Ross: *"No suds? Excuse me, **hold on** a second."* |
+| **fan out** | 攤開、散開（東西） | [[s01e06]] Chandler: *"Thank God you didn't try to **fan out** the magazines. I mean, she'll scratch your eyes right out."* |
+| **pick up** | 拿、學會、搭訕 | [[s01e05]] Ross: *"So what're you saying here? I should shave again, **pick up** some wine, what?"* |
+| **act too much with it** | 這部分演太多／演過頭 | [[s01e06]] Joey: *"Yeah, they said I **acted too much with it**."* |
+| **come over / come by** | 過來、來坐 | [[s01e02]]、[[s01e03]] — 邀請移動時的高頻用法 |
+| **check on** | 打電話確認（某人安全） | [[s01e07]] Phoebe: *"Can I borrow the phone? I want to call my apartment and **check on** my grandma."* — 日常關懷的高頻用法 |
+| **look for** | 尋找 | [[s01e07]] Rachel: *"Here, kitty-kitty. Here kitty-kitty. Where did you go, little kitty-kitty-kitty?"* → Phoebe: *"I looked all over the building and I couldn't find the kitty anywhere."* |
+| **shut up** | 閉嘴／別吵 | [[s01e07]] Ross: *"Blah blah blah, blah blah blah... blah blaaaaaah...."* → *"Shut up!"* — 朋友間打斷的固定用法 |
+| **get in** | 進入、爬進 | [[s01e08]] Ross 鑽進 Nana 的衣櫃：*"All I need to do is reach over and put it in my mouth"* 前的動作 → 掉落 → *"Here's my retainer!"* — 家具用語 |
+| **look at** | 看 | [[s01e08]] Ross：*"I have shown you everything we have."* — 挑選遺體衣物時；也在 Central Perk 看舊照片 |
+| **grow up** | 長大 | [[s01e08]] Ross：*"Yes, yes, fine, that is my penis. Can we be grown-ups now?"* — 用「長大」來要求對方停止逗弄 |
+
+### 逐集真實例句
+
+**[[s01e01]]** — Pilot（片語動詞最集中的一集）
+- "go out with" — Rachel 逃婚後跟每個人說話時反覆出現
+- "walk out on" — 描述逃婚行為
+- "figure out"、"calm down" — 朋友間的建議用語
+
+**[[s01e05]]** — hold on ×2 / pick up
+- Ross: *"No suds? Excuse me, hold on a second. That's my friend's machine."*
+- Chandler: *"Well, hold on camper, are you sure you've thought this thing through?"* ← hold on camper 是 Chandler 專屬口頭禪
+
+**[[s01e06]]** — fan out / act too much
+
+**[[s01e07]]** — check on / look for / shut up
+
+**[[s01e08]]** — get in / look at / grow up
+- **本集片語動詞密度再次極低**（get in ×1、look at ×2、think about ×1、grow up ×1）— 這已是連續第三集確認：**Friends 的口語主力是 contractions 與 fillers，不是片語動詞**
+- Ross: *"I have shown you everything we have. Unless you want your mother to spend eternity in a lemon yellow pant-suit, go with the burgundy."* ← 這句長台詞裡**一個片語動詞都沒有**，全靠複合句 + 省略結構撐起喜劇感
+- ⚠️ **結論已穩固**：片語動詞在這個 vault 的 8 集裡總共只出現 20 餘次，而 gonna 66 次、y'know 66 次。**學片語動詞的優先度應該低於學縮寫和填充詞。**
+- Phoebe: *"I want to call my apartment and check on my grandma."* ← **check on = 確認某人平安**，比 "call" 更表達關懷意圖
+- Rachel: *"I looked all over the building and I couldn't find the kitty anywhere."* ← look for + all over = 到處找
+- ⚠️ **本集片語動詞密度低**（僅 get in ×2、look at ×5、come back ×2、check on / look for / shut up 各 1）— 再次印證「Friends 的口語主力是 contractions 與 fillers，不是片語動詞」這個結論
+- Chandler: *"Thank God you didn't try to fan out the magazines."* ← fan out 在日常語境裡指「不用攤開（保持整齊）」
+- Joey: *"Yeah, they said I acted too much with it."* ← 導演批評演員的職場用語
+
+## 出现集数
+- [[s01e01]] — go out with、walk out on、figure out、calm down（本 vault 片語動詞最密集的集）
+- [[s01e02]] — come over / come by
+- [[s01e03]] — hold on ×1、come over
+- [[s01e04]] — hold on ×2
+- [[s01e05]] — hold on ×2、pick up
+- [[s01e06]] — fan out、act too much with it
+- [[s01e07]] — check on、look for、shut up（本集密度再次偏低）
+- [[s01e08]] — get in、look at、grow up（**連續第三集偏低**，片語動詞非 Friends 口語主力）
 
 ## 相关连结
 - [[patterns/workplace]] — 职场片语动词特别多
 - [[patterns/greetings]] — 见面片语
 - [[slangs]] — 两者常混淆
+- [[contractions]] — 片語動詞少，縮寫才是 Friends 口语主力
+- [[chandler]] — "hold on camper" 的发明人
+- [[s01e01]] — 本 vault 片語動詞密度最高的一集

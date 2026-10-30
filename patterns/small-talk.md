@@ -1,7 +1,7 @@
 ---
 title: Small Talk（闲聊）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: pattern
 tags: [small-talk, social, beginner-friendly, top-pick]
 ---
@@ -99,8 +99,100 @@ tags: [small-talk, social, beginner-friendly, top-pick]
 
 每集视情境抽 0-1 张，重点是「跨集可用」的小短语。
 
-## 出现集数（待累积）
-- （待累积）
+## 📊 S01E01–E06 實測閒聊台詞（2026-10-22 從真實台詞整理）
+
+> 本 vault 的實測數據（見 [[fillers]]）：**uh 122 次 / you know 40 次 / like 41 次** — 閒聊的主引擎就是這些填充詞。
+
+### A. 開啟閒聊的「安全話題」
+
+| 集 | 實際台詞 | 說話人 | 話題類型 |
+|----|----------|--------|----------|
+| [[s01e01]] | *"Hey Pheebs, you wanna help?"* | [[joey]] | ★ 招呼 + 立刻給一個小請求 |
+| [[s01e01]] | *"What?..... What, you wanna spell it out with noodles?"* | [[monica]] | ★ 反問代替否定 |
+| [[s01e02]] | *"So, got any advice? Y'know, as someone who's recently been- dumped?"* | [[rachel]] | ★ **自我揭露是最安全的开场** |
+| [[s01e03]] | *"Hey Pheebs, you gonna have the rest of that Pop-Tart?"* | [[ross]] | 食物 |
+| [[s01e04]] | *"So c'mon, you guys, tell me all the dirt!"* | [[rachel]] | ★ **dirt = 八卦的标准词** |
+| [[s01e05]] | *"Hello! Were we at the same table?"* | [[monica]] | 似曾相识 |
+| [[s01e06]] | *"Oh, I wanna see! Lemme see! Lemme see!"* | [[phoebe]] | 看手相（她的招牌话题） |
+| [[s01e06]] | *"Oh, I wanna see! Lemme see! Lemme see!"* | [[phoebe]] | 看手相（她的招牌话题） |
+| [[s01e07]] | *"Everybody? Shh, shhh. Uhhh... Central Perk is proud to present the music of Miss Phoebe Buffay."* | [[rachel]] | ★ **主持式開場：用噓聲 + 停頓控場** |
+| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳型開場 |
+| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳型開場 |
+| [[s01e08]] | *"Hey gorgeous, how's it going?"* | [[shelley]] | ★★ **稱讚 + 寒暄的雙合一開場** |
+| [[s01e08]] | *"Well, this is fascinating. So, uh, what is it about me?"* | [[chandler]] | ★★ **用「這真有意思」開啟一個自我相關的話題** |
+
+### B. 維持對話的填充與追問
+
+| 集 | 實際台詞 | 說話人 | 功能 |
+|----|----------|--------|------|
+| [[s01e05]] | *"Well, you may wanna rethink the dirty underwear. This is basically the..."* | [[chandler]] | ★ 用「well, you may wanna」软化建议 |
+| [[s01e03]] | *"Who-who wants fair? Y'know, I just want things back."* | [[ross]] | ★ 结巴 = 情绪掩饰 |
+| [[s01e02]] | *"I mean, didn't you think you were just gonna meet somone, fall in love- and that'd be it?"* | [[rachel]] | ★ **反问维持对话方向** |
+| [[s01e01]] | *"Well actually thanks, but I think I'm just gonna hang out here tonight."* | [[rachel]] | ★ 用 kinda 软化「我改主意了」 |
+| [[s01e01]] | *"Well actually thanks, but I think I'm just gonna hang out here tonight."* | [[rachel]] | ★ 用 kinda 软化「我改主意了」 |
+| [[s01e07]] | *"Would you like to call somebody?"* | [[jill]] | ★★ **「提議式關懷」：不追問，給一個具體可執行的出口** |
+| [[s01e07]] | *"Would you like some gum?"* | [[jill]] | ★ 用小物件把對話繼續下去 |
+| [[s01e07]] | *"Yeah, about 300 guys I went to high school with."* | [[chandler]] | ★ **用誇張迴避尷尬提問** |
+| [[s01e07]] | *"Yeah, about 300 guys I went to high school with."* | [[chandler]] | ★ **用誇張迴避尷尬提問** |
+| [[s01e08]] | *"So how's it going there in Financial Services?"* | [[chandler]] | ★★ **用「那邊」指定對方的工作範圍** — 問得很具體又不越界 |
+| [[s01e08]] | *"What is it about me?"* | [[chandler]] | ★ **直接問「我給人的印象是什麼」** — 屬於自我揭露型話題 |
+| [[s01e08]] | *"Oh, you know what I loved? Her Sweet 'n' Los."* | [[ross]] | ★ **用具體的舊物引出懷念話題** |
+
+### C. 结束闲聊的收束 ★
+
+| 集 | 實際台詞 | 說話人 | 功能 |
+|----|----------|--------|------|
+| [[s01e06]] | *"Good night."* / *"Night."* | 全员 | ★ 最简短道别（朋友间） |
+| [[s01e02]] | *"All right, you guys, I kinda gotta clean up now."* | [[rachel]] | ★ kinda 软化「我要走了」 |
+| [[s01e01]] | *"I just gotta go ah, go ah..."* | [[monica]] | ★ 不想走但要走的拖延 |
+| [[s01e03]] | *"I'll call you tomorrow."* | [[monica]] | 留一个再见的钩子 |
+| [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] | ★ 顺口一提（结尾时不突兀地转换话题） |
+| [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] | ★ 顺口一提（结尾时不突兀地转换话题） |
+| [[s01e07]] | *"See ya."* | [[jill]] | ★ 最隨意的一次性道別 |
+| [[s01e07]] | *"That better?"* | [[jill]] | ★ **幫完忙後用一句輕問句收尾**（比 Are you OK 更不尷尬） |
+| [[s01e07]] | *"That better?"* | [[jill]] | ★ **幫完忙後用一句輕問句收尾**（比 Are you OK 更不尷尬） |
+| [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] | ★ **事後補道歉的開場**（Look, 是軟化詞） |
+| [[s01e08]] | *"Good, Shelley. I'm just gonna go flush myself down the toilet now..."* | [[shelley]] | ★★ **用第三人稱自稱結束尷尬對話**（最有效的解脫法） |
+
+### D. Phoebe 专属：看手相开场 ★
+
+Phoebe 的看手相是全剧最稳定的闲聊仪式（她每次都用「(reading Monica's palm)」引入话题）：
+
+| 集 | 實際台詞 | 說話人 |
+|----|----------|--------|
+| [[s01e06]] | *"(reading Monica's palm) No, 'cause this line is passion, and this is... just a line."* | [[phoebe]] |
+| [[s01e06]] | *"Y'think?"*（回应 Monica 的感情判断） | [[chandler]] |
+| [[s01e04]] | *"Oh, I wanna see! Lemme see!"* | [[phoebe]] |
+
+### 🔑 從六集提煉的閒聊公式
+
+1. **自我揭露开场**：`Y'know, as someone who's recently been- dumped?` —— 最安全的开场方式
+2. **八卦标准词**：`tell me all the dirt!` —— 拉人聊天最好用
+3. **反问维持方向**：`Didn't you think you were just gonna meet somone, fall in love- and that'd be it?`
+4. **拖延道别**：`I just gotta go ah, go ah...` —— 不想走
+5. **顺口一提（结尾转向）**：`you-you gonna leave your shoes out here?` —— 用小问题收尾话题
+6. **仪式化开场**：（看手相 / 递东西 / 提到某个共同朋友）—— 固定动作比开场白更自然
+6. **仪式化开场**：（看手相 / 递东西 / 提到某个共同朋友）—— 固定动作比开场白更自然
+7. **提議式關懷**：`Would you like to call somebody?` —— 對方尷尬時，給選項而非追問（[[s01e07]]，[[jill]] 的招牌）
+8. **誇張迴避**：`about 300 guys I went to high school with` —— 不想承認自己孤立時的應對（[[s01e07]]）
+8. **誇張迴避**：`about 300 guys I went to high school with` —— 不想承認自己孤立時的應對（[[s01e07]]）
+9. **第三人稱自稱**：`Good, Shelley. I'm just gonna go...` —— 把主詞抽離句子來化解尷尬（[[s01e08]]）
+10. **用舊物引出懷念**：`Oh, you know what I loved? Her Sweet 'n' Los.` —— 具體物件比抽象抒情好聊（[[s01e08]]）
+
+## 出现集数
+- [[s01e01]] — Monica 家裡的集体闲聊、食物话题、I just gotta go ah, go ah
+- [[s01e02]] — Rachel 的 advice 请求、Rachel 问 Chandler 的感情观
+- [[s01e03]] — Pop-Tart 开场、Ross 的结巴、Monica 的反问
+- [[s01e04]] — **tell me all the dirt**、闺密们的八卦、Phoebe 看手相
+- [[s01e05]] — **大婶的 No suds, no save**、洗衣场的规则闲聊、Janice 的囉嗦
+- [[s01e06]] — Chandler 的感情困扰（全场最热闹）、Phoebe 看手相、**Good night / Night**
+
+## 相关连结
+- [[fillers]] — 闲聊的填充引擎（uh 122 次）
+- [[greetings]] — 闲聊的开场与收尾
+- [[phoebe]] — 看手相是她的招牌闲聊仪式
+- [[janice]] — 囉嗦是她的反向版本
+- [[rachel]] — 自我揭露开场与 tell me all the dirt 的使用者
 
 ## 相关连结
 - [[patterns/greetings]] — 寒暄的基础

@@ -1,7 +1,7 @@
 ---
 title: Discourse Markers（语用标记）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: concept
 tags: [discourse-marker, advanced, conversation-flow]
 ---
@@ -72,11 +72,72 @@ tags: [discourse-marker, advanced, conversation-flow]
 
 每集抽 1-2 张 discourse marker 卡，重点是「使用情境」而非单纯背定义。
 
-## 出现集数（待累积）
-- [[s01e01]] — 全员都有
-- （其他）
+## 📊 S01E01–E06 實測語用標記頻率（2026-10-22 掃描）
+
+| 標記 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
+|------|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| **Well,** | 10 | 17 | 15 | 15 | 17 | 15 | 11 | 10 | **110** |
+| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | **49** |
+| **C'mon** | 5 | 1 | 1 | 8 | 0 | 11 | 0 | 1 | **27** |
+| **Look,** | 7 | 3 | 3 | 8 | 2 | 1 | 0 | 1 | **25** |
+| **So,** | 3 | 7 | 0 | 2 | 6 | 4 | 3 | 5 | **30** |
+| **All right** | 5 | 2 | 2 | 0 | 9 | 0 | 0 | 1 | **19** |
+| **Anyway(,)** | 7 | 8 | 0 | 1 | 6 | 0 | 0 | 0 | **22** |
+| **Listen,** | 2 | 1 | 1 | 2 | 1 | 3 | 0 | 2 | **12** |
+| **Okay, so** | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | **3** |
+| **Actually,** | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | **5** |
+| **By the way** | 0 | 0 | 0 | 1 | 1 | 0 | 1 | 1 | **4** |
+| **Here's the thing** | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | **2** |
+
+**Well, 是全劇最高頻的 discourse marker（89 次，六集每集都有 10+）** — 它的功能不是「開場」，而是**保留態度的軟化詞**：不同意之前先 Well、尷尬時先 Well、解釋前先 Well。
+
+### 逐集真實例句
+
+**[[s01e05]]** — Well 17 次 / All right 9 次 / Here's the thing
+- Chandler: *"Well, you may wanna rethink the dirty underwear. This is basically the..."*
+- Chandler: *"Well, I'm gonna get another espresso. Can I get you another latte?"*
+- Chandler: *"Well, hold on camper, are you sure you've thought this thing through?"*
+- Chandler: *"Here's the thing, Janice. You know, I mean, it's like we're different."* ← **Here's the thing 是分手開場白**
+- Ross: *"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-"* ← 先 hedge 再用學術詞逃開
+
+**[[s01e06]]** — C'mon 11 次（催促型 marker 密度最高）/ I mean 10 次
+- Chandler: *"Oh, that would be Monica. Hey, listen, I wanna borrow a coupla things, Aurora spent the night..."*
+- Joey: *"Uh, listen, I just wanna thank you for this great opportunity."*
+- Chandler: *"Yes, yes I did, but what I didn't say was what I was about to say, what I wanted to say was, uh... would you like to go out with me sometime?"* ← 連串 marker 掩飾緊張
+
+**[[s01e04]]** — Look 8 次 / C'mon 8 次
+
+**[[s01e07]]** — Well 11 次（唯一的高頻 marker）
+
+**[[s01e08]]** — Well 10 次 / So 5 次 / Listen 2 次
+- Chandler: *"Well, don't we look nice all dressed up?...It's stuff like that, isn't it?"* ← **反問句收尾的 discourse marker**
+- Mrs. Geller: *"Well, that doesn't mean she can't look nice!"*（挑選遺體衣物時）
+- Mr. Geller: *"C'mon, you'll make a day of it!"*（C'mon 恢復；用來鼓勵家人）
+- Chandler: *"Listen, heh, I dunno what Shelley told you about me, but, uh... I'm not."* ← **Listen + 自我糾結**，開啟重大告白前的標準緩衝
+- Phoebe: *"Well, I never call me."* → Chandler: *"Oh, then no thanks. What the hell was that?"*
+- Joey: *"Well, Chandler's old roomate was Jewish, and these are the only candles we have, so... Happy Chanukah, everyone."*
+- **本集 C'mon / Look / Listen 全部為 0** — 這是七集裡第一次出現「催促型 marker 歸零」，因為本集沒有任何人在催任何事（所有人都被困住了）
+- 全員催 Chandler 打電話時的集數，Look, 和 C'mon, 密度激增
+
+**[[s01e02]]** — Well 17 次 / Anyway 8 次
+- 六集裡 Well 密度與 [[s01e05]] 並列最高
+
+## 出现集数
+- [[s01e01]] — Well 10、Look 7、Anyway 7
+- [[s01e02]] — Well 17、Anyway 8、So 7
+- [[s01e03]] — Well 15、I mean 9
+- [[s01e04]] — Well 15、Look 8、C'mon 8
+- [[s01e05]] — Well 17、All right 9、Here's the thing
+- [[s01e06]] — Well 15、C'mon 11、I mean 10
+- [[s01e07]] — Well 11（**C'mon / Look / Listen 全為 0**，本集無催促情節）
+- [[s01e08]] — Well 10、So 5、Listen 2、C'mon 1（marker 全面恢復）
 
 ## 相关连结
+- [[fillers]] — I mean / C'mon 同時也是 filler
+- [[hedges]] — Well, 本身就是 hedge
+- [[contractions]] — C'mon 是縮寫型 marker
+- [[chandler]] — Here's the thing / Well 的重度使用者
+- [[patterns/disagreeing]] — Well, 是委婉反對的起手式
 - [[fillers]] — 跟 filler 概念重叠
 - [[hedges]] — 模糊化用语
 - [[patterns/workplace]] — 商务英文必备

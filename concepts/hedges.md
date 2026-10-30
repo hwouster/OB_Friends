@@ -1,7 +1,7 @@
 ---
 title: Hedges（模糊化用语）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: concept
 tags: [hedge, politeness, intermediate]
 ---
@@ -64,10 +64,76 @@ tags: [hedge, politeness, intermediate]
 
 每集视情境抽 1 张，重点是「把直接句换成 hedge 版本」的练习。
 
-## 出现集数（待累积）
-- （待累积）
+## 📊 S01E01–E06 實測模糊語頻率（2026-10-22 掃描）
+
+| 模糊語 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
+|--------|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| **maybe** | 8 | 0 | 2 | 2 | 4 | 2 | 1 | 7 | **26** |
+| **kinda** | 6 | 4 | 1 | 2 | 4 | 0 | 1 | 1 | **19** |
+| **a little** | 4 | 3 | 6 | 1 | 2 | 1 | 2 | 1 | **20** |
+| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | **12** |
+| **probably** | 4 | 1 | 1 | 1 | 0 | 0 | 2 | 1 | **10** |
+| **I guess** | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | **4** |
+| **I dunno** | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 6 | **9** |
+| **I suppose** | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | **2** |
+| **I think** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | **7** |
+
+### 逐集例句 — 把直接句換成 hedge 版本
+
+> ⚠️ 每組的**第一句（直排）是示意用的改寫版本**，用來對比第二句的原文（粗體標示者才是真實台詞）。
+
+**[[s01e05]]**
+- 直接版本：`I was using that machine.`（示意）
+  **hedge →** Rachel: *"Oh, 'scuse me. I was **kinda** using that machine."*
+- 直接版本：`You're not using it now.`（示意）
+  **hedge →** 大嬸: *"Yeah, well, now you're **kinda** not."* ← 對方的 hedge 回擊
+- 直接版本：`This is an amazing cake.`（示意）
+  **hedge →** Ross: *"Oh, yeah, last week you had a wonderful, nutty, chocolatey **kind of a** cakey..."* ← kind of a + 形容詞堆疊是英文口語的「模糊化絕招」
+- 直接版本：`Maybe we should rent a car.`（示意）
+  **hedge →** Chandler: *"It's great. **Maybe** tomorrow we can rent a car and run over some..."*
+- 直接版本：`I'm not proud of this.`（示意）
+  **hedge →** Joey: *"All right, look, I'm not proud of this, ok? Well, **maybe** I am **a little**."* ← maybe 進 a little 進 hedge，這是本集 hedge 最密的一場
+
+**[[s01e06]]**
+- 直接版本：`You think I'm not organized?`（示意）
+
+**[[s01e07]]**
+- 直接版本：`You're kind of a thing.`（示意）
+
+**[[s01e08]]**
+- 直接版本：`I don't want to talk about Nana.`（示意）
+  **hedge →** Mrs. Geller: *"...No. I think some things are better left unsaid."* ← **用「有些事不說比較好」代替直接拒絕**，是本集最漂亮的一次 hedge
+- 直接版本：`You're gay.`（示意）
+  **hedge →** Shelley: *"I dunno, uh... you just have a-a-"* ← 連「quality」都說不出口，最極致的 hedge
+- 直接版本：`Brian is too good for you.`（示意）
+  **hedge →** Shelley: *"Well, I think Brian's a little out of your league."* ← **a little + I think 雙重弱化**，把傷人話說得客氣
+- 直接版本：`I want to be cremated.`（示意）
+  **hedge →** Mr. Geller: *"I wanna be buried at sea, it looks like fun."* ← 用「it looks like fun」把請求包裝成玩樂
+  **hedge →** Ross: *"Rachel and I... we're kind of a thing."* ← 「a thing」本身就是關係名詞的最大 hedge（比 girlfriend 模糊十倍）
+- 直接版本：`I don't know who he is.`（示意）
+  **hedge →** Rachel: *"Oh... Italy, I think."* ← 「I think」是最輕的「我也不確定」
+- 直接版本：`I'll take the gum.`（示意）
+  **hedge →** Chandler: *"You know, on second thought, gum would be perfection."* ← **用誇張修飾（perfection）取代直接接受** — 這是 hedge 的變體：語氣更強但更不直接
+  **hedge →** Rachel: *"I dunno.. I-I thought it looked better there. And I- and also, it's an extra seat..."* ← I dunno 是「我不知道」的弱化版
+- 直接 → *"I imagine he'd be okay with you."*
+  **hedge →** Aurora: *"I **imagine** he'd be okay with you because really, he's okay with Ethan."*
+- 直接 → *"We're mainly sexual."*
+  **hedge →** Aurora: *"I **suppose** mainly sexual."* ← I suppose 把露骨內容包裝成推測，是本集最漂亮的一次 hedge
+
+## 出现集数
+- [[s01e01]] — maybe 8、kinda 6、probably 4
+- [[s01e02]] — kinda 4、a little 3
+- [[s01e03]] — a little 6（本集最高）
+- [[s01e04]] — kinda 2、kind of 2、probably 1
+- [[s01e05]] — kinda 4、maybe 4、a little 2、I suppose 1
+- [[s01e06]] — I suppose 1、I dunno 1、a little 1
+- [[s01e07]] — kind of 4、a little 2、probably 2、kinda 1（**「a thing」是全 vault 最成功的關係 hedge**）
+- [[s01e08]] — **maybe 7 / I dunno 6 / I think 7**（八集 hedge 密度最高：悲傷 + 拒絕的雙重場合）
 
 ## 相关连结
 - [[fillers]] — 模糊用法很多是 filler
 - [[discourse-markers]] — 「well」也算 hedge
-- [[patterns/workplace]] — 职场 hedge 必备
+- [[patterns/workplace]] — hedge 在職場（面試、拒絕、提案）是核心技巧
+- [[patterns/disagreeing]] — 委婉反對必備
+- [[rachel]] — I dunno 是她的口頭習慣
+- [[s01e06]] — I suppose mainly sexual 的說話人 Aurora 在本集（配角，依 SCHEMA 不建獨立角色頁）— 职场 hedge 必备

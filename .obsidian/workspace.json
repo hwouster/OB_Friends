@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "episodes/s01e03.md",
+                "file": "episodes/s01e07.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "s01e03"
+              "title": "s01e07"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -186,41 +188,41 @@
   },
   "active": "c47eb7c5163c7f57",
   "lastOpenFiles": [
-    "episodes/s01e02.md",
-    "episodes/s01e01.md",
-    "raw/transcripts/s01e01.md",
-    "concepts/fillers.md",
-    "concepts/discourse-markers.md",
-    "concepts/cultural-references.md",
-    "concepts/contractions.md",
-    "Template/Episode.md",
-    "episodes/s01e03.md",
-    "raw/transcripts/s01e03.md",
-    "raw/transcripts/s01e02.md",
-    "queries/debug-addnote-console.js.v5",
-    "queries/debug-addnote-console.js.v4",
-    "queries/debug-addnote-console.js.v3",
-    "queries/debug-addnote-console.js.v1",
-    "queries/notetype-table-troubleshooting.md",
-    "queries/anki-note-type-final-guide.md",
-    "queries/debug-addnote-console.js",
-    "queries/integration-checklist.md",
-    "queries/ankiweb-sync-warning.md",
-    "queries/anki-note-type-install-guide.md",
-    "queries/note-type-table-guide.md",
-    "queries/manual-plugin-install-guide.md",
-    "SCHEMA.md",
-    "patterns/greetings.md",
-    "index.md",
-    "entities/characters/chandler.md",
-    "concepts/slangs.md",
     "concepts/phrasal-verbs.md",
+    "entities/characters/mr-heckles.md",
+    "entities/characters/aunt-lillian.md",
+    "entities/characters/mr-geller.md",
+    "entities/characters/mrs-geller.md",
+    "entities/characters/lowell.md",
+    "entities/characters/shelley.md",
+    "episodes/s01e08.md",
+    "raw/transcripts/s01e08.md",
+    "entities/characters/paolo.md",
+    "entities/characters/jill.md",
+    "episodes/s01e07.md",
+    "scripts/verify_episode_cards.py",
+    "raw/transcripts/s01e07.md",
     "concepts/hedges.md",
-    "欢迎.md",
-    "Template",
-    "queries",
-    "patterns",
-    "concepts",
-    "entities/characters"
+    "scripts/pick_quotes.py",
+    "scripts/extract_characters.py",
+    "scripts/clean_transcript.py",
+    "scripts/verify_wikilinks.py",
+    "scripts/verify_quotes.py",
+    "scripts",
+    "concepts/slangs.md",
+    "patterns/disagreeing.md",
+    "patterns/apologizing.md",
+    "entities/characters/aurora.md",
+    "entities/characters/the-director.md",
+    "entities/characters/ross.md",
+    "entities/characters/minor-characters.md",
+    "entities/characters/alan.md",
+    "entities/characters/laundromat-woman.md",
+    "entities/characters/bob.md",
+    "entities/characters/angela.md",
+    "entities/characters/janice.md",
+    "episodes/s01e06.md.bak-20261022",
+    "raw/transcripts/s01e06.html",
+    "raw/transcripts/s01e05.html"
   ]
 }

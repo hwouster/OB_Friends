@@ -95,6 +95,40 @@ difficulty: A2-B1
 - 当 episode 页更新 → 在 log.md 记一笔
 - 当 schema 规则改变 → 更新本档，并在 log.md 注明
 
+### ⚠️ 每集交付标准（2026-10-22 确立）
+
+**写完 episode 页和 15 张卡不算完成。** 每处理一集，必须同时更新以下 4 处：
+
+| # | 交付物 | 位置 | 最低内容 |
+|---|--------|------|----------|
+| 1 | 集分析页 + 15 张卡 | `episodes/sNNeeNN.md` | 按 pattern 分配；**不得写 `<!--ID: ...-->`** |
+| 2 | **概念回填** | 全部 7 个 `concepts/*.md` | 该集加入频率表 + 一条真实例句 |
+| 3 | **角色回填** | 6 主角页各加一行 | 主线 / 代表台词 / 口语特色；新配角 ≥4 行建独立页 |
+| 4 | **模式回填** | 相关 1–3 个 `patterns/*.md` | 按子分类的真实台词 + 新的句型公式 |
+
+**概念/模式页只更新该集真正涉及的**（蛋糕集不必给 phrasal-verbs 填 filler），但**六位主角每集都要有一行**，哪怕只是「背景角色，8 行」—— 那个数字本身就是真实数据。
+
+### 交付前必跑的三项验证
+
+```bash
+# 1. 卡片结构（新集不加 --allow-ids；已同步的集才加）
+python3 scripts/verify_episode_cards.py episodes/sNNeeNN.md
+
+# 2. 台词逐字比对 —— 必做。LLM 会改写、合并、甚至凭空编造台词
+python3 scripts/verify_quotes.py --glob "concepts/*.md,entities/characters/*.md,patterns/*.md"
+
+# 3. wikilinks 死链检查
+python3 scripts/verify_wikilinks.py
+```
+
+**⚠️ 必须检查 exit code，不能只看输出尾端**（2026-10-27 教训）：
+验证脚本的失败摘要印在开头，成功横幅印在结尾 —— 只看 `tail` 只会看到「通过」那几行。
+```bash
+python3 scripts/verify_episode_cards.py episodes/s01e08.md; echo "EXIT=$?"
+```
+
+**教训（2026-10-22）：** 回填 S01E01-E06 时，217 条引用中有 5 条不精确，其中一句原文根本不存在。肉眼无法分辨，必须用脚本比对。跨行台词要用 6-word 滑动窗口匹配，因为 transcript 会把一句话拆成多行，还会在中间插入舞台指示。
+
 ## Tag Taxonomy
 
 **集相关：**
@@ -130,6 +164,8 @@ difficulty: A2-B1
 ## Page Thresholds
 - **集页**：每集必建（236 集）
 - **角色**：6 位主角必建实体页
+- **配角页**：台詞 **≥4 行**者建独立页（2026-10-22 希恩哥指定，取代旧规则）
+- **次要配角索引**：台詞 <4 行者统一记入 `entities/characters/minor-characters.md`（含「All」群戏台词分析）
 - **概念**：当某口语现象在 **≥3 集** 出现时建独立页
 - **模式**：当某情境在 **≥3 集** 出现时建独立页
 - **query**：累积到 10+ 集有价值整理时建

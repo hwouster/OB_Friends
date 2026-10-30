@@ -1,7 +1,7 @@
 ---
 title: Ross Geller
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: character
 tags: [character, male, scientist, divorced]
 sources: [raw/transcripts/s01e01.md]
@@ -36,15 +36,55 @@ sources: [raw/transcripts/s01e01.md]
 - S03E15 — "We were on a break!"（高情绪英语）
 - S10E17 — 最后告白 Rachel
 
-## 出现集数（待累积）
-- [[s01e01]] — Carol 离开他、mortified Hi、介绍 Rachel
-- [[s01e02]]
-- （其他）
+## 📊 S01E01–E06 逐集紀錄（2026-10-22 從真實台詞整理）
+
+> 台詞行數：**E01:38 / E02:63 / E03:33 / E04:40 / E05:40 / E06:22 / E07:53 / E08:48**（共 337 行）
+> **E02 有 63 行，是他的最高紀錄**（那一集他被洗腦去探測器檢，全靠他講）；**E06 只有 22 行**（主線不在他身上）。
+
+### 逐集主線與代表台詞
+
+| 集 | 主線 | 代表台詞 | 口語特色 |
+|----|------|----------|----------|
+| [[s01e01]] | 被老婆 Carol 離開、追問 Rachel 的消息 | *"I don't want to be single, okay? I just... I just wanna be married again!"*<br>*"You know what the scariest part is? What if there's only one woman for everybody, y'know? I mean what if you get one woman- and that's it?"*<br>*"I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth and tied it around my neck..."* | **誇張身體比喻（小腸被拉出喉嚨）** 是他的招牌；他用學者式推理（what if there's only one woman）逃避感情 |
+| [[s01e02]] | 前妻懷孕、去探測器檢 | *"Marsha, these are cave people. Okay? They have issues like 'Gee, that glacier's getting kinda close.' See?"*<br>*"I have no idea. No matter what I do, though, I'm still gonna be a father."*<br>*"So, um- so how's this, uh, how's this gonna work? Y'know, with us? Y'know, when, like, important decisions have to be made?"* | **學術比喻（cave people / glacier）**；結尾三連 "Y'know" = 焦慮時的填充 |
+| [[s01e03]] | 擔心被拋棄、抽菸爭議 | *"Hold on a second, alright? Just think about what you went through the last time you quit."*<br>*"Who-who wants fair? Y'know, I just want things back. Y'know, the way they were."*<br>*"What? Wh- hello? The Millners' farm in Connecticut? The Millners, they had this unbelievable farm..."* | **結巴（Who-who / Wh- hello?）表現恐慌**；Millners' farm 是他的長篇懷舊 |
+| [[s01e04]] | 打了通電話給 George Stephanopoulos、等待結果 | *"It's okay, y'know, you just nodded off again."*<br>*"Oh my God, oh- is today the twentieth, October..."*<br>*"Get him! GET HIM! Get him! Get- YESSS!"* | **全大寫重複（GET HIM!）= 激動到失控**；他在講電話時會重複很多細節 |
+| [[s01e05]] | 在洗衣場「巧遇」Rachel | *"Oh, you uh, you wanna hear a freaky coincidence? Guess who's doing laundry..."*<br>*"No suds? Excuse me, hold on a second. (to woman) That's my friend's machine."*<br>*"Yes, I do have a laundry room in my building, um, but there's a.... rat problem. Apparently they're attracted to the dryer sheets... they're comin' out all fluffy."* | **結巴（you uh, you wanna）= 現場編藉口**；他的 "y'know" 密度極高 |
+| [[s01e06]] | 幫 Chandler 分析感情、安慰 Joey | *"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-"*<br>*"Yeah, I mean... I think when it's your shot, y'know, you-you know it's your shot. Did it... feel like your shot..?"*<br>*"Because you're a kook! Instead you wait until they send you a notice."* | **用學術詞逃避（anthropologically speaking）**；結巴（when it's your shot）= 溫柔的關心 |
+| [[s01e07]] | 打算跟 Rachel 告白 → 被貓打斷 → 跟 Paolo 搶身高對峙 | *"Passion is way overrated."*<br>*"Eventually, it kind of... burns out. But hopefully, what you're left with is trust, and security, and... well, in the case of my ex-wife, lesbianism."*<br>*"I'm taking my time, alright? I'm laying the groundwork."*<br>*"Rachel and I... we're kind of a thing."*<br>*"Do you know the word crapweasel?"*<br>*"That's funny, because you know, you are a huge crapweasel!"* | ★ **用理論逃避告白**（Passion is way overrated）— 本集最典型的「學術式逃避」<br>★ **用荒謬的邏輯鏈接辯護**（trust, and security, and... lesbianism）<br>★ **自創罵人詞**（crapweasel）— 用「測試你懂不懂這個詞」來拉近與外國人的關係<br>★ **搶身高** = 用肢體語言處理地位焦慮 |
+| [[s01e08]] | 本集台詞最多（48 行）：Nana 的離世、掉進衣櫃、挑遺體衣物、掉進墳墓 | *"She's not- past, she's present, she's back."*<br>*"I have shown you everything we have. Unless you want your mother to spend eternity in a lemon yellow pant-suit, go with the burgundy."*<br>*"It's like Mardi Gras without the paper mache heads."*<br>*"I'm fine. Just-just... having my worst fear realised..."*<br>*"Yes, yes, fine, that is my penis. Can we be grown-ups now?"* | ★★ **本集是他情緒最重的一集**（Nana 的死）<br>★ **過去式翻成現在式**（not past, she's present）= 全劇最精準的語意急轉<br>★ **長句 + 服飾細節的滑稽對比**（lemon yellow pant-suit / go with the burgundy）<br>★ **尷尬時的投降句**（Can we be grown-ups now?） |
+
+### 他的口語統計特徵
+
+| 特徵 | 數據 | 說明 |
+|------|------|------|
+| **y'know** | 高頻（六集都有） | 他講道理前的軟化詞 |
+| **uh** | 高頻 | 思考時的填充（[[fillers]] 頁已記錄 E05 有 40 次） |
+| **結巴** | Who-who / you uh, you / when it's your shot | 恐慌或動搖時的標誌 |
+| **學術詞** | monogamy / anthropologically speaking / cave people | 用專業詞彙掩飾情緒 |
+| **身體誇張比喻** | 小腸被拉出喉嚨 | 他的喜劇來源 |
+
+### 學習建議
+
+1. Ross 的英文是**「學者用詞逃避感情」的示範** — 這是一個非常實用的 social skill
+2. **「Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-」** 展示如何用學術詞包裝尷尬（[[s01e06]]）
+3. **「When it's your shot, you know it's your shot」** 是他給 Joey 的安慰，也是本 vault 最通用的勵志句（[[s01e06]]）
+
+## 出现集数
+- [[s01e01]] — Carol 离开他、mortified Hi、介绍 Rachel；誇張身體比喻首次登場
+- [[s01e02]] — **63 行（最高）**；cave people / glacier 學術比喻
+- [[s01e03]] — 33 行；Millners' farm 懷舊長篇
+- [[s01e04]] — 40 行；「GET HIM! GET HIM!」激動重複
+- [[s01e05]] — 40 行；洗衣場編「rat problem」藉口、結巴密集
+- [[s01e06]] — 22 行（最少）；「monogamy」學術逃避、「your shot」安慰 Joey
+- [[s01e07]] — **53 行（本 vault 最高）**；"Passion is way overrated"、"I'm laying the groundwork"、crapweasel
+- [[s01e08]] — **48 行**；"she's not past, she's present, she's back"、lemon yellow pant-suit、"your worst fear realised"
 
 ## 相关连结
 - [[monica]] — 他妹妹
 - [[rachel]] — 一生的爱
 - [[phrasal-verbs]] — 他常用学术相关片语
 - [[hedges]] — 他有时会用 "I guess" 表示不肯定
-
-- [[s01e03]] — Phoebe 约会失败 + Dating language 教学
+- [[fillers]] — 他是 uh / y'know 的重度使用者
+- [[cultural-references]] — Millners' farm / Richard Leakey 這些文化梗都由他講
+- [[s01e05]] — 洗衣場藉口的來源集

@@ -1,7 +1,7 @@
 ---
 title: Daily Greetings & Small Talk（日常寒暄）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: pattern
 tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 ---
@@ -106,12 +106,71 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 - 1 张：本集出现的有趣 / 非典型打招呼方式
 - 1 张：实用日常寒暄整理（可跨集用）
 
-## 出现集数（待累积）
-- [[s01e01]] — 介绍朋友 "This is X"、"Are you okay, sweetie?"、Joey 看新娘时的招呼
-- （其他）
+## 📊 S01E01–E06 實測寒暄台詞（2026-10-22 從真實台詞整理）
+
+### 打招呼 / 開場白
+
+| 集 | 實際台詞 | 說話人 | 情境 |
+|----|----------|--------|------|
+| [[s01e01]] | *"Hey Pheebs, you wanna help?"* | [[joey]] | 最隨意的日常招呼 |
+| [[s01e02]] | *"So, got any advice? Y'know, as someone who's recently been- dumped?"* | [[rachel]] | 用問題開啟對話（自我揭露式） |
+| [[s01e03]] | *"Hey Pheebs, you gonna have the rest of that Pop-Tart?.. Pheebs?"* | [[ross]] | 招呼 + 連續呼名 |
+| [[s01e04]] | *"Alright, c'mon! (Miserably) Let's play Twister!"* | [[rachel]] | 用遊戲轉移尷尬 |
+| [[s01e05]] | *"Hello! Were we at the same table? It's like... cocktails in Appalachia."* | [[monica]] | 用諺式開頭製造玩笑 |
+| [[s01e06]] | *"Oh, c'mon. She's a person, you can do it!"* | [[rachel]] | 鼓勵式鼓勵（最口語） |
+| [[s01e06]] | *"Oh, right, right. How was your date, 'Chand-lrr'?"* | [[monica]] | 帶調侃的問候（模仿對方口音） |
+| [[s01e06]] | *"Oh, right, right. How was your date, 'Chand-lrr'?"* | [[monica]] | 帶調侃的問候（模仿對方口音） |
+| [[s01e07]] | *"Hi everyone."* | [[joey]] | ★ 帶著蠟燭進門的最低限度招呼 |
+| [[s01e07]] | *"Everybody? Shh, shhh. Uhhh... Central Perk is proud to present the music of Miss Phoebe Buffay."* | [[rachel]] | ★ **主持式開場：用噓聲控場** + 完整介紹 |
+| [[s01e07]] | *"Hi Mom, it's Jill."* | [[jill]] | ★ 最短的自我介紹（只報名字不報姓） |
+| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳過長的開場白 |
+| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳過長的開場白 |
+| [[s01e08]] | *"Hey gorgeous, how's it going?"* | [[shelley]] | ★★ **辦公室招呼：稱讚 + 寒暄一次完成**（最口語的 How's it going?） |
+| [[s01e08]] | *"Hey, Chandler."* | [[lowell]] | ★ **最簡短的名稱招呼** — 對比 Shelley 的熱情 |
+| [[s01e08]] | *"How we doing, you guys ready?"* | [[ross]] | ★ **用 How we doing? 問集合狀態**（不是 How are you?） |
+| [[s01e08]] | *"Morning. We ready to go?"* | [[joey]] | ★ 場合用語：Morning + 一個是非問句 |
+
+### 道別 / 收尾
+
+| 集 | 實際台詞 | 說話人 |
+|----|----------|--------|
+| [[s01e01]] | *"I just gotta go ah, go ah..."* | [[monica]] — 連說兩次「go」是拖延道別 |
+| [[s01e02]] | *"All right, you guys, I kinda gotta clean up now."* | [[rachel]] — 用「kinda」軟化 |
+| [[s01e03]] | *"I'll call you tomorrow."* | [[monica]] — 對客人的禮貌道別 |
+| [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] — 轉身前的順口提醒 |
+| [[s01e06]] | *"Good night."* / *"Night."* | 全員 — 最簡短道別 |
+| [[s01e06]] | *"Good night."* / *"Night."* | 全員 — 最簡短道別 |
+| [[s01e07]] | *"Well, goodbye Chandler. I had a great blackout."* | [[jill]] — ★ **把災難詞翻轉成讚美詞**（最漂亮的道別） |
+| [[s01e07]] | *"See ya."* | [[jill]] — 最隨意的道別 |
+| [[s01e07]] | *"See ya."* | [[jill]] — 最隨意的道別 |
+| [[s01e08]] | *"Okay, goodbye..."* | [[shelley]] — ★ **尷尬退場的「假道別」**（邊退邊說） |
+| [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] — ★ 事後補來的道歉開場 |
+
+### 🔑 從六集提煉的寒暄公式
+
+1. **招呼 + 立刻給一個小請求**：`Hey Pheebs, you wanna help?` — 最不彆扭的開場
+2. **自我揭露式問候**：`So, got any advice? Y'know, as someone who's recently been- dumped?` — 用弱勢開啟對話
+3. **模仿對方口音的調侃**：`How was your date, 'Chand-lrr'?` — 熟人之間的親密標誌
+4. **道別時的拖延**：`I just gotta go ah, go ah...` — 不想走但要走
+5. **道別時的順口提醒**：`you-you gonna leave your shoes out here?` — 英文裡「順帶一提」最自然的說法
+5. **道別時的順口提醒**：`you-you gonna leave your shoes out here?` — 英文裡「順帶一提」最自然的說法
+6. **把災難翻成讚美**：`I had a great blackout.` — 用「把壞事說成好事」收尾，最不尷尬的道別法（[[s01e07]]）
+6. **把災難翻成讚美**：`I had a great blackout.` — 用「把壞事說成好事」收尾，最不尷尬的道別法（[[s01e07]]）
+7. **辦公室招呼**：`Hey gorgeous, how's it going?` — 稱讚 + 寒暄一次完成（[[s01e08]]）
+8. **集合狀態問句**：`How we doing, you guys ready?` — 問「我們進行得如何」而不是「你好嗎」（[[s01e08]]）
+
+## 出现集数
+- [[s01e01]] — 介绍朋友 "This is X"、"Are you okay, sweetie?"、Joey 看新娘时的招呼、"I just gotta go ah, go ah"
+- [[s01e02]] — "So, got any advice? Y'know, as someone who's recently been- dumped?"、"I kinda gotta clean up now"
+- [[s01e03]] — "Hey Pheebs, you gonna have the rest of that Pop-Tart?"、"I'll call you tomorrow"
+- [[s01e04]] — "Let's play Twister!"（用遊戲開場）
+- [[s01e05]] — "Were we at the same table? It's like... cocktails in Appalachia."
+- [[s01e06]] — "She's a person, you can do it!"、"How was your date, 'Chand-lrr'?"、"Night."
 
 ## 相关连结
 - [[contractions]] — "How ya doin'?" 用了缩写
 - [[slangs]] — "What's up" 是 slang
 - [[fillers]] — 闲聊常用 filler
 - [[patterns/small-talk]] — 闲聊主题
+- [[patterns/small-talk]] — 寒暄之後接什麼話題
+- [[rachel]] — 最會用「鼓勵式招呼」的人

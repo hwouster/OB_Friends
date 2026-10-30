@@ -1,7 +1,7 @@
 ---
 title: Cultural References（文化梗）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: concept
 tags: [cultural-reference, advanced, american-culture]
 ---
@@ -55,9 +55,52 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 
 文化梗**不是外语学习的主轴**，但每集抽 1 张「文化背景知识卡」能增加理解深度。
 
-## 出现集数（待累积）
-- （待累积）
+## 📊 S01E01–E06 實測文化梗（2026-10-22 掃描）
+
+| 文化梗 | 類型 | 出處實例 |
+|--------|------|----------|
+| **Al Pacino** | 演員 | [[s01e06]] Joey: *"Can you believe this? **Al Pacino**! This guy's the reason I became an actor!"* → *"...I'm his butt double. 'Kay? I play **Al Pacino's** butt."* — 劇名由來，全集出現 4 次 |
+| **Freud** | 心理學家 | [[s01e06]] Phoebe: *"The exclamation point in the title scares me. Y'know, it's not just **Freud**, it's Freud!"* — Joey 演的舞台劇名 |
+| **Raggedy Ann** | 美國童玩偶 | [[s01e06]] Ross: *"When we were kids, yours was the only **Raggedy Ann** doll that wasn't raggedy!"* — 諷刺 Monica 從小就潔癖 |
+| **Grinch** | 聖誕節動畫 | [[s01e06]] Chandler: *"Actually it's the same guy that wells up every time that **Grinch's** heart grows three sizes and breaks that measuring device..."* — 用來形容自己心軟 |
+| **Estelle Leonard Talent Agency** | 好萊塢經紀公司 | [[s01e06]] Joey: *"The **Estelle Leonard** Talent Agency. Wow, an agency left me its card! Maybe they wanna sign me!"* — 諷刺「三流經紀公司上門推銷」 |
+| **Israeli army / Yammon** | 以色列軍 / 邊境地名 | [[s01e06]] Aurora: *"...Luckily none of the bullets hit the engine block... we realised we were in **Yammon**."* — Chandler 的約會對象自我介紹，用來解釋她「有夫之婦」背景 |
+| **Richard Leakey** | 人類學家 | [[s01e06]] Ross: *"Alright. There's a theory, put forth by **Richard Leakey**-..."* — 同事裝睡不讓他講學術 |
+| **Brooklyn** | 紐約市區 | [[s01e05]] / [[s01e06]] — Chandler: *"Once I got on the subway, right, and it was at night, and I rode it all the way to **Brooklyn**... just for the hell of it."* — 紐約地標，Ross/Monica 家也在長島 |
+| **Victoria's Secret** | 美國內衣／時尚品牌 | [[s01e07]] Chandler: *"Oh my God, it's that Victoria's Secret model. Something... something Goodacre."* — 1990 年代美國女性對「時尚icon」的集體記憶 |
+| **It's a Small World After All** | 迪士尼主題樂園旋轉木馬 | [[s01e07]] Ross: *"Disneyland, 1989, 'It's a Small World After All.'"* — 美國世代共同記憶的經典遊樂設施 |
+| **Chanukah / menorah** | 猶太光明節／燭台 | [[s01e07]] Joey: *"Well, Chandler's old roomate was Jewish, and these are the only candles we have, so... Happy Chanukah, everyone."* — 美國多元文化梗（也帶有「猶太不能在室內點蠟燭」的喜劇誤用） |
+| **Rabbi** | 拉比（猶太宗教領袖） | [[s01e07]] Ross: *"And officiating at tonight's blackout, is Rabbi Tribbiani."* — 把 Joey 當拉比，是「臨時頭銜」的喜劇用法 |
+| **New York City public library** | 紐約市立圖書館 | [[s01e07]] Joey: *"my weirdest place would have to be... the women's room on the second floor of the New York CIty public library."* — 都市場所梗 |
+| **Mardi Gras** | 紐奧良嘉年華（美國南方節慶） | [[s01e08]] Lowell: *"It's like Mardi Gras without the paper mache heads. How 'bout you?"* — 用節慶比喻描述辦公室生活 |
+| **Brent Mussberger** | 90 年代 MLB 權威播報員 | [[s01e08]] Chandler: *"your overcoat sounds remarkably like Brent Mussberger"* — **用聲音認人**的冷幽默，示範 90 年代美國人共享的電視記憶 |
+| **Giants-Cowboys** | 舊金山巨人 × 達拉斯牛仔 | [[s01e08]] Joey: *"Check it out, Giants-Cowboys."* — 美式足球對戰組合，[[s01e08]] 喪禮看球賽的笑點 |
+| **Java Joe's** | 60 年代的年輕人咖啡屋 | [[s01e08]] Monica: *"Me and the gang at Java Joe's"* — 家族老照片背面的說明 |
+| **Sweet 'n' Lo's** | 美國懷舊糖果（薄荷糖） | [[s01e08]] Ross: *"Her Sweet 'n' Los. How she was always stealing them from- from restaurants."* — Nana 的代表性格，開棺時整片灑下來 |
+| **Financial Services / Payroll** | 公司部門（情節用名） | [[s01e08]] Lowell / Brian 的部門 — Chandler 的同事情境設定 |
+
+### 分類觀察
+
+- **演員與電影**（Al Pacino / Freud）— [[s01e06]] 核心，Joey 的演藝夢全部圍繞這些名字
+- **心理學與科學**（Freud / Richard Leakey）— Ross 和 Phoebe 最愛拿來講冷笑話
+- **美式家庭文化**（Raggedy Ann / Grinch）— 拿來吐槽角色性格
+- **好萊塢產業內幕**（Estelle Leonard / butt double）— 諷刺經紀與選角生態
+- **地理**（Brooklyn / Yammon）— 紐約本地梗
+
+## 出现集数
+- [[s01e01]] — Rachel 的 Blockbuster 打工、中央咖啡館初登場
+- [[s01e02]] — 產檢、醫療文化
+- [[s01e03]] — Ross 的古生物學专业
+- [[s01e04]] — George Stephanopoulos（政治新聞人物）
+- [[s01e05]] — 洗衣場文化、Central Perk 咖啡（espresso / latte ×3）
+- [[s01e06]] — **文化梗最密集**：Al Pacino ×4、Freud ×3、Raggedy Ann、Grinch、Estelle Leonard、Richard Leakey、Yammon、Brooklyn
+- [[s01e07]] — Victoria's Secret、It's a Small World After All、Chanukah、Rabbi Tribbiani、New York City public library、Disneyland 1989
+- [[s01e08]] — Mardi Gras、Brent Mussberger、Giants-Cowboys、Java Joe's、Sweet 'n' Lo's、Financial Services
 
 ## 相关连结
-- [[slangs]] — 有些 slang 来自文化梗
-- [[characters/phoebe]] — 她常讲奇怪的文化梗
+- [[slangs]] — 有些 slang 来自文化梗（butt double 就是演員生態的產物）
+- [[phoebe]] — 她常讲奇怪的文化梗（Freud / palm reading）
+- [[joey]] — 演員文化梗的主要來源（Al Pacino / butt double / Freud 舞台劇）
+- [[ross]] — 科學與學術文化梗（Richard Leakey / 古生物學）
+- [[chandler]] — Grinch 心軟的比喻是他自創的
+- [[s01e06]] — 本 vault 文化梗密度最高的一集

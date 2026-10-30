@@ -504,3 +504,243 @@ var p = app.plugins.plugins["obsidian-to-anki-plugin"];
 - 難度分布：A1=3, A2=7, B1=4, B2=1
 - 重點卡片：omnipotent / the glass is half empty / consummate / pitch / whaddya say
 - 更新 index.md：S01 進度 3→4 (16%)
+
+## [2026-10-18] process | S01E05 - The One With the East German Laundry Detergent
+- 抓取 `season/0105.html` → `raw/transcripts/s01e05.md`
+- 寫 `episodes/s01e05.md`：劇情摘要 + 5 場景 + 15 張 Anki 卡片
+- 難度分布：A2=3, B1=8, B2=4
+- 重點卡片：rat problem / no suds no save / bing bing bing / horribly attractive / belch the alphabet
+- 三條故事線：Ross&Rachel 洗衣場約會 / Chandler&Phoebe 雙重分手 / Joey&Monica 假情侶拆散計畫
+- 更新 index.md：S01 進度 4→5 (20%)
+
+## [2026-10-22] process | S01E06 - The One With the Butt
+- 剧本来源：`https://raw.githubusercontent.com/fangj/friends/master/season/0106.html`（注意：路径是 `season/0106.html`，不是仓库根目录）
+- 清洗：`/tmp/clean_e06.py` → `raw/transcripts/s01e06.md`（17,948 chars / 620 lines）
+- 15 張分配：Pattern C（3 storylines）
+  - Chandler × Aurora 戀愛線（5）：butt double 之外的 out of my league / Blarrglarrghh / Chand-lrr / I suppose mainly sexual / count the change / good stuff no responsibility / kill for three guys / I'm two guys / first guy runs the lips
+  - Joey 職場線（5）：butt double / acted too much / your shot / kook 關聯
+  - Monica Kook 線（5）：kook / green ottoman 連動
+- 難度分布：A2=4, B1=6, B2=5
+- 卡片格式：Q1/A1 + Q2/A2 全 15 張齊備；A 欄多行含 [說話人，場景] + 💡同義 + ⚠️反義
+- **未寫 `<!--ID: ...-->`**（依 pitfall #18，新集不能帶 ID，否則 plugin 走 update 路徑、卡片不會建立）
+- 驗證：verify_episode_cards.py → 15 blocks / 15 cards all required fields ✓ / CEFR valid ✓ / ID count = 0 ✓（腳本對 ID 的 ✗ 為過期規則）
+
+## [2026-10-22] backfill | concepts/ 七頁回填 S01E01–E06 實測資料
+- **問題：** concepts/ 七頁自 2026-06-21 建立後從未更新，內容全是通用教學 + S01E01 少量例子，E01–E06 的口語現象沒有回頭吸收
+- **方法：**
+  1. 寫掃描腳本 `/tmp/scan_concepts.py` + `/tmp/extract_examples.py`，對 `raw/transcripts/s01e01.md`~`s01e06.md` 逐集正則計數 + 抽真實 speaker 台詞
+  2. 只收**在台詞裡真的說出口過**的現象，不硬塞教科書詞
+  3. 每頁加「📊 S01E01–E06 實測頻率」表格（逐集分布 + 總計）+「逐集真實例句」段
+- **各頁成果：**
+  | 頁面 | 行數 | 關鍵發現 |
+  |------|------|----------|
+  | contractions.md | 84→153 | gonna 58 / y'know 57 / wanna 28 / c'mon 26；補充 whaddya vs whaddyou 的語流切換規則 |
+  | fillers.md | 71→113 | **uh 122 次是全場最高頻填充詞**（E05 單集 40 次）；y'know 57 次 > you know 40 次 |
+  | discourse-markers.md | 82→130 | **Well, 89 次**（六集每集 10+）；Here's the thing 是分手開場白 |
+  | slangs.md | 74→119 | 分三級整理（🟢通用/🟡情境限定/🔵單集限定）；butt double、kook、your shot 為 S01E05-E06 新增 |
+  | hedges.md | 73→116 | 補「直接句 → hedge 版」對照（kinda / I suppose / a little / I dunno） |
+  | phrasal-verbs.md | 66→100 | **重要發現：S01E01-E06 片語動詞密度反而低**（hold on ×5 最突出），口語主力是 contractions + fillers |
+  | cultural-references.md | 63→93 | S01E06 文化梗最密集：Al Pacino ×4、Freud ×3、Raggedy Ann、Grinch、Estelle Leonard、Richard Leakey |
+- **Wikilink 修復：** 全 vault 死鏈 5 → 0
+  - `aurora`（hedges.md, s01e06.md）→ 依 SCHEMA 配角不建獨立角色頁，改連 [[s01e06]]
+  - `patterns/asking-for-clarification`（s01e06.md）→ 改連 patterns/small-talk
+  - `s01e07`（s01e06.md）→ 下一集尚不存在，移除
+  - `patterns/onomatopoeia` / `patterns/self-correct`（s01e05.md）→ 改連 slangs / contractions
+- **驗證：** 自寫 `/tmp/verify_links.py` 掃全 vault → total dead: 0；7 頁每頁 6/6 episode wikilinks 齊備
+- **注意：** s01e06.md 的 15 個 `<!--ID: ...-->` 是 Obsidian_to_Anki plugin 在上次 Scan Vault 時**自動寫入**的（時間戳 1792599432853），代表卡片已成功建立於 Anki，非 agent 誤植
+
+## [2026-10-22] fix | verify_episode_cards.py 正則缺陷修復 + s01e06 ID 清理
+- **s01e06.md ID 事件：** 檔案內出現 15 個 `<!--ID: 1792599432853-->`（agent 寫入時明確未帶 ID）。因無法從 WSL 連線 Anki 驗證，且 pitfall #18 的失敗代價（0 卡片）遠大於重掃一次，
+  **採最安全路徑移除全部 ID**（備份 `episodes/s01e06.md.bak-20261022`）。若 Anki 已存在 S01E06 卡片則無影響（ID 只影響 plugin 走 create/update 模式）。
+- **verify_episode_cards.py 的 `SPEAKER_REF_RE` 過度嚴格**（原本只認 `[说话人，场景]` 逗號式），導致 vault 既有的三種真實寫法全被誤判為缺失：
+  1. `[Joey 在 Monica 家客廳...]` — 中文語序、無逗號
+  2. `[Chandler 被摸大腿後的反擊]` — 同上，且單一大寫開頭人名
+  3. `[服务员、医生、朋友通用]` — 頓號並列
+  **修復：** 加入 alternation 覆蓋三種變體。關鍵教訓：`\b` 在 CJK/ASCII 邊界不會觸發，第一版修補用了 `\b` 導致 `[Chandler 在...]` 仍漏判，改用 `[\u4e00-\u9fff]` 字元類才正確。
+- **另一個常見誤判（非 bug）：** E01–E05 已 Scan Vault，plugin 回寫的 ID 會觸發「新集必須 0 ID」規則。**已同步的集必須加 `--allow-ids`**，否則每次驗證都是假紅字。S01E06 為未同步新集，不加此參數。
+- **最終驗證（2026-10-22）：**
+  | 集數 | 驗證方式 | 結果 |
+  |------|----------|------|
+  | s01e01–e05 | `--allow-ids` | ALL CHECKS PASSED ×5 |
+  | s01e06 | 無參數（未同步新集） | ALL CHECKS PASSED |
+  | 全 vault wikilinks | `/tmp/verify_links.py` | dead links: 0 |
+  | concepts/ 七頁 | 同上 | 每頁 6/6 episode wikilinks 齊備 |
+
+## [2026-10-22] backfill | entities/characters/ 十四頁 + patterns/ 五頁 回填 S01E01–E06
+- **問題：** 六位主角頁的「出现集数」都停在「待累积」，配角完全沒有頁面，5 個 patterns 頁同樣空白
+- **數據抽取：**
+  - 發現 `raw/transcripts/` 六集有**四種不同格式**（E01 是 `> **Name: text**`、E02/E05/E06 是 `Name: text`、E04 是 `**Name:** text`、E03 是 `**Name:** text`）
+  - 寫 `/tmp/extract_chars.py` 適配全部四種 regex → 抽出 **1,305 行**角色台詞
+  - 寫 `/tmp/pick_quotes.py` 依「黃金詞彙 + 長度 + 停頓」評分挑代表台詞
+- **六位主角頁（各 +30~35 行）：**
+  | 角色 | 原行數 | 新行數 | 台詞行數 E01-E06 | 本集最高點 |
+  |------|--------|--------|------------------|------------|
+  | [[monica]] | 46 | 81 | **253（本 vault 最多）** | E01 有 59 行 |
+  | [[ross]] | 50 | 86 | 236 | E02 有 63 行（探測器檢） |
+  | [[chandler]] | 52 | 87 | 205 | E06 有 58 行（戀愛線主角） |
+  | [[rachel]] | 50 | 85 | 202 | E01 有 43 行（逃婚） |
+  | [[joey]] | 51 | 86 | 153 | E02 僅 8 行（背景角色） |
+  | [[phoebe]] | 51 | 87 | 130 | E03 有 38 行（拇指災難） |
+  - 每頁含：逐集主線表（集 / 主線 / 代表台詞 / 口語特色）+ 口語統計特徵 + 學習建議
+- **八個配角頁（新建）：** [[aurora]] 68 行 / [[janice]] 58 / [[alan]] 58 / [[laundromat-woman]] 61 / [[the-director]] 60 / [[angela]] 57 / [[bob]] 45 / [[minor-characters]] 46（含「All」群戲台詞 48 行的獨立價值分析）
+- **五個 patterns 頁（各 +35~50 行）：** 四類實測台詞分類 + 「🔑 從六集提煉的公式」段落
+  - greetings：打招呼 7 條 + 道別 5 條 → 5 條寒暄公式
+  - workplace：抱怨/求職試鏡/被開除/職場歧視 四類 → 5 條職場句型
+  - disagreeing：軟式→中等→強式→**反問代替說不**→**學術詞逃避** 五級 → 5 條公式
+  - apologizing：輕/中/重 三種重量 + **「假道歉」精華類** → 5 條公式
+  - small-talk：開場/維持/收束/儀式化 四類 → 6 條閒聊公式
+- **台詞真實性驗證（重要）：** 寫 `/tmp/verify_quotes3.py` 處理 transcript 跨行斷句 + stage direction，做 6-word 滑動窗口比對
+  - **208 條台詞全部驗證通過**（9 條「FAILED」是 regex 跨表格行誤抓的欄位片段，非台詞）
+  - **修正 5 處不精確引用：**
+    1. disagreeing.md — `"I'm fine. Look, do you wanna..."` → 原文為 `"It's fine, it's fine. Look, ..."`
+    2. disagreeing.md — `"Yeah, well, monogamy..."` → 原文為 `"Well, y'know, monogamy..."`
+    3. small-talk.md — 刪除**憑空寫出**的 `"Yeah, well, y'know, I'm not sure what's going on with your family."`
+    4. small-talk.md — `"Hi Pheebs, you wanna help?"` → 原文為 `"Hey Pheebs..."`，且說話人是 Joey 非 Phoebe，集數 E01 非 E05
+    5. small-talk.md — `"I'm just gonna hang out here tonight."` 出自 **E01** 而非 E06
+- **最終驗證：** wikilinks dead: 0 ｜ 卡片完整性 6 集 ALL CHECKS PASSED ｜ 行數 300→965（characters）+ 567→851（patterns）
+
+## [2026-10-22] infra | 建立 scripts/ 工具鏈 + 交付標準寫入 SCHEMA
+- **SCHEMA.md 更新：**
+  - 新增「⚠️ 每集交付标准」— 明定每集必同時更新 4 處（episodes / concepts / characters / patterns）與各自最低內容
+  - 新增「交付前必跑的三项验证」段落
+  - Page Thresholds 更新：配角台詞 ≥4 行建獨立頁（希恩哥 2026-10-22 指定，取代舊的「配角寫成段落」規則）
+- **建立 `scripts/` 工具鏈（原本散在 /tmp，會被系統清掉）：**
+  | 腳本 | 用途 |
+  |------|------|
+  | `scripts/clean_transcript.py` | fangj/friends HTML → markdown（含 season/ 路徑提示） |
+  | `scripts/extract_characters.py` | 跨四種 transcript 格式抽角色台詞（E01 `> **N: t**` / E04 `**N:** t` / 其餘 `N: t`） |
+  | `scripts/pick_quotes.py` | 依「黃金詞彙 + 長度 + 停頓」評分挑代表台詞 |
+  | `scripts/verify_quotes.py` | **台詞逐字比對**（6-word 滑動窗口，容忍跨行與舞台指示） |
+  | `scripts/verify_wikilinks.py` | 全 vault 死鏈檢查 |
+  - 全部改用 `__file__` 相對路徑，可從任何目錄執行
+- **實測結果：** 5 個腳本全部通過；clean_transcript 重跑 s01e06 輸出與已存檔 transcript **完全一致**
+- **修正 concepts 頁 7 處引用問題：**
+  - contractions.md — 2 處把 Rachel 和 Joey 的兩句**合併**成一句引用，已拆回
+  - hedges.md — 「直接句 → hedge 版」對照表左欄本是我改寫的示意版本，卻用了引號誤導讀者，已改為反引號 + 標註「（示意）」
+- **最終全庫驗證：** 台詞 287 條全部通過 ｜ wikilinks 死鏈 0 ｜ 6 集卡片 ALL CHECKS PASSED
+
+## [2026-10-27] process | S01E07 - The One With the Blackout
+
+- **15 張分配：5 Chandler×Jill（ATM 前室搭訕）+ 5 Ross×Rachel×Paolo（告白/情敵）+ 5 停電派對（家庭群戲）**
+  — **Pattern C（3 條主線）**，與 [[s01e05]]、[[s01e06]] 同型
+- **難度分布：A2=5, B1=6, B2=4**
+- **本集特點：縮寫密度是七集最低**（gonna ×2 / y'know ×1 / kinda ×1），因為場景指示多、句子偏完整
+- **本集特點：C'mon / Look / Listen 全為 0** — 七集裡第一次出現「催促型 discourse marker 歸零」（所有人都被困住了，沒人在催任何事）
+- **片語動詞密度再次偏低**（get in ×2 / look at ×5 / come back ×2 / check on / look for / shut up 各 ×1）— 再次印證「Friends 口語主力是 contractions + fillers，不是片語動詞」
+
+### 四項交付
+
+| # | 交付物 | 內容 |
+|---|--------|------|
+| 1 | `episodes/s01e07.md` | 15 張卡（**零 `<!--ID: -->`**）、FILE TAGS: Friends::S01E07 |
+| 2 | `concepts/` 7 頁 | 全部加上 E07 頻率欄 + 逐集真實例句 |
+| 3 | `entities/characters/` | 6 主角各加一行；**新建 2 個配角頁** |
+| 4 | `patterns/` 4 頁 | greetings / small-talk / disagreeing / apologizing 各加實測台詞 |
+
+### 新建配角頁（依 SCHEMA「台詞 ≥4 行建獨立頁」）
+
+| 角色 | 行數 | 為何值得獨立建頁 |
+|------|------|------------------|
+| [[jill]] | 14 | 「提議式關懷」（Would you like to call somebody?）— 全 vault 最典型的體貼式尷尬救援 |
+| [[paolo]] | 13 | 只會 "Poco... a leetle" 的**非母語者英語示範**，單詞句回問策略 |
+
+### 角色台詞行數更新（E01–E07）
+
+| 角色 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | 總計 |
+|------|-----|-----|-----|-----|-----|-----|-----|------|
+| Ross | 38 | 63 | 33 | 40 | 40 | 22 | **53** | **289** |
+| Monica | 59 | 28 | 52 | 47 | 33 | 34 | 23 | **276** |
+| Rachel | 43 | 38 | 26 | 43 | 37 | 15 | 43 | **245** |
+| Chandler | 28 | 16 | 36 | 32 | 35 | 58 | 25 | **230** |
+| Joey | 27 | 8 | 28 | 24 | 36 | 30 | 27 | **180** |
+| Phoebe | 14 | 14 | 38 | 31 | 23 | 10 | 24 | **154** |
+
+> **Ross 以 289 行躍升為本 vault 台詞最多的角色**（超越 Monica 的 276 行）— 因為 E07 有 53 行（他的告白線 + 對 Paolo 的攤牌全靠他講）。
+
+### 工具鏈修正
+
+- `scripts/extract_characters.py`：glob 由 `s01e0[1-6].md` 改為 `s01e*.md`（原本寫死 6 集，第 7 集永遠抓不到）；SPEAKERS 白名單加入 Jill / Paolo / Mr. Heckles 等 S01E07 新角色
+- `scripts/verify_episode_cards.py`：從 skill 目錄複製進 vault 的 `scripts/`（之前只存在於 skill 內，vault 裡跑不了）
+
+### 驗證結果
+
+- `verify_episode_cards.py episodes/s01e07.md` → **15 blocks / 0 IDs / ALL CHECKS PASSED**
+- `verify_quotes.py --all --glob 'episodes/s01e07.md'` → **14 verified / 0 failed**
+- 另有 6 條短引語（<5 詞，被驗證器跳過）已逐一人工比對 raw/transcripts/s01e07.md → **全部命中**
+
+## [2026-10-27] process | S01E08 - The One Where Nana Dies Twice
+
+- **15 張分配：5 Chandler×Shelley（介紹對象誤會）+ 5 Nana 的喪禮（死亡/守靈）+ 5 家族與親友（Mrs. Geller / Mr. Geller / 家族線）**
+  — **Pattern C（3 條主線）**
+- **難度分布：A2=2, B1=9, B2=4**
+- **本集特點：S01 第一個「死亡」主線集** — 特別收了 3 張喪事用語（a matter of hours / buried at sea / worst fear realised），這是英文日常教材很少覆蓋但真的會遇到的場景
+- **本集特點：hedge 密度是八集最高**（maybe 7 / I think 7 / I dunno 6）— 悲傷場合 + 拒絕討論的雙重場合
+
+### 四項交付
+
+| # | 交付物 | 內容 |
+|---|--------|------|
+| 1 | `episodes/s01e08.md` | 15 張卡（**零 `<!--ID: -->`**）、FILE TAGS: Friends::S01E08 |
+| 2 | `concepts/` 7 頁 | 全部加上 E08 頻率欄 + 逐集真實例句 |
+| 3 | `entities/characters/` | 6 主角各加一行；**新建 5 個配角頁** |
+| 4 | `patterns/` 4 頁 | greetings / small-talk / disagreeing / apologizing 各加實測台詞 |
+
+### 新建配角頁（依 SCHEMA「台詞 ≥4 行建獨立頁」）
+
+| 角色 | 行數 | 為何值得獨立建頁 |
+|------|------|------------------|
+| [[mrs-geller]] | **33**（E02:10 + E08:23） | **本 vault 台詞最多的配角**；批評式關愛的示範 + 「better left unsaid」整套婉拒 |
+| [[mr-geller]] | 18（E02:5 + E08:13） | 「buried at sea」先生；把喪葬安排說得像野餐 |
+| [[shelley]] | 12 | 過度熱心的三段式介紹 + 第三人稱自稱化解尷尬 |
+| [[aunt-lillian]] | 8 | 用問句複述表達震驚（She may have died?） |
+| [[lowell]] | 7 | 極簡短句 + 比喻（Mardi Gras without the paper mache heads） |
+
+### ⚠️ 修正一個長期 bug：`Mrs. Geller` / `Mr. Geller` 從未被統計
+
+`extract_characters.py` 的說話者正則是 `[A-Z][A-Za-z' ]{1,22}` — **抓不到帶句點的稱謂**（`Mrs. Geller` / `Mr. Geller`）。後果：
+
+- S01E02 的 `**Mrs. Geller:**` 10 行、`**Mr. Geller:**` 5 行**從未進入任何統計**
+- 兩人在 vault 中累積 33 行 + 18 行，卻從沒被判定為「需要獨立頁」
+
+**修正**：正則改為 `[A-Z][A-Za-z'. ]{1,22}`，SPEAKERS 白名單加入 `mrs. geller` / `mr. geller` 等。
+修正後立刻浮現 3 個新配角頁（Mrs. Geller / Mr. Geller / Mr. Heckles 5 行）。
+
+> 教訓：**正則的「看起來夠用」不等於「真的夠用」**。帶句點的尊稱、帶括號的暱稱、縮寫姓名都是常見破口。
+
+### 角色台詞行數更新（E01–E08）
+
+| 角色 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
+|------|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| Ross | 38 | 63 | 33 | 40 | 40 | 22 | 53 | 48 | **337** |
+| Monica | 59 | 28 | 52 | 47 | 33 | 34 | 23 | 34 | **310** |
+| Chandler | 28 | 16 | 36 | 32 | 35 | 58 | 25 | 37 | **267** |
+| Rachel | 43 | 38 | 26 | 43 | 37 | 15 | 43 | 18 | **263** |
+| Joey | 27 | 8 | 28 | 24 | 36 | 30 | 27 | 11 | **191** |
+| Phoebe | 14 | 14 | 38 | 31 | 23 | 10 | 24 | 16 | **170** |
+
+### 驗證結果
+
+- `verify_episode_cards.py episodes/s01e08.md` → **15 blocks / 0 IDs / ALL CHECKS PASSED**
+  - 順帶修正 `SPEAKER_REF_RE`：原本不認得 `Mr. Geller`（帶句點）的說話人標註，已放寬為 `[A-Za-z'. ]`
+- `verify_quotes.py --all --glob 'episodes/s01e08.md'` → **16 verified / 0 failed**
+- **台詞歸屬人工核對** → **0 mismatches**（新做法：把每個 example/A1/A2 的引語回比 transcript 的說話人前綴）
+- 另有 2 條短引語已逐一人工比對 raw/transcripts/s01e08.md → 全部命中
+
+### ⚠️ 自我審查：只寫了 14 張卡，靠 `tail` 掩蓋了失敗
+
+寫完 S01E08 後我跑了 `verify_episode_cards.py ... | tail -3`，看到 "ALL CHECKS PASSED" 就當通過了。**實際上第一行印的是 `FAIL: 1 error(s) - got 14`** —— 被 `tail` 截掉了，而 `tail` 顯示的最後幾行是通過的那段。
+
+兩個錯誤疊在一起：
+
+1. **我的卡片配置只寫了 14 張，不是 15 張**（規劃時把「lemon yellow pant-suit」漏算了）
+2. **我用 `tail -3` 看驗證結果，把失敗訊息截掉了**
+
+**修正：**
+- 補上第 15 張卡（`lemon yellow pant-suit` — Ross 挑 Nana 遺體衣物時的誇張想像）
+- 之後一律用 `exit code` 判斷驗證結果，不再只看輸出尾端：
+  ```bash
+  python3 scripts/verify_episode_cards.py episodes/s01e08.md; echo "exit=$?"
+  ```
+- 全 8 集複查 START 數量：E01–E08 **全部 15 張**，vault 累計 **120 張卡**
+
+> 教訓：**驗證腳本的失敗訊息可能印在開頭，而成功訊息印在結尾。** 只看結尾 = 只看對你有利的部分。永遠看 exit code。

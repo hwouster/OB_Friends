@@ -155,12 +155,63 @@ tags: [workplace, professional, intermediate, top-pick]
 - 1 张：本集出现的职场情境（如 Joey 试镜、Rachel 当服务生）
 - 1 张：通用职场英文整理（可跨集用）
 
-## 出现集数（待累积）
-- [[s01e01]] — Chandler 在 IT 业抱怨工作
-- （其他）
+## 📊 S01E01–E06 實測職場台詞（2026-10-22 從真實台詞整理）
+
+### A. 抱怨工作（被動式 + 不指名）
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e01]] | *"All right, kids, I gotta get to work. If I don't input those numbers,... it doesn't make much of a difference..."* | [[chandler]] | **被動式（I don't input）迴避主因** — 不說是老闆要求 |
+| [[s01e02]] | *"The problem is, though, after the concert's over, no matter how great the show was, you girls are always looking for the comedian again, y'know? I mean it's like the stand-up comedian you have to sit through before Pink Floyd."* | [[chandler]] | **用喜劇比喻解釋職場生態** |
+| [[s01e03]] | *"Hey, y'know, I have had it with you guys and your cancer and your emphysema and your heart disease. The bottom line is, smoking is cool."* | [[chandler]] | **排比列舉 + 結論句** |
+| [[s01e04]] | *"Look, I don't wanna make..."* | [[ross]] | 用 "I don't wanna" 迴避難啟齒的話 |
+| [[s01e05]] | *"Chandler, nobody likes breaking up with someone. You just gotta do it."* | [[monica]] | **直接給建議（You just gotta do it）** |
+
+### B. 求職 / 試鏡 / 接案
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e01]] | *"I'm gonna go get one of those (Thinks) job things."* | [[rachel]] | **"job things" = 面試時不確定詞彙的實用說法** |
+| [[s01e05]] | *"Uh, listen, I just wanna thank you for this great opportunity."* | [[joey]] | 片場見導演時的禮貌開場（[[s01e06]] 重複出現） |
+| [[s01e06]] | *"Okay, everybody, we'd like to get this in one take, please."* | [[the-director]] | 好萊塢術語 |
+| [[s01e06]] | *"Lose the robe."* / *"No, that was clenching."* | [[the-director]] | 無主語指令句 = 真實片場節奏 |
+
+### C. 被開除 / 職場失敗
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e05]] | *"No, yeah, no, ok, but not yet. I don't wanna seem too eager. One..."* | [[joey]] | **I don't wanna seem too eager = 談判時的緩衝語** |
+| [[s01e06]] | *"I got fired."* ／ *"Yeah, they said I acted too much with it."* | [[joey]] | **被動式（I got fired）避免主語**；they said = 不指名是誰說的 |
+| [[s01e06]] | *"Oh. Well, the way I see it, the guy's upset here, y'know? I mean, his wife's dead, his brother's missing... I think his butt would be angry here."* | [[joey]] | **自我辯護的三段式**：觀點 → 舉證 → 結論 |
+
+### D. 職場歧視 / 否定
+
+| 集 | 實際台詞 | 說話人 | 說明 |
+|----|----------|--------|------|
+| [[s01e05]] | *"Bob is great. He's smart, he's sophisticated, and he has a real job."* | [[angela]] | **三重形容詞 + 功利標準** |
+| [[s01e06]] | *"C'mon, you guys. This is a real movie, and Al Pacino's in it, and that's big!"* | [[joey]] | **用規模說服他人重視你** |
+
+### 🔑 從六集提煉的職場句型
+
+1. **不指名抱怨**：`If I don't input those numbers, it doesn't make much of a difference` — 抱怨時永遠不說是誰要求的
+2. **試鏡時的緩衝**：`I don't wanna seem too eager` — 談判時的標準句
+3. **被動式處理失敗**：`I got fired` / `they said I acted too much` — 不指名是誰做的
+4. **自我辯護三段式**：觀點 → 舉證 → 結論（[[joey]] 在 [[s01e06]] 的完整示範）
+5. **用規模說服他人**：`This is a real movie, and Al Pacino's in it, and that's big!` — 讓人重視你的價值
+
+## 出现集数
+- [[s01e01]] — Chandler 抱怨输入数字、Rachel 找「job things」、Paul 拆穿 Monica 的谎言
+- [[s01e02]] — Chandler 評論演出的职场比喻、Ross 不想做超声
+- [[s01e03]] — Chandler 反对抽烟的排比、Monica 换房
+- [[s01e04]] — Ross 打给 George Stephopoulos、[[rachel]] 接待闺密
+- [[s01e05]] — Joey 假扮情侣追回 Angela、"He has a real job"、Bubblerta 的谈判
+- [[s01e06]] — Joey 进 Al Pacino 片场、被开除、导演的专业术语
 
 ## 相关连结
 - [[hedges]] — 职场 hedge 必备
 - [[discourse-markers]] — 会议必备
 - [[phrasal-verbs]] — 职场片语动词多
 - [[contractions]] — 职场英文**避免太多缩写**，但懂才听得懂
+- [[the-director]] — 真实职场指令语的最佳范本
+- [[angela]] — "He has a real job" 的职场歧视范本
+- [[chandler]] — 抱怨工作不指名上司的典范

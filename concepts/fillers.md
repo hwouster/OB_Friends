@@ -1,7 +1,7 @@
 ---
 title: Fillers（语气词 / 填充词）
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-10-27
 type: concept
 tags: [filler, discourse-marker, casual]
 ---
@@ -61,11 +61,66 @@ tags: [filler, discourse-marker, casual]
 - **Monica 较少用 filler**（说话简洁有条理）
 - **Phoebe 用 "y'know" 和 "I mean"** 最多
 
-## 出现集数（待累积）
-- [[s01e01]] — 全员
-- （其他）
+## 📊 S01E01–E06 實測填充詞頻率（2026-10-22 掃描）
+
+| 填充詞 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 | 主要角色 |
+|--------|-----|-----|-----|-----|-----|-----|-----|-----|------|----------|
+| **uh** | 6 | 27 | 12 | 21 | 40 | 16 | 3 | 16 | **141** | [[ross]] 思考時最頻 |
+| **um** | 18 | 19 | 19 | 15 | 8 | 7 | 12 | 4 | **102** | 全員通用 |
+| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | **49** | [[chandler]] 招牌（配合諷刺） |
+| **you know** | 6 | 4 | 7 | 2 | 18 | 3 | 8 | 5 | **53** | [[phoebe]] 最愛講八卦時 |
+| **like**（, like / like,） | 9 | 6 | 9 | 7 | 6 | 4 | 6 | 14 | **61** | [[rachel]] 早期大戶 |
+| **erm** | 0 | 5 | 0 | 0 | 3 | 2 | 0 | 0 | **10** | 英式/略書 spelling |
+| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | **12** | 也算 hedge |
+| **or something** | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **2** | [[s01e01]] |
+| **I dunno** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | **6** | [[ross]] / [[phoebe]] 不確定時 |
+
+**注意：y'know 57 次**（見 [[contractions]]）— 這個總量比 you know 還高，是 Friends 台詞口感的關鍵。
+
+### 逐集真實例句
+
+**[[s01e05]]** — 填充詞密度最高的一集（uh 40 次）
+- Ross: *"Me. Was that not clear? Hey, why don't, um, why don't I just join you..."*
+- Ross: *"So, uh, Rachel, what are you, uh, what're you doing tonight?"*
+- Ross: *"Oh, you uh, you wanna hear a freaky coincidence? Guess who's doing laundry..."*
+
+**[[s01e02]]** — um 19 次
+- 全集 15 次 gonna（見 [[contractions]]），整體是最「流動」的對話
+
+**[[s01e06]]** — I mean 10 次（單集最高）
+- Joey: *"Oh. Well, the way I see it, the guy's upset here, y'know? I mean, his wife's dead, his brother's missing..."*
+- Chandler: *"I mean, this is every guy's fantasy!"*
+- Rachel: *"I dunno.. I-I thought it looked better there. And I- and also, it's an extra seat around the coffee table."* ← 不確定時三連 filler
+
+**[[s01e05]]** — you know 18 次（單集最高）
+
+**[[s01e07]]** — um 12 次 / you know 8 次
+
+**[[s01e08]]** — uh 16 次 / like 14 次 / I dunno 6 次
+- Ross: *"Y'know how-how the nurse said that-that Nana had passed? Well, she's not, quite.."* ← **how-how / that-that = 情緒激動時的結巴填充**
+- Ross: *"I dunno, it's weird. I mean, I know she's gone, but I just don't feel, uh..."* ← 一句話裡三個填充詞，是悲傷時的典型節奏
+- Phoebe: *"Hm, I mean maybe no-one ever really goes."* ← I mean + maybe 的雙重弱化
+- um 12 次集中在 [[chandler]] 的 ATM 前室獨白與 [[ross]] 的告白開場，是「思考時找詞」的典型
+- Chandler: *"Um, is it sugarless?"* — 用 filler 拖延（其實答案很簡單）
+- Ross: *"Rachel and I... we're kind of a thing."* → *"Ah, you... have the sex?"* — **省略號本身就是 filler**：Paolo 用停頓代替 "I don't know"
+- Joey: *"Ok, you know what blows my mind? Women can see breasts any time they want."*
+- Phoebe: *"Oh, ok, you know what I don't get? The way guys can do so many mean things..."*
+- Chandler: *"No, I know, but it's just so hard, you know? I mean, you're sitting there..."*
+
+## 出现集数
+- [[s01e01]] — um 18、like 9、I mean 6
+- [[s01e02]] — uh 27（本集最高）、um 19
+- [[s01e03]] — um 19、you know 7
+- [[s01e04]] — uh 21、um 15
+- [[s01e05]] — uh 40（全六集最高）、you know 18
+- [[s01e06]] — uh 16、I mean 10
+- [[s01e07]] — um 12、you know 8（**um 密度高於 uh**，與前六集相反）
+- [[s01e08]] — uh 16、like 14、**I dunno 6**（Ross 悲傷時的結巴密度最高）
 
 ## 相关连结
 - [[discourse-markers]] — 进阶版的 filler
 - [[hedges]] — 模糊化用语
-- [[characters/rachel]] — 早期 "like" 大户
+- [[contractions]] — y'know（57 次）是最高频的填充型缩写
+- [[rachel]] — 早期 "like" 大戶
+- [[ross]] — uh 的重度使用者，思考時的標誌
+- [[phoebe]] — "you know" 密度最高，講八卦時的標誌
