@@ -14,6 +14,10 @@ Checks performed:
 3. Every card has all required fields:
    English9Qs, topic:, difficulty:, pronunciation:, content:,
    example:, Q1:, A1:, Q2:, A2:, 💡 同义:, ⚠️ 反义:, t1:
+3b. The FIRST LINE of each block is exactly a valid note type name
+    (e.g. "English9Qs" — NOT "|English9Qs"). The plugin reads the note
+    type from line 1; a stray character makes it silently skip the card.
+3c. The last line of each block is a normal field (warning)
 4. difficulty values fall in the documented CEFR set (A1/A2/B1/B2/C1/C2)
 5. Exactly one `FILE TAGS:` line at the top of the page (Anki deck routing)
 6. The [说话人，场景] speaker-scene reference appears in A1/A2 (warning)
@@ -152,6 +156,56 @@ def main() -> int:
                   f"missing: {missing}", errors)
         else:
             check(f"Card {i}: has all required fields", True)
+
+    # 3b. The FIRST LINE of each block must be a valid note type name.
+    #     (learned 2026-12-07 — this is why 30 cards silently vanished)
+    #
+    #     The Obsidian_to_Anki plugin reads the note type from the block's
+    #     first line (`getNoteType()` returns `split_text[0]`) and looks it up
+    #     in its `fields_dict`. A stray character — e.g. "|English9Qs" instead
+    #     of "English9Qs" — makes the lookup miss, the plugin sets
+    #     `no_note_type = true` and returns NOTE_TYPE_ERROR, and the scan
+    #     **silently skips every affected card** while still reporting
+    #     "All done!". Zero cards created, zero errors shown.
+    #
+    #     NOTE: "English9Qs" appears in REQUIRED_FIELDS as a substring check,
+    #     so "|English9Qs" passes that check. This check is the only thing
+    #     that catches it.
+    VALID_NOTE_TYPES = {"English9Qs", "9Qs"}
+    bad_types = []
+    for i, (_, _, block) in enumerate(blocks, 1):
+        # block_text starts with the literal "START" line, so the note type is
+        # the next non-empty line. Be tolerant of leading blank lines.
+        blines = [ln for ln in block.split("\n") if ln.strip()]
+        first = blines[1].strip() if len(blines) > 1 and blines[0].strip() == "START" else (
+            blines[0].strip() if blines else "")
+        if first not in VALID_NOTE_TYPES:
+            bad_types.append(f"card {i}: {first!r}")
+    check(
+        "First line of every block is a valid note type name",
+        not bad_types,
+        "; ".join(bad_types[:4]) + (f" (+{len(bad_types)-4} more)" if len(bad_types) > 4 else "")
+        if bad_types
+        else "English9Qs (plugin reads note type from line 1)",
+        errors,
+    )
+
+    # 3c. The plugin pops the LAST line of a block for the `Tags:` prefix and
+    #     the `<!--ID: N-->` identifier. A trailing `t1:` line is fine, but a
+    #     stray trailing `|` or empty line shifts what the plugin sees.
+    #     (warning only — the note-type check above is the fatal one.)
+    weird_last = []
+    for i, (_, _, block) in enumerate(blocks, 1):
+        blines = [ln for ln in block.split("\n") if ln.strip()]
+        last = blines[-1].strip() if blines else ""
+        if not last or last.startswith("|"):
+            weird_last.append(f"card {i}: {last!r}")
+    check(
+        "Last line of every block is a normal field (warning)",
+        not weird_last,
+        "; ".join(weird_last) if weird_last else "",
+        warnings,
+    )
 
     # 4. CEFR values
     in_block_diff = []

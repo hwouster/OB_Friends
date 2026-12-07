@@ -845,55 +845,66 @@ verify_attribution.py --glob "episodes/*.md,entities/characters/*.md,concepts/*.
 - **Ross 的「字詞陷阱」（kinda pathe- → 硬掰成梵語）是本 vault 收錄的最高階語言喜劇**：說錯字 + 即席假造詞源
 
 
-## [2026-12-07] debug | S01E09/E10 卡片「同步不過去」— 根因 = File Hashes 快取被污染
 
-希恩哥回報「又同步不過去了」。**GitHub 端完全正常**（無未推送 commit、遠端=本地 91 檔、dry-run push = `Everything up-to-date`），問題在 Obsidian → Anki 這條線。
+## [2026-12-07] debug | S01E09/E10 卡片「同步不過去」— 真正根因 = block 第一行多了 `|`
 
-### 診斷鏈（4 步 pre-flight probe）
-
-| 檢查 | 結果 |
-|------|------|
-| `git log --branches --not --remotes` | 空 → GitHub 沒問題 |
-| `ssh -T git@github.com` | `Hi hwouster!` → SSH 正常 |
-| `Get-Process anki*` | anki.exe PID 35096 在跑 |
-| AnkiConnect `version` | `result=6` ✅ |
-| AnkiConnect `modelNames` / `deckNames` | 回真實內容 ✅ |
-| `deck:Friends::S01E09` 查詢 | **0 notes** |
-| 集合總計 | 122 notes / 243 cards |
-| `Friends::S01E0X` tag 分佈 | E01–E08 各 15 張，**E09/E10 = 0** |
+希恩哥回報「同步不過去」，第一次回報時我的診斷方向是 **File Hashes 快取**，清掉快取後重掃仍然 0 notes。第二輪才找到真正的根因。
 
 ### 真正的根因
 
-`data.json` 的 `File Hashes` 快取裡**已經有 s01e09.md / s01e10.md 的 md5，而且與目前檔案完全相符**。
+```diff
+  s01e06: 'English9Qs'   ← 有同步成功
+  s01e08: 'English9Qs'   ← 有同步成功
+  s01e09: '|English9Qs'  ← 多了個 | 垃圾桶符號
+  s01e10: '|English9Qs'  ← 多了個 | 垃圾桶符號
+```
 
-驗證方式：快取裡的 hash = `md5(檔案內容)`（用 md5/sha256/crlf 三種候選比對，只有 md5 命中），且與 `git show HEAD:episodes/s01e09.md` 的 md5 一致。
+**30 張卡（E09 + E10 全部）的中括號起始符號被我不小心寫成了 `|`，成了第一行的前綴。**
 
-`data.json` 的 mtime = **2026-12-07 22:34:42** —— 正好是本次工作期間。也就是說：
+plugin 的行為（`main.js` 的 `Note.getNoteType()`）：
 
-> **Obsidian 在我寫檔的同時開著，掃過 vault，把新檔案的 hash 寫進了快取，但那一次 Anki 端沒有建立任何 note。**
-> 快取一旦寫入，plugin 下次 Scan Vault 就判定「檔案沒變 → 跳過」，所以永遠不會重試。
+```js
+getNoteType() {
+    return this.split_text[0];   // 第一行 = note type
+}
+...
+if (!(fields_dict.hasOwnProperty(this.note_type))) {
+    this.no_note_type = true;
+    return;                      // → NOTE_TYPE_ERROR
+}
+```
 
-那一次為什麼失敗：8765 埠當時的持有者是 **`aqt`（附加元件管理員的 pythonw，PID 31496）**，不是 `anki.exe`。`anki.exe`（PID 35096）當時**沒有任何監聽中的 port**。AnkiConnect 的 web server 是 Anki 本體掛的，Anki 正在重啟 → plugin 的 addNote 全部失敗 → 但 plugin 仍然把 hash 寫了進去。
+`fields_dict` 的 key 是 `English9Qs`，沒有 `|English9Qs` → `no_note_type = true` → `parse()` 回傳 `NOTE_TYPE_ERROR` → `scanNotes()` 裡：
 
-### 為什麼不是「卡片格式錯」或「`<!--ID: -->` 的坑」
+```js
+else if (parsed.identifier == NOTE_TYPE_ERROR) {
+    console.warn("Did not recognise note type ", parsed.note.modelName, " in file ", this.path);
+}
+```
 
-- 兩集都是 **0 個 `<!--ID: -->`**，plugin 的 `ID Comments: true` 設定下，ID-less 檔案會走 ADD 路徑
-- S01E06 也是 0 個 ID，卻成功建立了 15 張 note → ID-less 不是問題
-- E08 的 note 在 Anki 裡 **37 個欄位全部正確對位**（title / content / Context / Obsidian Link / Q1 / A1 / t1… / topic / difficulty / pronunciation / example / audio），證明欄位映射與 block 格式都沒問題
-- E09/E10 的 block 結構與 E06 **完全一致**（同樣的 16 個 key、同樣的順序）
+**但這只是 console.warn，掃描流程照樣走完，最後還是印「All done!」** —— 30 張卡一張都沒建立，畫面上完全看不出來有錯。
+
+### 為什麼前面的檢查都沒抓到
+
+- `verify_episode_cards.py` 的 REQUIRED_FIELDS 是**子字串**檢查 → `"|English9Qs"` 裡面確實含有 `"English9Qs"` → **通過**
+- 逐字稿比對、`grep -c '^START$'` 計數 → 全部正常（格式完全正確，只是第一行多了個字元）
+- AnkiConnect 實測 addNote → 成功（Anki 端完全沒問題）
+- File Hashes 快取 → 確實是髒的，但**清掉只會讓 plugin 重掃，然後再次跳過 30 張卡**
+
+> 關鍵教訓：**「快取是髒的」是真的，但快取只是症狀不是病因。** 清快_cache → 重掃 → 0 notes → 說明病因在別處。
 
 ### 修正
 
-1. 備份 `data.json` → `data.json.bak_before_e09_e10_resync`
-2. **只刪掉 `episodes/s01e09.md` 與 `episodes/s01e10.md` 兩個 hash**（保留其他 71 個快取項目，避免全 vault 重掃）
-3. 實測 AnkiConnect 寫入能力：`addNote` → 成功（noteId 1796654515131）→ `deleteNotes` → 成功，測試筆記已清理
-4. 需要希恩哥在 Obsidian 按一次 **Scan Vault**（plugin 看到 hash 消失 → 會重新解析 → 建立 30 張 note）
-
-### 一個容易誤判的點
-
-`FILE TAGS: Friends::S01E09` 在這個 plugin 版本產生的是 **tag**，不是牌組名。集合裡只有兩個牌組（`預設` / `Default`），全部 243 張卡片都住在 `Default`，靠 tag 區分集數 —— E01–E08 一直就是這樣，所以 E09/E10 同步後行為會與前八集一致，**不需要**建立 `Friends::S01E0X` 牌組。
+1. 修掉 E09/E10 全部 30 個 block 的第一行 `|English9Qs` → `English9Qs`
+2. 清掉 e09/e10 的 File Hashes 條目（讓 plugin 重掃）
+3. **加強 `verify_episode_cards.py`：新增 check 3b —— 每個 block 的第一行必須是合法 note type 名**
+   （原腳本只做子字串檢查，抓不到這種前後綴污染）
+4. 驗證新 check 確實有效：拿壞掉的版本測 → `exit=1` 報出 15 張 `|English9Qs`；拿修好的版本測 → `exit=0`
 
 ### 教訓
 
-> **快取寫入 ≠ 寫入成功。** plugin 只看檔案 hash 沒變就跳過，它不知道（也不在乎）Anki 那邊有沒有真的建立 note。
-> 掃描後**一定要實際查 Anki 裡的 note 數量**（`findNotes` with tag query），不能只看 plugin 印「All done!」。
+> **plugin 讀的是「第一行的完整字串」，不是「有沒有包含某個字串」。**
+> 寫卡片時 block 第一行必須**精確**等於 `English9Qs`，任何前後綴都會讓整張卡被靜默跳過。
+>
+> 這也解釋了為什麼 `verify_episode_cards.py` 一直「通過」卻還是壞的：
+> **驗證器的檢查方式必須跟 plugin 的解析方式一致**，否則驗證器只會給假安全感。
