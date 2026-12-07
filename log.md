@@ -843,3 +843,57 @@ verify_attribution.py --glob "episodes/*.md,entities/characters/*.md,concepts/*.
 - **Chandler 的「nine years old」是全劇最精準的創傷壓縮**：一句話、一個年齡、一個南瓜派記憶
 - **David 是全劇唯一把談戀愛做成實驗的人**：連回答「were you planning on kissing me ever?」都要先說 "that's definitely a valid question"
 - **Ross 的「字詞陷阱」（kinda pathe- → 硬掰成梵語）是本 vault 收錄的最高階語言喜劇**：說錯字 + 即席假造詞源
+
+
+## [2026-12-07] debug | S01E09/E10 卡片「同步不過去」— 根因 = File Hashes 快取被污染
+
+希恩哥回報「又同步不過去了」。**GitHub 端完全正常**（無未推送 commit、遠端=本地 91 檔、dry-run push = `Everything up-to-date`），問題在 Obsidian → Anki 這條線。
+
+### 診斷鏈（4 步 pre-flight probe）
+
+| 檢查 | 結果 |
+|------|------|
+| `git log --branches --not --remotes` | 空 → GitHub 沒問題 |
+| `ssh -T git@github.com` | `Hi hwouster!` → SSH 正常 |
+| `Get-Process anki*` | anki.exe PID 35096 在跑 |
+| AnkiConnect `version` | `result=6` ✅ |
+| AnkiConnect `modelNames` / `deckNames` | 回真實內容 ✅ |
+| `deck:Friends::S01E09` 查詢 | **0 notes** |
+| 集合總計 | 122 notes / 243 cards |
+| `Friends::S01E0X` tag 分佈 | E01–E08 各 15 張，**E09/E10 = 0** |
+
+### 真正的根因
+
+`data.json` 的 `File Hashes` 快取裡**已經有 s01e09.md / s01e10.md 的 md5，而且與目前檔案完全相符**。
+
+驗證方式：快取裡的 hash = `md5(檔案內容)`（用 md5/sha256/crlf 三種候選比對，只有 md5 命中），且與 `git show HEAD:episodes/s01e09.md` 的 md5 一致。
+
+`data.json` 的 mtime = **2026-12-07 22:34:42** —— 正好是本次工作期間。也就是說：
+
+> **Obsidian 在我寫檔的同時開著，掃過 vault，把新檔案的 hash 寫進了快取，但那一次 Anki 端沒有建立任何 note。**
+> 快取一旦寫入，plugin 下次 Scan Vault 就判定「檔案沒變 → 跳過」，所以永遠不會重試。
+
+那一次為什麼失敗：8765 埠當時的持有者是 **`aqt`（附加元件管理員的 pythonw，PID 31496）**，不是 `anki.exe`。`anki.exe`（PID 35096）當時**沒有任何監聽中的 port**。AnkiConnect 的 web server 是 Anki 本體掛的，Anki 正在重啟 → plugin 的 addNote 全部失敗 → 但 plugin 仍然把 hash 寫了進去。
+
+### 為什麼不是「卡片格式錯」或「`<!--ID: -->` 的坑」
+
+- 兩集都是 **0 個 `<!--ID: -->`**，plugin 的 `ID Comments: true` 設定下，ID-less 檔案會走 ADD 路徑
+- S01E06 也是 0 個 ID，卻成功建立了 15 張 note → ID-less 不是問題
+- E08 的 note 在 Anki 裡 **37 個欄位全部正確對位**（title / content / Context / Obsidian Link / Q1 / A1 / t1… / topic / difficulty / pronunciation / example / audio），證明欄位映射與 block 格式都沒問題
+- E09/E10 的 block 結構與 E06 **完全一致**（同樣的 16 個 key、同樣的順序）
+
+### 修正
+
+1. 備份 `data.json` → `data.json.bak_before_e09_e10_resync`
+2. **只刪掉 `episodes/s01e09.md` 與 `episodes/s01e10.md` 兩個 hash**（保留其他 71 個快取項目，避免全 vault 重掃）
+3. 實測 AnkiConnect 寫入能力：`addNote` → 成功（noteId 1796654515131）→ `deleteNotes` → 成功，測試筆記已清理
+4. 需要希恩哥在 Obsidian 按一次 **Scan Vault**（plugin 看到 hash 消失 → 會重新解析 → 建立 30 張 note）
+
+### 一個容易誤判的點
+
+`FILE TAGS: Friends::S01E09` 在這個 plugin 版本產生的是 **tag**，不是牌組名。集合裡只有兩個牌組（`預設` / `Default`），全部 243 張卡片都住在 `Default`，靠 tag 區分集數 —— E01–E08 一直就是這樣，所以 E09/E10 同步後行為會與前八集一致，**不需要**建立 `Friends::S01E0X` 牌組。
+
+### 教訓
+
+> **快取寫入 ≠ 寫入成功。** plugin 只看檔案 hash 沒變就跳過，它不知道（也不在乎）Anki 那邊有沒有真的建立 note。
+> 掃描後**一定要實際查 Anki 裡的 note 數量**（`findNotes` with tag query），不能只看 plugin 印「All done!」。
