@@ -175,6 +175,10 @@ tags: [workplace, professional, intermediate, top-pick]
 | [[s01e05]] | *"Uh, listen, I just wanna thank you for this great opportunity."* | [[joey]] | 片場見導演時的禮貌開場（[[s01e06]] 重複出現） |
 | [[s01e06]] | *"Okay, everybody, we'd like to get this in one take, please."* | [[the-director]] | 好萊塢術語 |
 | [[s01e06]] | *"Lose the robe."* / *"No, that was clenching."* | [[the-director]] | 無主語指令句 = 真實片場節奏 |
+| [[s01e09]] | *"do you think it would be possible if I got a $100 advance in my salary?"* | [[rachel]] | ★★ **「do you think it would be possible + if I...」= 請款／請假最不冒犯的模板** |
+| [[s01e09]] | *"You're a terrible, terrible waitress. Really, really awful."* | Terry | ★ **重複同一個形容詞加重語氣**（主管評語的標準寫法）|
+| [[s01e10]] | *"He has a real job."* | [[angela]] | ★ 同一句在 [[s01e10]] 由 Monica 諷刺式回應（"I happen to know a Fun Bob."）|
+| [[s01e10]] | *"I happen to know a Fun Bob."* | [[chandler]] | ★★ **用一個廢話名字調侃對方的偏好** — 職場吐槽的最短形式 |
 
 ### C. 被開除 / 職場失敗
 
@@ -183,6 +187,9 @@ tags: [workplace, professional, intermediate, top-pick]
 | [[s01e05]] | *"No, yeah, no, ok, but not yet. I don't wanna seem too eager. One..."* | [[joey]] | **I don't wanna seem too eager = 談判時的緩衝語** |
 | [[s01e06]] | *"I got fired."* ／ *"Yeah, they said I acted too much with it."* | [[joey]] | **被動式（I got fired）避免主語**；they said = 不指名是誰說的 |
 | [[s01e06]] | *"Oh. Well, the way I see it, the guy's upset here, y'know? I mean, his wife's dead, his brother's missing... I think his butt would be angry here."* | [[joey]] | **自我辯護的三段式**：觀點 → 舉證 → 結論 |
+| [[s01e09]] | *"I didn't get the job."* → *"Ah, I'm gonna be one of his helpers."* | [[joey]] | ★ **用重新定義來掩飾降級**（聖誕老人 → 精靈助手）|
+| [[s01e10]] | *"Ah, I'm gonna be one of his helpers. It's just such a slap in the face, y'know?"* | [[joey]] | ★★ **用肢體比喻（slap in the face）表達被貶抑** — 最口語的職場委屈說法 |
+| [[s01e10]] | *"He's not even jolly, it's all political."* | [[joey]] | ★★ **用「it's all political」解釋影視圈的關係分配** — 比明說「他靠關係」更得體 |
 
 ### D. 職場歧視 / 否定
 
@@ -197,7 +204,10 @@ tags: [workplace, professional, intermediate, top-pick]
 2. **試鏡時的緩衝**：`I don't wanna seem too eager` — 談判時的標準句
 3. **被動式處理失敗**：`I got fired` / `they said I acted too much` — 不指名是誰做的
 4. **自我辯護三段式**：觀點 → 舉證 → 結論（[[joey]] 在 [[s01e06]] 的完整示範）
-5. **用規模說服他人**：`This is a real movie, and Al Pacino's in it, and that's big!` — 讓人重視你的價值
+5. **用規模說服他人**：`This is a real movie, and Al Pacino's in it, and that's big!`
+6. **把請求包裝成詢問**：`do you think it would be possible if I...` — 請款／請假／調班的萬用句（[[s01e09]]）
+7. **用肢體比喻說委屈**：`It's just such a slap in the face` — 降職、被拒時最口語的說法（[[s01e10]]）
+8. **用「it's all political」解釋黑箱作業**：`He's not even jolly, it's all political` — 比直接說「他靠關係」得體（[[s01e10]]） — 讓人重視你的價值
 
 ## 出现集数
 - [[s01e01]] — Chandler 抱怨输入数字、Rachel 找「job things」、Paul 拆穿 Monica 的谎言
@@ -206,6 +216,10 @@ tags: [workplace, professional, intermediate, top-pick]
 - [[s01e04]] — Ross 打给 George Stephopoulos、[[rachel]] 接待闺密
 - [[s01e05]] — Joey 假扮情侣追回 Angela、"He has a real job"、Bubblerta 的谈判
 - [[s01e06]] — Joey 进 Al Pacino 片场、被开除、导演的专业术语
+- [[s01e07]] — Chandler 的「Mental note」、Jill 的「Would you like to call somebody?」
+- [[s01e08]] — Shelley 介紹對象、Lowell 的「out of your league」
+- [[s01e09]] — **Rachel 的「advance on my salary」／「advance on my tips」**、Terry 的「terrible, terrible waitress」
+- [[s01e10]] — **Joey 的「it's all political」／「slap in the face」**、Chandler 的「I happen to know a Fun Bob.」
 
 ## 相关连结
 - [[hedges]] — 职场 hedge 必备

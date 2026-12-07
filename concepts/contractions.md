@@ -1,7 +1,7 @@
 ---
 title: Contractions（缩写）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [contraction, high-frequency, spoken-english]
 ---
@@ -63,21 +63,21 @@ tags: [contraction, high-frequency, spoken-english]
 
 > 資料來源：`raw/transcripts/s01e01.md` ~ `s01e08.md`，逐集正則計數。**這是真實台詞裡的出現次數，不是教科書估計值。**
 
-| 縮寫 | 全寫法 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
-|------|--------|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| **gonna** | going to | 9 | 15 | 9 | 5 | 10 | 10 | 2 | 6 | **66** |
-| **y'know** | you know | 10 | 12 | 13 | 5 | 0 | 17 | 1 | 8 | **66** |
-| **wanna** | want to | 7 | 2 | 4 | 5 | 5 | 5 | 0 | 3 | **31** |
-| **c'mon** | come on | 5 | 1 | 1 | 8 | 0 | 11 | 0 | 1 | **27** |
-| **kinda** | kind of | 6 | 4 | 1 | 2 | 4 | 0 | 1 | 1 | **19** |
-| **gotta** | got to | 7 | 1 | 3 | 2 | 2 | 1 | 0 | 1 | **17** |
-| **'cause** | because | 1 | 1 | 5 | 2 | 0 | 2 | 0 | 0 | **11** |
-| **whaddya** | what d'you | 0 | 1 | 2 | 2 | 0 | 2 | 0 | 1 | **8** |
-| **lemme** | let me | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | **3** |
-| **gimme** | give me | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | **3** |
-| **y'think** | you think | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | **1** |
+| 縮寫 | 全寫法 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | E09 | E10 | 總計 |
+|------|--------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| **gonna** | going to | 9 | 15 | 9 | 5 | 10 | 10 | 2 | 6 | 5 | **88** | **66** 
+| **y'know** | you know | 10 | 12 | 13 | 5 | 0 | 17 | 1 | 8 | 0 | **71** | **66** 
+| **wanna** | want to | 7 | 2 | 4 | 5 | 5 | 5 | 0 | 3 | 3 | **43** | **31** 
+| **c'mon** | come on | 5 | 1 | 1 | 8 | 0 | 11 | 0 | 1 | 0 | **29** | **27** 
+| **kinda** | kind of | 6 | 4 | 1 | 2 | 4 | 0 | 1 | 1 | 1 | **24** | **19** 
+| **gotta** | got to | 7 | 1 | 3 | 2 | 2 | 1 | 0 | 1 | 6 | **23** | **17** 
+| **'cause** | because | 1 | 1 | 5 | 2 | 0 | 2 | 0 | 0 | 3 | **17** | **11** 
+| **whaddya** | what d'you | 0 | 1 | 2 | 2 | 0 | 2 | 0 | 1 | 0 | **8** | **8** 
+| **lemme** | let me | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **3** | **3** 
+| **gimme** | give me | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **3** | **3** 
+| **y'think** | you think | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | **1** | **1** 
 
-**基礎對照（八集合計）：** `I'm` 207 次、`don't` 118 次、`can't` 37 次 — 這三個是所有集的地基，缺了會瞬間不像母語者。
+**基礎對照（十集合計）：** `I'm` 207 次、`don't` 118 次、`can't` 37 次 — 這三個是所有集的地基，缺了會瞬間不像母語者。
 
 **新增觀察：d'you（1 次）** — Chandler 的 *"Ross is smart and funny, d'you ever think that about him?"*，是 `do you` 的口語縮寫，八集裡第一次出現，值得留意。
 
@@ -126,6 +126,17 @@ tags: [contraction, high-frequency, spoken-english]
 
 ---
 
+**[[s01e09]]** — The One Where Underdog Gets Away
+- gotta ×6 — Monica: *"Ok, I'm gonna get my stuff."* / Rachel: *"I gotta go."* / Joey: *"It's like a tradition."*
+- gonna ×5 / wanna ×3 / 'cause ×3 — Monica: *"I'll make it just like Mom's."* / Rachel: *"do you think there's a possibility that you could give me an advance on my tips?"*
+- **本集 gotta（6）> gonna（5）** — 十集裡唯一一次；因為本集大量「我得去做某事」的行動台詞（Ross 要去廁所、Joey 要回機場）
+
+**[[s01e10]]** — The One With the Monkey
+- gonna ×17 — **十集新高**：Joey: *"Ah, I'm gonna be one of his helpers."* / Chandler: *"I'm not going to Minsk."* / Phoebe: *"Okay, now you're just kinda tidying."*
+- wanna ×9 — Phoebe: *"I just- I just wanna be with him all the time."* / David: *"I don't wanna go to Minsk..."*
+- y'know ×5 / kinda ×4 / sorta ×2 / 'cause ×3 / c'mon ×2
+- **本集是十集裡縮寫密度最高的一集**（gonna 17 + wanna 9 + y'know 5 + kinda 4 ≈ 35 次 / 229 行）
+
 ## 💡 進階觀察：whaddya vs whaddyou
 
 這兩個在 [[s01e06]] 同一集裡都出現，代表母語者會依語流自然切換：
@@ -160,6 +171,8 @@ tags: [contraction, high-frequency, spoken-english]
 - [[s01e06]] — y'know ×17、c'mon ×11、whaddya ×2、y'think ×1
 - [[s01e07]] — gonna ×2、y'know ×1、kinda ×1（本集縮寫密度最低）
 - [[s01e08]] — y'know ×8、gonna ×6、wanna ×3、whaddya ×1、**d'you ×1（八集唯一）**
+- [[s01e09]] — gotta ×6、gonna ×5、wanna ×3、'cause ×3（**gotta 反超 gonna，本集最高**）
+- [[s01e10]] — **gonna ×17（十集新高）**、wanna ×9、y'know ×5、kinda ×4、'cause ×3、sorta ×2
 
 ## 相关连结
 - [[slangs]] — 有些 slang 看起来像 contraction

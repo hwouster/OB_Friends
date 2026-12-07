@@ -1,7 +1,7 @@
 ---
 title: Rachel Green
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: character
 tags: [character, female, fashion, spoiled-then-grown]
 sources: [raw/transcripts/s01e01.md]
@@ -38,7 +38,7 @@ sources: [raw/transcripts/s01e01.md]
 
 ## 📊 S01E01–E06 逐集紀錄（2026-10-22 從真實台詞整理）
 
-> 台詞行數：**E01:43 / E02:38 / E03:26 / E04:43 / E05:37 / E06:15 / E07:43 / E08:18**（共 263 行）
+> 台詞行數：**E01:43 / E02:38 / E03:26 / E04:43 / E05:37 / E06:15 / E07:43 / E08:18 / E09:35 / E10:18**（共 316 行）
 > **E06 只有 15 行**（主線在 Chandler 與 Joey 身上），但她本人在 S01 是**觀點的輸出者** — 常扮演「總結全場」的角色。
 
 ### 逐集主線與代表台詞
@@ -53,6 +53,8 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e06]] | 幫 Chandler 加油打氣、批評 Monica | *"Oh, c'mon. She's a person, you can do it!"*<br>*"I dunno.. I-I thought it looked better there. And I- and also, it's an extra seat around the coffee table."*<br>*"Oh, Joey, you know what, no-one is gonna be able to tell."* | **鼓勵句（She's a person, you can do it!）**；結巴 + 疊加理由 = 辯解時的模式 |
 | [[s01e07]] | 停電中找貓 → 撞見 Paolo → 帶他回家 → "This is so un-me!" | *"Here, kitty-kitty. Here kitty-kitty. Where did you go, little kitty-kitty-kitty?"*<br>*"Everybody? Shh, shhh. Uhhh... Central Perk is proud to present the music of Miss Phoebe Buffay."*<br>*"Oh my God, you guys, what am I doing? What am I doing? This is so un-me!"*<br>*"Y'know, I know it's totally superficial and we have absolutely nothing in common, and we don't even speak the same language but Goooooooddddddd...."* | ★ **找貓的疊字召喚**（kitty-kitty / kitty-kitty-kitty）= 口語的「逗貓」專用語氣<br>★ **主持式開場白**（Everybody? Shh, shhh.）— 用噓聲控場<br>★ **「This is so un-me!」** = 自我懷疑的內心獨白<br>★ **自我覺察式否定**（totally superficial / nothing in common / don't even speak the same language）— 列出三個理由卻說「但是好好喔」 |
 | [[s01e08]] | 跟 Paolo 講電話炫耀、喪禮踩進泥、追問母親真相 | *"Bon giorno, caro mio."*<br>*"I'm talking to Rome."*<br>*"Oh no! My new Paolo shoes!"*<br>*"Do you think things would have been better if you'd just told her the truth?"*<br>*"Sure. I just sharpened her this morning."* | ★ **義大利語打招呼**（Bon giorno, caro mio）<br>★ **炫耀式重複**（I'm talking to Rome）— 連說兩次<br>★ **用一句話製造反轉**（I just sharpened her this morning）— 回應 Phoebe 對亡者的懷念<br>★ **追問式的關懷**（Do you think things would have been better if...） |
+| [[s01e09]] | 本集主線：跟老闆談預支薪資 → 跟客人開口 → 朋友湊錢買票 → 機場班機沒了 | *"do you think it would be possible if I got a $100 advance in my salary?"*<br>*"Does anybody need coffee?"*<br>*"I got the tickets! I got the tickets! Five hours from now, shoop, shoop, shoop."*<br>*"Oh, god, this is great! The plane is gone, so it looks like I'm stuck here with you guys."* | ★★ **用「do you think it would be possible」把請求包裝成詢問**<br>★ **用服務姿態（coffee）化解尷尬**<br>★ **「shoop, shoop, shoop」= Rachel 的最強口頭禪之一**（數錢） |
+| [[s01e10]] | 提議跨年 → Paolo 放鴿子 → 在機場被女司機毆打 → 跟 Monica 一起被打 | *"Hey, do you guys know what you're doing for New Year's?"*<br>*"Rome. Jerk missed his flight."*<br>*"this blonde planet with a pocketbook- starts yelling at me"*<br>*"...I think that bitch cracked my tooth."* | ★ **用「What are you doing for New Year's?」開啟跨年話題**<br>★ **「this blonde planet with a pocketbook」= 精準到刻薄的場景描寫**<br>★ **髒話放在最後** = 情緒最高點 |
 
 ### 她的口語統計特徵
 
@@ -79,6 +81,9 @@ sources: [raw/transcripts/s01e01.md]
 - [[s01e06]] — **15 行（最少）**；「She's a person, you can do it!」
 - [[s01e07]] — 43 行；找貓的疊字召喚、"This is so un-me"、Central Perk 主持開場
 - [[s01e08]] — 18 行；"I'm talking to Rome"、"My new Paolo shoes"、"I just sharpened her this morning"
+- [[s01e10]] — 18 行；"do you guys know what you're doing for New Year's?"、"Rome. Jerk missed his flight."、"cracked my tooth"
+- [[s01e10]] — 18 行；"do you guys know what you're doing for New Year's?"、"Rome. Jerk missed his flight."、"cracked my tooth"
+- [[s01e09]] — 35 行；"advance on my salary"、"Does anybody need coffee?"、"shoop, shoop, shoop"
 
 ## 相关连结
 - [[monica]] — 高中好友、室友

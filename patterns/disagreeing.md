@@ -1,7 +1,7 @@
 ---
 title: Expressing Disagreement（表达不同意）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: pattern
 tags: [disagreement, politeness, intermediate]
 ---
@@ -138,6 +138,11 @@ tags: [disagreement, politeness, intermediate]
 | [[s01e07]] | *"Well, it was the only thing to do there that didn't have a line."* | [[ross]] | ★ 用「事實上的唯一解」岔開話題 |
 | [[s01e08]] | *"No, I think some things are better left unsaid. I think it's nicer when people just get along."* | [[mrs-geller]] | ★★ **用「不說比較好」整套結束討論** — 全 vault 最成熟的婉拒 |
 | [[s01e08]] | *"No! Nonono, wait a sec. I may have something in the back."* | [[ross]] | ★ **No + Nonono 雙重否定立刻補救** |
+| [[s01e09]] | *"You're wrong."* | [[ross]] | ★ **兩個字的最短反駁** — 與 Monica 的「I am not wrong」形成乒乓 |
+| [[s01e09]] | *"I am not wrong."* | [[monica]] | ★ 對方重複「You're wrong」時的同一句反擊 |
+| [[s01e09]] | *"Because!"* | [[rachel]] | ★★ **用單字反問逼出對方的理由** — 全集最荒謬也最有效的辯論 |
+| [[s01e10]] | *"No, but I'm asking-"* / *"No, but I'm can't-"* | [[david]] | ★★ **「No, but」= 「我不是拒絕你，我是想聽你說完」** — 戀愛對話的標準打斷 |
+| [[s01e10]] | *"I'm not saying it was a good idea, I'm saying I snapped!"* | [[chandler]] | ★ **用「我不是說 X，我是說 Y」重新框定辯論** |
 
 ### 🔑 從六集提煉的不同意公式
 
@@ -160,6 +165,10 @@ tags: [disagreement, politeness, intermediate]
 - [[s01e04]] — 朋友间的小声反驳
 - [[s01e05]] — 大婶的 now you're kinda not、Ross 的打断、Joey 的「表面答应加条件」、Monica 的反问内涵
 - [[s01e06]] — Phoebe 的「Yeah, you are」、Chandler 的「Lose the other guys」、Aurora 的反问
+- [[s01e07]] — Chandler 的「Mental note」；Ross 的「I'm laying the groundwork」
+- [[s01e08]] — Monica 的「Define fun.」、Mrs. Geller 的「some things are better left unsaid」
+- [[s01e09]] — Ross「You're wrong.」、Rachel「Because!」（單字反問逼出理由）
+- [[s01e10]] — David「No, but I'm asking-」、Chandler「I'm not saying it was a good idea, I'm saying I snapped!」
 
 ## 相关连结
 - [[hedges]] — 软式不同意必配 hedge

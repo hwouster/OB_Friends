@@ -1,7 +1,7 @@
 ---
 title: Slangs（俚语）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [slang, casual, spoken-english]
 ---
@@ -97,22 +97,25 @@ tags: [slang, casual, spoken-english]
 |----|------|------|
 | **Blarrglarrghh** | （亂音，裝作說不出話） | [[s01e06]] Chandler: *"'Excuse me. Blarrglarrghh.'"* |
 | **Chand-lrr** | Aurora 念 Chandler 名字的梗 | [[s01e06]] — [[chandler]] |
-### 🔵 單集限定（了解就好，別硬學）
-
-| 詞 | 中文 | 出處 |
-|----|------|------|
-| **Blarrglarrghh** | （亂音，裝作說不出話） | [[s01e06]] Chandler: *"'Excuse me. Blarrglarrghh.'"* |
-| **Chand-lrr** | Aurora 念 Chandler 名字的梗 | [[s01e06]] — [[chandler]] |
 | **crapweasel** | 混帳王八蛋（臨時自創） | [[s01e07]] Ross: *"Do you know the word crapweasel?"* → *"That's funny, because you know, you are a huge crapweasel!"* — **兩個文化圈的人用一個假造的英文字互相拉近** |
 | **mayor of the zone** | 朋友區的市長 | [[s01e07]] Joey: *"Ross, you're mayor of the zone."* — 由 friend zone 升級而來的誇張 |
 | **eligible looters** | 有資格的洗劫者 | [[s01e07]] Monica: *"Who am I gonna meet in a blackout? Power company guys? Eligible looters?"* — 荒誕列舉 |
-| **vestibule / atrium** | 前室／中庭（建築詞） | [[s01e07]] Chandler: `Is it a vestibule? Maybe it's an atrium.` — 硬掰專業詞的尷尬喜劇 |
 | **vestibule / atrium** | 前室／中庭（建築詞） | [[s01e07]] Chandler: `Is it a vestibule? Maybe it's an atrium.` — 硬掰專業詞的尷尬喜劇 |
 | **homosexual hair** | 同性戀的頭髮（Chandler 專屬） | [[s01e08]] Phoebe: *"Yeah, you have homosexual hair."* — **用一個外觀特徵給人貼標籤**，本集最尖銳的笑點 |
 | **a quality** | 說不清但很特別的特質 | [[s01e08]] Monica: *"you have a quality"* → All: *"Yes. Absolutely. A quality."* — **用一個假答案敷衍朋友**的經典 |
 | **worm food** | 蟲的飼料（死後的委婉粗話） | [[s01e08]] Joey: *"You're gone! You're worm food!"* — 談死亡的最直接口語說法 |
 | **hearing disability** | 聽力障礙（Joey 的爛藉口） | [[s01e08]] Joey: *"Just a, uh... hearing disability."* — **用正式得離譜的醫學名詞掩飾尷尬** |
 | **waaay out of your league** | 遠遠超出你的層級 | [[s01e08]] Lowell: *"Yup, and waaay out of your league."* — out of your league 的加強版 |
+| **actor slash model** | 演員／模特 | [[s01e09]] Joey: *"As of today, I am officially Joey Tribbiani, actor slash model."* — **X slash Y 的疊加身分寫法，後成網路通用格式** |
+| **terrible, terrible waitress** | 爛透了的女招待 | [[s01e09]] Terry: *"You're a terrible, terrible waitress. Really, really awful."* — **重複同一個形容詞加重語氣** |
+| **Bobo the Sperm Guy** | 精子男（外號） | [[s01e09]] Susan: *"But um, we just refer to you as Bobo the Sperm Guy."* — 荒謬外號的延遲揭露 |
+| **a slap in the face** | 打臉的羞辱 | [[s01e10]] Joey: *"It's just such a slap in the face, y'know?"* — **用肢體比喻表達被貶抑** |
+| **it's all political** | 這全是關係分配的 | [[s01e10]] Joey: *"He's not even jolly, it's all political."* — 職場／娛樂圈黑話 |
+| **no-date pact** | 不約會的約定 | [[s01e10]] Chandler: *"I say this year, no dates, we make a pact."* — 自創團體契約 |
+| **I snapped** | 我崩潰了／我忍不住了 | [[s01e10]] Chandler: *"I snapped, okay? I couldn't handle the pressure and I snapped."* — **snap = 撐不住了** |
+| **valid question** | 合理的問題 | [[s01e10]] David: *"Uh, that's definitely a, uh, valid question."* — **迴避正面回答前的台階詞** |
+| **mentally undressed** | 在腦中脫掉衣服 | [[s01e10]] Sandy: *"it was probably the first time I ever mentally undressed an elf."* — 全劇最猛的搭訕台詞 |
+| **the bll is drrbing** | 牙齒被打裂（含混發音） | [[s01e10]] Rachel: *"Vrrbddy, the bll is drrbing."* — **被打掉牙齒時的含混說法** |
 
 ---
 
@@ -125,6 +128,8 @@ tags: [slang, casual, spoken-english]
 - [[s01e06]] — kook ×3、butt double、out of my league、Oh my God ×6、your shot、Chand-lrr、Blarrglarrghh
 - [[s01e07]] — friend zone、mayor of the zone、crapweasel、eligible looters、mental note、vestibule、perfection
 - [[s01e08]] — **homosexual hair、a quality、worm food、hearing disability、waaay out of your league**、Mardi Gras、brent mussberger
+- [[s01e09]] — **actor slash model、terrible, terrible waitress、Bobo the Sperm Guy**、shoop shoop shoop
+- [[s01e10]] — **a slap in the face、it's all political、no-date pact、I snapped、valid question、mentally undressed**
 
 ## 相关连结
 - [[contractions]] — slang 常伴随缩写

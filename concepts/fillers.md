@@ -1,7 +1,7 @@
 ---
 title: Fillers（语气词 / 填充词）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [filler, discourse-marker, casual]
 ---
@@ -54,6 +54,16 @@ tags: [filler, discourse-marker, casual]
 - 例：*"It was literally the worst."*
 - 例：*"Basically, I'm just tired."*
 
+**[[s01e09]]** — The One Where Underdog Gets Away
+- like ×14 — Rachel: *"I was just wondering, do you think there's a possibility that you could give me an advance on my tips?"* / Joey: *"What were you modeling for?"*
+- so ×10 / uh ×9 — Ross: *"Well, you were right. How can they do this to us, huh?"*
+- **um = 0** — 本集所有人都用 uh，Monica 的烹飪台詞（*"cider's mulling, turkey's turking, yams are yamming"*）節奏偏短促
+
+**[[s01e10]]** — The One With the Monkey
+- so ×22 — **十集新高**，主要集中在派對問答：Rachel: *"Hey, do you guys know what you're doing for New Year's?"*
+- like ×12 / uh ×11 / you know ×9 — David: *"I don't know. I don't know what I'm gonna do. I just- you decide."*
+- I dunno ×3 — Ross: *"Nah, I dunno... I think you reach a certain age..."*
+
 ## Tina 的观察
 
 - **Rachel 早期最爱用 "like"**（成长曲线明显，后期减少）
@@ -63,17 +73,17 @@ tags: [filler, discourse-marker, casual]
 
 ## 📊 S01E01–E06 實測填充詞頻率（2026-10-22 掃描）
 
-| 填充詞 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 | 主要角色 |
-|--------|-----|-----|-----|-----|-----|-----|-----|-----|------|----------|
-| **uh** | 6 | 27 | 12 | 21 | 40 | 16 | 3 | 16 | **141** | [[ross]] 思考時最頻 |
-| **um** | 18 | 19 | 19 | 15 | 8 | 7 | 12 | 4 | **102** | 全員通用 |
-| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | **49** | [[chandler]] 招牌（配合諷刺） |
-| **you know** | 6 | 4 | 7 | 2 | 18 | 3 | 8 | 5 | **53** | [[phoebe]] 最愛講八卦時 |
-| **like**（, like / like,） | 9 | 6 | 9 | 7 | 6 | 4 | 6 | 14 | **61** | [[rachel]] 早期大戶 |
-| **erm** | 0 | 5 | 0 | 0 | 3 | 2 | 0 | 0 | **10** | 英式/略書 spelling |
-| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | **12** | 也算 hedge |
-| **or something** | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **2** | [[s01e01]] |
-| **I dunno** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | **6** | [[ross]] / [[phoebe]] 不確定時 |
+| 填充詞 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | E09 | E10 | 總計 | 主要角色 |
+|--------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|----------|
+| **uh** | 6 | 27 | 12 | 21 | 40 | 16 | 3 | 16 | 9 | 11 | **161** | [[ross]] 思考時最頻 |
+| **um** | 18 | 19 | 19 | 15 | 8 | 7 | 12 | 4 | 0 | 4 | **106** | 全員通用 |
+| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | 4 | 4 | **57** | [[chandler]] 招牌（配合諷刺） |
+| **you know** | 6 | 4 | 7 | 2 | 18 | 3 | 8 | 5 | 9 | 9 | **71** | [[phoebe]] 最愛講八卦時 |
+| **like**（, like / like,） | 9 | 6 | 9 | 7 | 6 | 4 | 6 | 14 | 14 | 12 | **87** | [[rachel]] 早期大戶 |
+| **erm** | 0 | 5 | 0 | 0 | 3 | 2 | 0 | 0 | 0 | 0 | **10** | 英式/略書 spelling |
+| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | 3 | 2 | **17** | 也算 hedge |
+| **or something** | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **2** | [[s01e01]] |
+| **I dunno** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 3 | **9** | [[ross]] / [[phoebe]] 不確定時 |
 
 **注意：y'know 57 次**（見 [[contractions]]）— 這個總量比 you know 還高，是 Friends 台詞口感的關鍵。
 
@@ -116,6 +126,8 @@ tags: [filler, discourse-marker, casual]
 - [[s01e06]] — uh 16、I mean 10
 - [[s01e07]] — um 12、you know 8（**um 密度高於 uh**，與前六集相反）
 - [[s01e08]] — uh 16、like 14、**I dunno 6**（Ross 悲傷時的結巴密度最高）
+- [[s01e09]] — like 14、so 10、uh 9、you know 9（**um 為 0**，全場改用 uh）
+- [[s01e10]] — so 22、like 12、uh 11、you know 9、**I dunno 3**（Ross 的結巴回歸）
 
 ## 相关连结
 - [[discourse-markers]] — 进阶版的 filler

@@ -1,7 +1,7 @@
 ---
 title: Phrasal Verbs（片语动词）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [phrasal-verb, intermediate, must-know]
 ---
@@ -52,6 +52,15 @@ tags: [phrasal-verb, intermediate, must-know]
 - **point out** — 指出
 - **look into** — 调查
 
+**[[s01e09]]** — The One Where Underdog Gets Away
+- **get away** — Chandler: *"The most unbelievable thing has happened. Underdog has just gotten away."* ← **標題直接用片語動詞**，這是全劇少數「片語動詞當動詞用」的寫法
+- pick up — Ross: *"Oh, I uh, just came by to pick up my skull. Well, not mine, but..."* ← 用 pick up 委婉掩飾「我來拿回我的頭骨」
+- look out — Phoebe: *"Look out, incoming pumpkin pie!"*
+
+**[[s01e10]]** — The One With the Monkey
+- **break up ×2** — David: *"Because if I go it means I have to break up with you, and I can't break up with you."* ← 全片最有情感重量的一次 break up
+- check in — Ross: *"I'm not saying he has to spend the whole evening with me, but at least check in."* ← 對猴子說的，用在「人也該偶爾回來看看」
+
 ## Tina 的 Anki 卡片建议
 
 每集抽 3 张 phrasal verb 卡，**优先选职场、日常常用**的。
@@ -73,6 +82,12 @@ tags: [phrasal-verb, intermediate, must-know]
 | **get in** | 進入、爬進 | [[s01e08]] Ross 鑽進 Nana 的衣櫃：*"All I need to do is reach over and put it in my mouth"* 前的動作 → 掉落 → *"Here's my retainer!"* — 家具用語 |
 | **look at** | 看 | [[s01e08]] Ross：*"I have shown you everything we have."* — 挑選遺體衣物時；也在 Central Perk 看舊照片 |
 | **grow up** | 長大 | [[s01e08]] Ross：*"Yes, yes, fine, that is my penis. Can we be grown-ups now?"* — 用「長大」來要求對方停止逗弄 |
+| **get away** | 逃脫、掙脫 | [[s01e09]] Chandler：*"The most unbelievable thing has happened. Underdog has just gotten away."* — **本集標題就是這個片語動詞**（卡通角色掙脫了氣球）|
+| **pick up** | 拿回、取（東西） | [[s01e09]] Ross：*"Oh, I uh, just came by to pick up my skull. Well, not mine, but..."* — 委婉的「來拿回東西」|
+| **break up** | 分手 | [[s01e10]] David：*"Because if I go it means I have to break up with you, and I can't break up with you."* — **用 break up 表達「為你留下」的邏輯鏈** |
+| **check in** | 打個招呼、報到 | [[s01e10]] Ross：*"I'm not saying he has to spend the whole evening with me, but at least check in."* — 對動物（也對人）表達「我還在這裡」|
+| **look out** | 小心 | [[s01e09]] Phoebe：*"Look out, incoming pumpkin pie!"* — 朋友間的即時警告|
+| **put out** | 熄滅（火）／滅火 | [[s01e10]] Max：*"Yoko."* → 派對上把火源移開的用語 |
 
 ### 逐集真實例句
 
@@ -108,6 +123,8 @@ tags: [phrasal-verb, intermediate, must-know]
 - [[s01e06]] — fan out、act too much with it
 - [[s01e07]] — check on、look for、shut up（本集密度再次偏低）
 - [[s01e08]] — get in、look at、grow up（**連續第三集偏低**，片語動詞非 Friends 口語主力）
+- [[s01e09]] — **get away、pick up、look out**（本集片語動詞回升，標題就是 get away）
+- [[s01e10]] — **break up ×2、check in、put out**（連續第五集偏低，片語動詞確非 Friends 口語主力）
 
 ## 相关连结
 - [[patterns/workplace]] — 职场片语动词特别多

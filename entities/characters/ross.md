@@ -1,7 +1,7 @@
 ---
 title: Ross Geller
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: character
 tags: [character, male, scientist, divorced]
 sources: [raw/transcripts/s01e01.md]
@@ -38,7 +38,7 @@ sources: [raw/transcripts/s01e01.md]
 
 ## 📊 S01E01–E06 逐集紀錄（2026-10-22 從真實台詞整理）
 
-> 台詞行數：**E01:38 / E02:63 / E03:33 / E04:40 / E05:40 / E06:22 / E07:53 / E08:48**（共 337 行）
+> 台詞行數：**E01:38 / E02:63 / E03:33 / E04:40 / E05:40 / E06:22 / E07:53 / E08:48 / E09:36 / E10:29**（共 402 行）
 > **E02 有 63 行，是他的最高紀錄**（那一集他被洗腦去探測器檢，全靠他講）；**E06 只有 22 行**（主線不在他身上）。
 
 ### 逐集主線與代表台詞
@@ -53,6 +53,8 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e06]] | 幫 Chandler 分析感情、安慰 Joey | *"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-"*<br>*"Yeah, I mean... I think when it's your shot, y'know, you-you know it's your shot. Did it... feel like your shot..?"*<br>*"Because you're a kook! Instead you wait until they send you a notice."* | **用學術詞逃避（anthropologically speaking）**；結巴（when it's your shot）= 溫柔的關心 |
 | [[s01e07]] | 打算跟 Rachel 告白 → 被貓打斷 → 跟 Paolo 搶身高對峙 | *"Passion is way overrated."*<br>*"Eventually, it kind of... burns out. But hopefully, what you're left with is trust, and security, and... well, in the case of my ex-wife, lesbianism."*<br>*"I'm taking my time, alright? I'm laying the groundwork."*<br>*"Rachel and I... we're kind of a thing."*<br>*"Do you know the word crapweasel?"*<br>*"That's funny, because you know, you are a huge crapweasel!"* | ★ **用理論逃避告白**（Passion is way overrated）— 本集最典型的「學術式逃避」<br>★ **用荒謬的邏輯鏈接辯護**（trust, and security, and... lesbianism）<br>★ **自創罵人詞**（crapweasel）— 用「測試你懂不懂這個詞」來拉近與外國人的關係<br>★ **搶身高** = 用肢體語言處理地位焦慮 |
 | [[s01e08]] | 本集台詞最多（48 行）：Nana 的離世、掉進衣櫃、挑遺體衣物、掉進墳墓 | *"She's not- past, she's present, she's back."*<br>*"I have shown you everything we have. Unless you want your mother to spend eternity in a lemon yellow pant-suit, go with the burgundy."*<br>*"It's like Mardi Gras without the paper mache heads."*<br>*"I'm fine. Just-just... having my worst fear realised..."*<br>*"Yes, yes, fine, that is my penis. Can we be grown-ups now?"* | ★★ **本集是他情緒最重的一集**（Nana 的死）<br>★ **過去式翻成現在式**（not past, she's present）= 全劇最精準的語意急轉<br>★ **長句 + 服飾細節的滑稽對比**（lemon yellow pant-suit / go with the burgundy）<br>★ **尷尬時的投降句**（Can we be grown-ups now?） |
+| [[s01e09]] | 父母去了 Puerto Rico → 對著 Carol 的肚子唱歌 → 最後自己一個人 | *"Well, you were right. How can they do this to us, huh? It's Thanksgiving."*<br>*"Ok, ok, ok, ok, here goes. You know, I, you know, can't do this. Uh, this is too weird. I feel stupid."*<br>*"Here we come, walkin' down the-this doesn't smell like Mom's."*<br>*"And hey, here's to a lousy Christmas."* | ★ **用學者式的反問抱怨命運**（How can they do this to us?）<br>★ **對著肚子唱歌的尷尬與真誠並存**<br>★ **「this doesn't smell like Mom's」= 用嗅覺判斷家庭缺席** |
+| [[s01e10]] | 帶猴子 Marcel 回家 →「kinda pathe-」的字詞陷阱 → 猴子不理他 → 唯一被剩下的人 | *"I think you reach a certain age, having a roommate is kinda pathe- (Realises) ....sorry, that's, that's 'pathet', which is Sanskrit for 'really cool way to live'."*<br>*"Nah, I dunno..."*<br>*"Oh, it's-it's Marcel. He keeps shutting me out, y'know?"*<br>*"Perfect. Perfect. So now everybody's getting kissed but me."* | ★★ **「字詞陷阱」= 說錯字硬掰成外語詞**（本集最漂亮的喜劇）<br>★ **把被排除的感覺轉移到動物身上**（he keeps shutting me out）<br>★ **「Perfect. Perfect.」的重複 = 認命的語氣** |
 
 ### 他的口語統計特徵
 
@@ -79,6 +81,9 @@ sources: [raw/transcripts/s01e01.md]
 - [[s01e06]] — 22 行（最少）；「monogamy」學術逃避、「your shot」安慰 Joey
 - [[s01e07]] — **53 行（本 vault 最高）**；"Passion is way overrated"、"I'm laying the groundwork"、crapweasel
 - [[s01e08]] — **48 行**；"she's not past, she's present, she's back"、lemon yellow pant-suit、"your worst fear realised"
+- [[s01e10]] — 29 行；"kinda pathe-"、"he keeps shutting me out"、"everybody's getting kissed but me"
+- [[s01e10]] — 29 行；"kinda pathe-"、"he keeps shutting me out"、"everybody's getting kissed but me"
+- [[s01e09]] — 36 行；"How can they do this to us?"、"this doesn't smell like Mom's"、"here's to a lousy Christmas"
 
 ## 相关连结
 - [[monica]] — 他妹妹

@@ -1,7 +1,7 @@
 ---
 title: Hedges（模糊化用语）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [hedge, politeness, intermediate]
 ---
@@ -60,23 +60,38 @@ tags: [hedge, politeness, intermediate]
 - "Do you have any idea...?"（你有没有什么想法...）
 - "Any chance you could...?"（你有没有可能...）
 
+**[[s01e09]]** — The One Where Underdog Gets Away
+- 直接版本：`I need an advance on my salary.`（示意）
+  **hedge →** Rachel: *"I was just wondering, do you think there's a possibility that you could give me an advance on my tips?"* ← **用 possibility 把請求整句降級**
+- 直接版本：`I don't want to sing to your belly.`（示意）
+  **hedge →** Ross: *"Ok, ok, ok, ok, here goes. You know, I, you know, can't do this. Uh, this is too weird. I feel stupid."*
+- kind of ×3 — Joey: *"That's not a question. But my mom always makes them. It's like a tradition."*
+
+**[[s01e10]]** — The One With the Monkey
+- 直接版本：`I want to stay with you.`（示意）
+  **hedge →** David: *"I don't know. I don't know what I'm gonna do. I just- you decide."* ← **「把決定權推回去」是最高級的 hedge**
+- 直接版本：`You're going to Minsk.`（示意）
+  **hedge →** Phoebe: *"Oh, you are so going to Minsk. You belong in Minsk. You can't stay here just 'cause of me."*
+- **I think ×5（十集新高）** — David: *"But, see, I wanted it to be this phenomenal kiss that happened at this phenomenal moment..."*
+- kinda ×4 / I dunno ×3 — Ross: *"Nah, I dunno... I think you reach a certain age, having a roommate is kinda pathe-"*
+
 ## Tina 的 Anki 卡片建议
 
 每集视情境抽 1 张，重点是「把直接句换成 hedge 版本」的练习。
 
 ## 📊 S01E01–E06 實測模糊語頻率（2026-10-22 掃描）
 
-| 模糊語 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
-|--------|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| **maybe** | 8 | 0 | 2 | 2 | 4 | 2 | 1 | 7 | **26** |
-| **kinda** | 6 | 4 | 1 | 2 | 4 | 0 | 1 | 1 | **19** |
-| **a little** | 4 | 3 | 6 | 1 | 2 | 1 | 2 | 1 | **20** |
-| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | **12** |
-| **probably** | 4 | 1 | 1 | 1 | 0 | 0 | 2 | 1 | **10** |
-| **I guess** | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | **4** |
-| **I dunno** | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 6 | **9** |
-| **I suppose** | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | **2** |
-| **I think** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | **7** |
+| 模糊語 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | E09 | E10 | 總計 |
+|--------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| **maybe** | 8 | 0 | 2 | 2 | 4 | 2 | 1 | 7 | 0 | 0 | **26** 
+| **kinda** | 6 | 4 | 1 | 2 | 4 | 0 | 1 | 1 | 1 | 4 | **24** 
+| **a little** | 4 | 3 | 6 | 1 | 2 | 1 | 2 | 1 | 3 | 3 | **26** 
+| **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | 3 | 2 | **17** 
+| **probably** | 4 | 1 | 1 | 1 | 0 | 0 | 2 | 1 | 0 | 0 | **10** 
+| **I guess** | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | **4** 
+| **I dunno** | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 6 | 0 | 3 | **12** 
+| **I suppose** | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | **2** 
+| **I think** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 3 | 5 | **15** 
 
 ### 逐集例句 — 把直接句換成 hedge 版本
 
@@ -129,6 +144,8 @@ tags: [hedge, politeness, intermediate]
 - [[s01e06]] — I suppose 1、I dunno 1、a little 1
 - [[s01e07]] — kind of 4、a little 2、probably 2、kinda 1（**「a thing」是全 vault 最成功的關係 hedge**）
 - [[s01e08]] — **maybe 7 / I dunno 6 / I think 7**（八集 hedge 密度最高：悲傷 + 拒絕的雙重場合）
+- [[s01e09]] — kind of 3、a little 3、I think 3（**maybe 為 0**，本集語氣偏直接）
+- [[s01e10]] — **I think 5、kinda 4、a little 3、I dunno 3、kind of 2**（David 的科學家式謹慎是本集 hedge 主力）
 
 ## 相关连结
 - [[fillers]] — 模糊用法很多是 filler

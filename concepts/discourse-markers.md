@@ -1,7 +1,7 @@
 ---
 title: Discourse Markers（语用标记）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [discourse-marker, advanced, conversation-flow]
 ---
@@ -68,26 +68,38 @@ tags: [discourse-marker, advanced, conversation-flow]
 - **Wow** — 哇
 - **Really?** — 真的吗
 
+**[[s01e09]]** — The One Where Underdog Gets Away
+- Well 9 — Ross: *"Well, you were right. How can they do this to us, huh?"* — **用 Well 開頭承接壞消息**
+- All right 5 — Monica: *"All right, that's it. You know what? Just get out of my way and stop moping."*
+- Look 4 — Joey: *"Look, I uh, I just wanna thank you for this great opportunity."*（E10）
+- I mean 4 — Chandler: *"I mean, if you'd gone to Vail, and if you guys'd been with your family..."*
+
+**[[s01e10]]** — The One With the Monkey
+- **Okay ×16（十集新高）** — Chandler: *"Okay, what the hell, what the hell."* / David: *"Okay, okay, okay."* — 本集的 Okay 幾乎全是「用來強迫自己往下走」的轉折點
+- So 9 — Rachel: *"Hey, do you guys know what you're doing for New Year's?"*
+- C'mon 3 — Ross: *"C'mon, this was a pact! This was your pact!"*
+- **Look / Listen / Anyway 全部為 0** — 本集沒有「換話題」需求，全劇都在同一條時間線上
+
 ## Tina 的 Anki 卡片建议
 
 每集抽 1-2 张 discourse marker 卡，重点是「使用情境」而非单纯背定义。
 
 ## 📊 S01E01–E06 實測語用標記頻率（2026-10-22 掃描）
 
-| 標記 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | 總計 |
-|------|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| **Well,** | 10 | 17 | 15 | 15 | 17 | 15 | 11 | 10 | **110** |
-| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | **49** |
-| **C'mon** | 5 | 1 | 1 | 8 | 0 | 11 | 0 | 1 | **27** |
-| **Look,** | 7 | 3 | 3 | 8 | 2 | 1 | 0 | 1 | **25** |
-| **So,** | 3 | 7 | 0 | 2 | 6 | 4 | 3 | 5 | **30** |
-| **All right** | 5 | 2 | 2 | 0 | 9 | 0 | 0 | 1 | **19** |
-| **Anyway(,)** | 7 | 8 | 0 | 1 | 6 | 0 | 0 | 0 | **22** |
-| **Listen,** | 2 | 1 | 1 | 2 | 1 | 3 | 0 | 2 | **12** |
-| **Okay, so** | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | **3** |
-| **Actually,** | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | **5** |
-| **By the way** | 0 | 0 | 0 | 1 | 1 | 0 | 1 | 1 | **4** |
-| **Here's the thing** | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | **2** |
+| 標記 | E01 | E02 | E03 | E04 | E05 | E06 | E07 | E08 | E09 | E10 | 總計 |
+|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
+| **Well,** | 10 | 17 | 15 | 15 | 17 | 15 | 11 | 10 | 9 | 4 | **123** 
+| **I mean** | 6 | 7 | 9 | 4 | 5 | 10 | 3 | 5 | 4 | 4 | **57** 
+| **C'mon** | 5 | 1 | 1 | 8 | 0 | 11 | 0 | 1 | 0 | 3 | **30** 
+| **Look,** | 7 | 3 | 3 | 8 | 2 | 1 | 0 | 1 | 4 | 0 | **29** 
+| **So,** | 3 | 7 | 0 | 2 | 6 | 4 | 3 | 5 | 6 | 9 | **45** 
+| **All right** | 5 | 2 | 2 | 0 | 9 | 0 | 0 | 1 | 5 | 0 | **24** 
+| **Anyway(,)** | 7 | 8 | 0 | 1 | 6 | 0 | 0 | 0 | 0 | 0 | **22** 
+| **Listen,** | 2 | 1 | 1 | 2 | 1 | 3 | 0 | 2 | 0 | 0 | **12** 
+| **Okay, so** | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 16 | **19** 
+| **Actually,** | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | **5** 
+| **By the way** | 0 | 0 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | **4** 
+| **Here's the thing** | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | **2** 
 
 **Well, 是全劇最高頻的 discourse marker（89 次，六集每集都有 10+）** — 它的功能不是「開場」，而是**保留態度的軟化詞**：不同意之前先 Well、尷尬時先 Well、解釋前先 Well。
 
@@ -131,6 +143,8 @@ tags: [discourse-marker, advanced, conversation-flow]
 - [[s01e06]] — Well 15、C'mon 11、I mean 10
 - [[s01e07]] — Well 11（**C'mon / Look / Listen 全為 0**，本集無催促情節）
 - [[s01e08]] — Well 10、So 5、Listen 2、C'mon 1（marker 全面恢復）
+- [[s01e09]] — Well 9、So 6、All right 5、Look 4、I mean 4（C'mon 為 0，無催促情節）
+- [[s01e10]] — **Okay 16**、So 9、Well 4、I mean 4、C'mon 3（**Okay 首次成為主力 marker**）
 
 ## 相关连结
 - [[fillers]] — I mean / C'mon 同時也是 filler

@@ -1,7 +1,7 @@
 ---
 title: Cultural References（文化梗）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: concept
 tags: [cultural-reference, advanced, american-culture]
 ---
@@ -69,6 +69,20 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 | **Brooklyn** | 紐約市區 | [[s01e05]] / [[s01e06]] — Chandler: *"Once I got on the subway, right, and it was at night, and I rode it all the way to **Brooklyn**... just for the hell of it."* — 紐約地標，Ross/Monica 家也在長島 |
 | **Victoria's Secret** | 美國內衣／時尚品牌 | [[s01e07]] Chandler: *"Oh my God, it's that Victoria's Secret model. Something... something Goodacre."* — 1990 年代美國女性對「時尚icon」的集體記憶 |
 | **It's a Small World After All** | 迪士尼主題樂園旋轉木馬 | [[s01e07]] Ross: *"Disneyland, 1989, 'It's a Small World After All.'"* — 美國世代共同記憶的經典遊樂設施 |
+| **Underdog** | 美國卡通角色 | [[s01e09]] Chandler: *"The most unbelievable thing has happened. Underdog has just gotten away."* — 1960 年代美國超人氣卡通，本集標題的來源 |
+| **Aramis / Obsession** | 90 年代男性古龍水／女性香水 | [[s01e09]] Joey: *"You were the Obsession girl, right? I was the Aramis guy."* — 搭訕時用品牌名假裝熟識，是典型的美式社交套路 |
+| **Macy's** | 紐約百年百貨 | [[s01e09]] Joey: *"Yeah, at Macy's."* — 同時是 Underdog 氣球遊行的終點 |
+| **Vail** | 科羅拉多滑雪勝地 | [[s01e09]] Rachel: *"See, every year we go skiing in Vail, and normally my father pays for my ticket..."* — 美國中產階級的家庭滑雪地 |
+| **Puerto Rico** | 美國屬地 | [[s01e09]] Monica: *"Hey, Ross, did you know Mom and Dad are going to Puerto Rico for Thanksgiving?"* — 90 年代美國人冬季渡假首選 |
+| **Ugly Naked Guy / Ugly Naked Gal** | 隔壁鄰居（喜劇角色） | [[s01e09]] Phoebe: *"Ugly Naked Guy's taking his turkey out of the oven. Oh my god. He's not alone. Ugly Naked Guy's having Thanksgiving dinner with Ugly Naked Gal."* — **Monica 公寓的固定笑點角色**，本集首次有了搭檔 |
+| **Thanksgiving / turkey** | 美國感恩節 | [[s01e09]] 全集 18 次 turkey/Thanksgiving — **本集是 S01 第一個完整呈現美國感恩節的集數** |
+| **Funyuns** | 美國零食 | [[s01e09]] Monica: *"your family size bag of Funyuns."* — Chandler 的「感恩節傳統餐」 |
+| **Dick Clark / Times Square** | 跨年倒數主持人／時報廣場 | [[s01e10]] Dick Clark: *"Hi, this is Dick Clark, live in Times Square. We're in a virtual snowstorm of confetti here in Times Square..."* — **美國跨年的全民儀式** |
+| **Minsk** | 白俄羅斯首都 | [[s01e10]] Max: *"Well, if you see him, tell him to pack his bags. We are going to Minsk."* / *"Minsk. It's in Russia."* — 冷僻地點的喜劇效果（他還要特地解釋一次）|
+| **Daryl Hannah** | 好萊塢女演員 | [[s01e10]] David: *"Yeah, I liked her in Splash, a lot, but not so much in- in Wall Street, I thought she had kind of a hard quality."* — 用來做「傳統美 vs 另一種美」的對照 |
+| **An Officer and a Gentleman** | 1982 電影 | [[s01e10]] Phoebe: *"Oh! Did you ever see An Officer and a Gentleman?"* — **電影比喻是 Phoebe 描述「理想對象」的固定手法** |
+| **Santa / elf** | 聖誕節角色 | [[s01e10]] Joey: *"Ah, I'm gonna be one of his helpers."* — 電影百貨的聖誕季臨時工，90 年代美國人熟悉的兼職 |
+| **Yoko** | Yoko Ono（披頭四世） | [[s01e10]] Max: *"Yoko."* — 對 Phoebe 說的一句對抗式暱稱 |
 | **Chanukah / menorah** | 猶太光明節／燭台 | [[s01e07]] Joey: *"Well, Chandler's old roomate was Jewish, and these are the only candles we have, so... Happy Chanukah, everyone."* — 美國多元文化梗（也帶有「猶太不能在室內點蠟燭」的喜劇誤用） |
 | **Rabbi** | 拉比（猶太宗教領袖） | [[s01e07]] Ross: *"And officiating at tonight's blackout, is Rabbi Tribbiani."* — 把 Joey 當拉比，是「臨時頭銜」的喜劇用法 |
 | **New York City public library** | 紐約市立圖書館 | [[s01e07]] Joey: *"my weirdest place would have to be... the women's room on the second floor of the New York CIty public library."* — 都市場所梗 |
@@ -96,6 +110,8 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 - [[s01e06]] — **文化梗最密集**：Al Pacino ×4、Freud ×3、Raggedy Ann、Grinch、Estelle Leonard、Richard Leakey、Yammon、Brooklyn
 - [[s01e07]] — Victoria's Secret、It's a Small World After All、Chanukah、Rabbi Tribbiani、New York City public library、Disneyland 1989
 - [[s01e08]] — Mardi Gras、Brent Mussberger、Giants-Cowboys、Java Joe's、Sweet 'n' Lo's、Financial Services
+- [[s01e09]] — **Thanksgiving / turkey（18 次）**、Underdog、Aramis / Obsession、Macy's、Vail、Puerto Rico、Ugly Naked Guy、Funyuns
+- [[s01e10]] — **Dick Clark / Times Square（跨年儀式）**、Minsk、Daryl Hannah / Splash / Wall Street、An Officer and a Gentleman、Santa / elf、Yoko
 
 ## 相关连结
 - [[slangs]] — 有些 slang 来自文化梗（butt double 就是演員生態的產物）

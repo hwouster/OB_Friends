@@ -1,7 +1,7 @@
 ---
 title: Daily Greetings & Small Talk（日常寒暄）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: pattern
 tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 ---
@@ -145,6 +145,12 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 | [[s01e07]] | *"See ya."* | [[jill]] — 最隨意的道別 |
 | [[s01e08]] | *"Okay, goodbye..."* | [[shelley]] — ★ **尷尬退場的「假道別」**（邊退邊說） |
 | [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] — ★ 事後補來的道歉開場 |
+| [[s01e09]] | *"Hey, Monica, I got a question."* | [[joey]] | ★ 招呼 + 立刻給一個小請求（跟 [[s01e01]] 的「Hey Pheebs, you wanna help?」同一結構） |
+| [[s01e09]] | *"Ok, ok, that's fine. Fine. Hey, I'm sorry about that spill before."* | [[rachel]] | ★ 被拒絕後立刻換一個新話題（最實際的尷尬轉場） |
+| [[s01e10]] | *"Hey, do you guys know what you're doing for New Year's?"* | [[rachel]] | ★★ **「節日計劃」是英美最穩定的閒聊開場**（回答零壓力，且自然引出「你有約嗎」） |
+| [[s01e10]] | *"Hi, I'm Sandy."* | [[sandy]] | ★ **最簡單的自我介紹：只報名字** |
+| [[s01e10]] | *"Hey everybody! It's Fun Bobby!"* | [[monica]] | ★ 開門前先報名字 + 名字前綴（Fun Bobby 的綽號） |
+| [[s01e10]] | *"C'mon in!"* | [[joey]] | ★ 招呼對方進門的標準說法 |
 
 ### 🔑 從六集提煉的寒暄公式
 
@@ -166,6 +172,10 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 - [[s01e04]] — "Let's play Twister!"（用遊戲開場）
 - [[s01e05]] — "Were we at the same table? It's like... cocktails in Appalachia."
 - [[s01e06]] — "She's a person, you can do it!"、"How was your date, 'Chand-lrr'?"、"Night."
+- [[s01e07]] — Rachel 主持式開場「Everybody? Shh, shhh」、Jill「Hi Mom, it's Jill.」
+- [[s01e08]] — Shelley「Hey gorgeous, how's it going?」、Ross「How we doing, you guys ready?」
+- [[s01e09]] — Joey「Hey, Monica, I got a question.」、Rachel「Ok, ok, that's fine. Fine.」
+- [[s01e10]] — **Rachel「What are you doing for New Year's?」**、Sandy「Hi, I'm Sandy.」、Monica「Hey everybody! It's Fun Bobby!」
 
 ## 相关连结
 - [[contractions]] — "How ya doin'?" 用了缩写

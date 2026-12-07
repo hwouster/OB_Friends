@@ -1,7 +1,7 @@
 ---
 title: Monica Geller
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: character
 tags: [character, female, chef, organized]
 sources: [raw/transcripts/s01e01.md]
@@ -34,7 +34,7 @@ sources: [raw/transcripts/s01e01.md]
 
 ## 📊 S01E01–E06 逐集紀錄（2026-10-22 從真實台詞整理）
 
-> 台詞行數：**E01:59 / E02:28 / E03:52 / E04:47 / E05:33 / E06:34 / E07:23 / E08:34**（共 310 行）
+> 台詞行數：**E01:59 / E02:28 / E03:52 / E04:47 / E05:33 / E06:34 / E07:23 / E08:34 / E09:48 / E10:23**（共 381 行）
 > **她是本 vault 台詞最多的角色（253 行）**，且 E01 有 59 行 — 身为主人公 집的第一集她必须掌控全场。
 
 ### 逐集主線與代表台詞
@@ -49,6 +49,8 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e06]] | 潔癖被全員「Kook」化 | *"STOP IT!! ...Oh my God. It's true! Who am I?"*<br>*"Okay, so I'm responsible, I'm organised. But hey, I can be a kook."*<br>*"Oh, right, right. How was your date, 'Chand-lrr'?"* | **崩潰式自我否定（STOP IT!!）+ 認輸式接受（I can be a kook）** |
 | [[s01e07]] | 停電時跟媽媽講電話、玩「最奇怪的場合」遊戲、Monopoly 主人 | *"(into phone) Pants and a sweater? Why, mom? Who am I gonna meet in a blackout? Power company guys? Eligible looters? Could we talk about this later? OK."*<br>*"OK, senior year of college... on a pool table."*<br>*"This is just Bactine. It won't hurt."*<br>*"My surprise party!"* | ★ **反問 + 荒誕列舉**（Who am I gonna meet in a blackout? Power company guys? Eligible looters?）<br>★ **輪流自我揭短的遊戲主持**（OK, I'll go. OK, senior year of college... on a pool table.）<br>★ **照顧朋友的實用句**（This is just Bactine. It won't hurt.）<br>★ **驚喜的直接反應**（Oh my God! I love him!） |
 | [[s01e08]] | 失去外婆、跟媽媽的長談、追問真相、穿 Nana 的耳環 | *"The fuzzy little mints at the bottom of her purse."*<br>*"Do you think things would have been better if you'd just told her the truth?"*<br>*"That sounds like Nana."*<br>*"Define fun."*<br>*"Thank you. They're yours."* | ★★ **本集是她的情感核心**（Nana 的離世）<br>★ **用記憶細節懷念**（purse 底部的模糊薄荷糖）<br>★ **用追問逼近真相**（Do you think things would have been better if...）<br>★ **「Define fun.」= 三個字反問** — 她的招牌<br>★ **最後一句的無聲爆彈**：耳環原來是 Nana 的 |
+| [[s01e09]] | 本集戲份最重（48 行）：烹飪感恩節大餐 → 火雞烤焦 → 鑰匙不見 → 崩潰哭出來 | *"Mmm, looking good. Ok, cider's mulling, turkey's turking, yams are yamming."*<br>*"All right, fine. Tonight's potatoes will be both mashed with lumps, and in the form of tots."*<br>*"Ok, three kinds of potatoes coming up."*<br>*"Does anybody care what kind of potatoes I want? Nooooo, no, no!"* | ★★ **用「同根詞 + -ing」排比報烹飪進度**（本集招牌）<br>★ **崩潰時的自我控訴**：沒人問她想要什麼馬鈴薯<br>★ **照顧所有人而沒人照顧她** — 主角的委屈線 |
+| [[s01e10]] | 聖誕節裝飾、跟 Rachel 一起被打、找 Fun Bobby、十二點的「So I'm kissing everyone?」 | *"Ross! He's playing with my spatulas again!"*<br>*"Do you always have to bring him here?"*<br>*"I'm guessing your new girlfriend wouldn't urinate on my coffee table."*<br>*"So I'm kissing everyone?"* | ★ **照顧動物邊界的語氣**（my spatulas）<br>★ **用反問句做推測而非指責**<br>★ **「So I'm kissing everyone?」= 全劇最乾脆的接梗** |
 
 ### 她的口語統計特徵
 
@@ -75,6 +77,9 @@ sources: [raw/transcripts/s01e01.md]
 - [[s01e06]] — 34 行；Kook 認證崩潰、「STOP IT!!」
 - [[s01e07]] — 23 行；"Who am I gonna meet in a blackout?"、eligible looters、Monopoly 主人
 - [[s01e08]] — 34 行；"The fuzzy little mints"、"Define fun"、"Do you think things would have been better if..."、Nana 的耳環
+- [[s01e10]] — 23 行；"He's playing with my spatulas again"、"So I'm kissing everyone?"
+- [[s01e10]] — 23 行；"He's playing with my spatulas again"、"So I'm kissing everyone?"
+- [[s01e09]] — 48 行；"cider's mulling, turkey's turking, yams are yamming"、"three kinds of potatoes coming up"
 
 ## 相关连结
 - [[ross]] — 她哥哥

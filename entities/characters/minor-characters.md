@@ -1,16 +1,16 @@
 ---
 title: Minor Characters（次要配角索引）
 created: 2026-10-22
-updated: 2026-10-27
+updated: 2026-12-07
 type: character
 tags: [character, index, side]
 sources: [raw/transcripts/s01e01.md, raw/transcripts/s01e02.md, raw/transcripts/s01e03.md]
-appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08]
+appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08, s01e09, s01e10]
 ---
 
 # Minor Characters（次要配角索引）
 
-> S01E01–E06 中只出场 1–4 行、但对场景有意义的小角色。**依 SCHEMA 规定不单独建页**，统一记录在此。
+> 只出场 1–4 行、但对场景有意义的小角色。**依 SCHEMA 规定不单独建页**，统一记录在此。
 
 ## 逐集配角一览
 
@@ -25,6 +25,10 @@ appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08]
 | [[s01e07]] | **Mr. Heckles** | 5 | 已獨立建页 → [[mr-heckles]]（"You owe me a cat"）|
 | [[s01e08]] | **Andrea** | 2 | *"Sorry- Hi, I'm Dorothy's daughter."* — 派對上的一句自我介紹 |
 | [[s01e08]] | **Nurse** | 2 | *"This almost never happens!"* — 醫護視角的訝異 |
+| [[s01e09]] | **Terry**（Rachel 的老闆） | 2 | *"You're a terrible, terrible waitress. Really, really awful."* — 拒絕預支薪資的短句權威 |
+| [[s01e09]] | **Guy**（Central Perk 常客） | 1 | *"Huh?"* — 被 Rachel 開口借錢嚇到的單字反應 |
+| [[s01e10]] | **Fun Bobby**（Monica 的前男友） | 2 | *"Hey, sorry I'm late. But my, uh, grandfather, he- died about two hours ago."* — **用最輕的語氣說最重的消息** |
+| [[s01e10]] | **Dick Clark**（跨年倒數主持人） | 2 | *"Hi, this is Dick Clark, live in Times Square."* — 美國跨年儀式的人形符號 |
 
 ## 「All」—— 群戲台詞的獨立價值
 
@@ -50,3 +54,5 @@ appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08]
 - [[s01e03]] — The Guys / 21 行集體台詞
 - [[s01e06]] — 齊聲吐槽 Joey 的舞台劇
 - [[janice]] / [[angela]] / [[bob]] / [[aurora]] / [[alan]] / [[laundromat-woman]] / [[the-director]] — 已独立建页的配角
+- [[s01e09]] — Terry / Guy 的來源集
+- [[s01e10]] — Fun Bobby / Dick Clark 的來源集

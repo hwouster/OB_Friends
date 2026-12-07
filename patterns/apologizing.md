@@ -1,7 +1,7 @@
 ---
 title: Apologizing & Making Amends（道歉与弥补）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: pattern
 tags: [apologize, politeness, intermediate]
 ---
@@ -94,6 +94,8 @@ How can I make it up to you? (弥补)
 | **中** | "I'm sorry too" | [[s01e03]] | *"Yeah, I'm sorry too. But, I gotta tell you, I am a little relieved."* | [[alan]] |
 | **重** | "I'm so sorry" | [[s01e05]] | *"Oh, my god, Joey, for all we know this guy could be horribly..."* | [[monica]]（預告式道歉） |
 | **重** | "Sorry. .." (停頓後說) | [[s01e03]] | *"Sorry. ..Y'know, those stupid soda people gave me seven thousand dollars for the thumb."* | [[phoebe]] |
+| **中** | I hear what you're sayin' — but | [[s01e09]] | *"Ok, I, I hear what you're sayin'. I'm with you. Um, but I, but I'm trying really hard. And I think I'm doing better. I really do."* | [[rachel]] |
+| **輕** | "Oh, sorry! Oh, sorry!" | [[s01e09]] | *"Oh, sorry! Oh, sorry!"* | [[rachel]] |
 
 ### B. 不道歉的「假道歉」 ★（本 vault 精華）
 
@@ -149,6 +151,10 @@ How can I make it up to you? (弥补)
 - [[s01e04]] — Ross「Sorry, sorry... Uh-oh.」連續道歉
 - [[s01e05]] — Rachel「'scuse me」；Joey「Well, maybe I am a little.」；Monica「I warned you...」
 - [[s01e06]] — Monica「He's in the bathroom. I don't think you wanna go in there!」；Phoebe 拒绝安慰 Joey
+- [[s01e07]] — Chandler 的「Mental note」（用一句話記下對方的話當道歉替代品）
+- [[s01e08]] — Shelley 事後補來的「Hey. Look, I'm sorry about yesterday, I, um-」
+- [[s01e09]] — Rachel「I hear what you're sayin'. I'm with you. But I'm trying really hard.」（先同意再堅持）、「Oh, sorry! Oh, sorry!」
+- [[s01e10]] — 派對上最小的形式化道歉
 
 ## 相关连结
 - [[hedges]] — 道歉的 hedge 版本（I'm sorta sorry）

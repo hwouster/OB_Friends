@@ -1,7 +1,7 @@
 ---
 title: Small Talk（闲聊）
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: pattern
 tags: [small-talk, social, beginner-friendly, top-pick]
 ---
@@ -153,6 +153,12 @@ tags: [small-talk, social, beginner-friendly, top-pick]
 | [[s01e07]] | *"That better?"* | [[jill]] | ★ **幫完忙後用一句輕問句收尾**（比 Are you OK 更不尷尬） |
 | [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] | ★ **事後補道歉的開場**（Look, 是軟化詞） |
 | [[s01e08]] | *"Good, Shelley. I'm just gonna go flush myself down the toilet now..."* | [[shelley]] | ★★ **用第三人稱自稱結束尷尬對話**（最有效的解脫法） |
+| [[s01e09]] | *"Mmm, looking good. Ok, cider's mulling, turkey's turking, yams are yamming."* | [[monica]] | ★★ **用烹飪進度當閒聊的開場** — 報進度式閒聊（比 "How are you" 更自然） |
+| [[s01e09]] | *"Do you think there's a possibility that you could give me an advance on my tips?"* | [[rachel]] | ★ **用「do you think」開啟一個尷尬的請求** |
+| [[s01e09]] | *"Well, you were right. How can they do this to us, huh?"* | [[ross]] | ★ **用抱怨開啟家庭話題** |
+| [[s01e10]] | *"Hey, do you guys know what you're doing for New Year's?"* | [[rachel]] | ★★ **節日計劃 = 全民性閒聊話題** |
+| [[s01e10]] | *"I uh.. just thought I'd throw this out here."* | [[chandler]] | ★★ **「throw it out there」= 試探性拋出話題的萬用句**（講完可以收回） |
+| [[s01e10]] | *"So tell me something. What does the phrase 'no date pact' mean to you?"* | [[ross]] | ★ **用「給一個詞請你解釋」開啟一個尷尬話題** |
 
 ### D. Phoebe 专属：看手相开场 ★
 
@@ -186,6 +192,10 @@ Phoebe 的看手相是全剧最稳定的闲聊仪式（她每次都用「(readin
 - [[s01e04]] — **tell me all the dirt**、闺密们的八卦、Phoebe 看手相
 - [[s01e05]] — **大婶的 No suds, no save**、洗衣场的规则闲聊、Janice 的囉嗦
 - [[s01e06]] — Chandler 的感情困扰（全场最热闹）、Phoebe 看手相、**Good night / Night**
+- [[s01e07]] — Jill 的「Would you like to call somebody?」（提議式關懷）
+- [[s01e08]] — Chandler 的「What is it about me?」、Ross 的「Her Sweet 'n' Los」
+- [[s01e09]] — **Monica 的「cider's mulling, turkey's turking, yams are yamming」**、Rachel 的「advance on my tips」
+- [[s01e10]] — **Rachel 的「What are you doing for New Year's?」**、Chandler 的「throw this out here」、Ross 的「What does the phrase 'no date pact' mean to you?」
 
 ## 相关连结
 - [[fillers]] — 闲聊的填充引擎（uh 122 次）

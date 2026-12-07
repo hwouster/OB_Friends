@@ -1,18 +1,18 @@
 ---
 title: Janice Litman
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-07
 type: character
 tags: [character, female, recurring, s01e05]
-sources: [raw/transcripts/s01e05.md]
-appears_in: [s01e05]
+sources: [raw/transcripts/s01e05.md, raw/transcripts/s01e10.md]
+appears_in: [s01e05, s01e10]
 lines_s01e01_e06: 9
 ---
 
 # Janice Litman
 
 ## 角色档案
-- **出场集数：** [[s01e05]]（S01E01–E06 唯一出场，9 行台词）
+- **出场集数：** [[s01e05]]（9 行）、[[s01e10]]（6 行）— 合計 15 行
 - **身份：** [[chandler]] 的前女友，Central Perk 的常客
 - **招牌：** 招牌的 "Oh... my... God!" 拖长音、囉嗦、情绪起伏极大
 - **功能：** 她是 Chandler 「無法好好分手」的具體化障礙 — [[phoebe]] 與 [[monica]] 聯手策劃的分手大戲就是為了她
@@ -48,8 +48,19 @@ lines_s01e01_e06: 9
 | **情绪过山车**（从大笑到尖叫） | Ow! / it's just my lens |
 | **bad at accepting hints**（听不懂弦外之音） | 整集分手戏 |
 
+## 📊 S01E10 逐集紀錄（2026-12-07 從真實台詞整理）
+
+> 台詞行數：**E10:6**（本 vault 累計 15 行）
+
+### 主線與代表台詞
+
+| 集 | 主線 | 代表台詞 | 口語特色 |
+|----|------|----------|----------|
+| [[s01e10]] | 跨年派對上霸佔 Ross 幫她拍照、搶回 Chandler、威脅「One of these times is just gonna be your last chance with me」 | *"I love this artichoke thing! Oh, don't tell me what's in it, the diet starts tomorrow!"*<br>*"Here, Ross, take our picture. (Hands him a camera and he starts snapping) Smile! You're on Janice Camera!"*<br>*"Oh, I'm gonna blow this one up, and I'm gonna write 'Reunited' in glitter."*<br>*"One of these times is just gonna be your last chance with me."* | ★★ **「You're on Janice Camera」= 自我品牌化的喜劇發明**<br>★ **「the diet starts tomorrow」= 經典的自我合理化**<br>★ **用 glitter（亮片）把復合做成反派宣言**<br>★ **最後通牒句型**（your last chance with me） |
+
 ## 出现集数
 - [[s01e05]] — 9 行；分手大作战的对象、Rockys/Bullwinkle 囉嗦经典、Ow! 尖叫
+- [[s01e10]] — 6 行；"You're on Janice Camera"、"Reunited" in glitter、"your last chance with me"
 
 ## 相关连结
 - [[chandler]] — 她想分手的對象

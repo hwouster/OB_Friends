@@ -1,7 +1,7 @@
 ---
 title: Phoebe Buffay
 created: 2026-06-21
-updated: 2026-10-27
+updated: 2026-12-07
 type: character
 tags: [character, female, musician, new-age, alternative]
 sources: [raw/transcripts/s01e01.md]
@@ -40,7 +40,7 @@ sources: [raw/transcripts/s01e01.md]
 
 ## 📊 S01E01–E06 逐集紀錄（2026-10-22 從真實台詞整理）
 
-> 台詞行數：**E01:14 / E02:14 / E03:38 / E04:31 / E05:23 / E06:10 / E07:24 / E08:16**（共 170 行）
+> 台詞行數：**E01:14 / E02:14 / E03:38 / E04:31 / E05:23 / E06:10 / E07:24 / E08:16 / E09:20 / E10:49**（共 239 行）
 > **E03 有 38 行（她的最高紀錄）** — 那一集她出門約會卻被當冤大头，是她的主線集。**E06 只有 10 行**（本 vault 她最少的一集）。
 
 ### 逐集主線與代表台詞
@@ -55,6 +55,8 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e06]] | 看手相吐槽 Chandler、想安慰 Joey | *"The exclamation point in the title scares me. Y'know, it's not just Freud, it's Freud!"*<br>*"No, I don't think this was your shot. I mean, I don't even think you just get one shot."*<br>*"(reading Monica's palm) No, 'cause this line is passion, and this is... just a line."* | **否定 + 立刻更正（not just Freud, it's Freud）** 是她的辯論方式 |
 | [[s01e07]] | Central Perk 演出遇停電、唱歌、找貓 | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about. OK, here we go."*<br>*"Well, I never call me."*<br>*"(singing) New York City has no power, and the milk is getting sour. But to me it is not scary, 'cause I stay away from dairy...."*<br>*"Oh, poor little Tooty is scared to death. We should find his owner."* | ★ **演出自我介紹的過度鋪陳**（I want to start with a song thats about that moment when...）<br>★ **天真到離譜的直白**（Well, I never call me）— 她的招牌模式<br>★ **現編歌詞**（New York City has no power... 'cause I stay away from dairy）<br>★ **自創名字**：貓被她叫成 poor little Tooty |
 | [[s01e08]] | 相信靈魂還在、拿鉛筆懷念 Debbie、替 Chandler 診斷「homosexual hair」 | *"Yeah, you have homosexual hair."*<br>*"Maybe that's 'cause she's not really gone."*<br>*"Hm, I mean maybe no-one ever really goes. Ever since my mom died, every now and then, I get the feeling that she's like right here, y'know?"*<br>*"Y'know, I dunno who this is, but it's not Debbie."* | ★★ **用直白的標籤命名**（homosexual hair）= 她的招牌風格<br>★ **靈性發言**（no-one ever really goes）<br>★ **用一個物件承載思念**（Debbie 與那支鉛筆）<br>★ **「it's not Debbie」= 用玩笑否定感動** |
+| [[s01e09]] | 拿南瓜派揮舞逗 Chandler、提議用火雞聽胎兒說話、吐槽 Underdog 被射下來 | *"Look out, incoming pumpkin pie!"*<br>*"Oh, I believe it. I think the baby can totally hear everything."*<br>*"Yeah, but did they have to shoot him down? I mean, that was just mean."*<br>*"Ooh, you guys have to make a wish."* | ★ **用食物揮舞製造即時喜劇**（incoming pumpkin pie）<br>★ **對荒謬事件保持道德憤怒**（did they have to shoot him down?）<br>★ **掰餅餅的「make a wish」規則** |
+| [[s01e10]] | **本集台詞最多（49 行）**：唱歌唱到一半被科學家搭訕 → 跟 David 談戀愛 → 幫他說服自己 | *"I made a man with eyes of coal... That my mom was dead in the kitchen?"*<br>*"Is it something that you would like to share with the entire group?"*<br>*"he-he's smarter, and gentler, and sweeter... I just- I just wanna be with him all the time."*<br>*"Oh, you are so going to Minsk. You belong in Minsk."* | ★★ **本集是 Phoebe 的主線集**（她主動搭話、主動示愛、主動替對方做決定）<br>★ **用詩歌詞描述悲傷**（I made a man with eyes of coal）<br>★ **「Did I just share too much?」= 尷尬自檢**<br>★ **替對方做決定的溫柔強硬**（You belong in Minsk） |
 
 ### 她的口語統計特徵
 
@@ -81,6 +83,9 @@ sources: [raw/transcripts/s01e01.md]
 - [[s01e06]] — **10 行（最少）**；Freud 吐槽、重新定義「shot」
 - [[s01e07]] — 24 行；"Well, I never call me"、停電版自創歌、poor little Tooty
 - [[s01e08]] — 16 行；"you have homosexual hair"、"no-one ever really goes"、"it's not Debbie"
+- [[s01e10]] — **49 行（本 vault 最高）**；"I made a man with eyes of coal"、"wanna be with him all the time"、"You belong in Minsk"
+- [[s01e10]] — **49 行（本 vault 最高）**；"I made a man with eyes of coal"、"wanna be with him all the time"、"You belong in Minsk"
+- [[s01e09]] — 20 行；"Look out, incoming pumpkin pie!"、"did they have to shoot him down?"
 
 ## 相关连结
 - [[monica]] — 室友、好姊妹
