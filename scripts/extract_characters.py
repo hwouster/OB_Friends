@@ -17,6 +17,11 @@ SPEAKERS = {
  # S01E08 (The One Where Nana Dies Twice) — new speakers
  "shelley","aunt lillian","lowell","mrs. geller","mr. geller","nurse","andrea",
  "brian","dorothy","bernie spellman","susan sallidor",
+ # S01E09 (The One Where Underdog Gets Away) — new speakers
+ "terry","guy","girl","susan","carol","director","mrs. geller","mr. heckles",
+ # S01E10 (The One With the Monkey) — new speakers
+ "max","david","scientist guy","fun bobby","bobby","sandy","janice","dick clark",
+ "marcel","fun bobby's grandfather","the party guests",
 }
 
 # formats seen in the vault:
