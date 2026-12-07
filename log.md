@@ -908,3 +908,88 @@ else if (parsed.identifier == NOTE_TYPE_ERROR) {
 >
 > 這也解釋了為什麼 `verify_episode_cards.py` 一直「通過」卻還是壞的：
 > **驗證器的檢查方式必須跟 plugin 的解析方式一致**，否則驗證器只會給假安全感。
+
+
+## [2026-12-07] fix | S01E09/E10 30 張卡成功寫入 Anki — 根因確認 + 防呆機制
+
+希恩哥回報「終於有了」。**Anki 現況（用 AnkiConnect API 實查）：**
+
+```
+Friends::S01E01 → 15 notes
+...
+Friends::S01E10 → 15 notes
+TOTAL Friends notes: 150     (collection total: 152，含 2 個測試 note)
+```
+
+### 根因（兩輪診斷才找到）
+
+第一輪我判斷是 File Hashes 快取 —— **方向錯了**。清掉快取後重掃仍然 0 notes，
+才繼續往下挖。第二輪比對各集 block 第一行才看出來：
+
+```diff
+  s01e06: 'English9Qs'   ← 同步成功
+  s01e08: 'English9Qs'   ← 同步成功
+  s01e09: '|English9Qs'  ← 多一個豎線
+  s01e10: '|English9Qs'  ← 多一個豎線
+```
+
+plugin 的 `Note.getNoteType()` 回傳 `split_text[0]`，拿它去 `fields_dict` 查
+**完全相同**的 key。`|English9Qs` 查不到 → `no_note_type = true` → 回傳
+`NOTE_TYPE_ERROR` → `scanNotes()` 只做 `console.warn` 就跳過 → 掃描照常結束並印
+「All done!」。**0 張卡建立、0 個可見錯誤。**
+
+### 三層防呆機制（都已落地）
+
+| # | 措施 | 位置 |
+|---|------|------|
+| 1 | 修掉 30 張卡的第一行 `|` | `episodes/s01e09.md`、`s01e10.md` |
+| 2 | **驗證器新增 check 3b**：每個 block 第一行必須是合法 note type 名（精確比對，非子字串） | `scripts/verify_episode_cards.py` |
+| 3 | **驗證器新增 check 3b-2**：直接讀 plugin 自己的 `data.json` 的 `fields_dict` 做交叉比對 —— 驗證器用 plugin 的真實資料，不是寫死的清單 | 同上 |
+| 4 | **新增寫卡自檢清單**（10 條檢查表 + 交付後驗證 Anki 的方法） | `queries/card-writing-checklist.md` |
+
+### 驗證新 check 確實有效
+
+```
+壞的版本（|English9Qs）→ exit=1，列出 15 張壞卡
+修好的版本            → exit=0，ALL CHECKS PASSED
+整個 vault 10 集       → 全部 exit=0
+```
+
+### 最終驗證（Anki 端用 SQLite 讀 collection.anki2 + WAL）
+
+```
+S01E09: md IDs 15 | anki IDs 15 | PERFECT MATCH: True
+  sample note 1796655533984  fields=37
+    [ 0] title          = Friends S01E09 - "do you think it would be possible...
+    [ 1] content        = 「do you think it would be possible if I got a $100 a...
+    [ 4] Q1             = Rachel 想預支薪資時，用什麼句型包裝她的請求？
+    [ 6] t1             = advance-on-salary
+    [32] topic          = S01E09 Daily
+    [33] difficulty     = B1
+    [34] pronunciation  = /kʊd aɪ dʒɛt ən ˈædvæns ɒn maɪ ˈsæləri/
+    [35] example        = Rachel：「Terry, I, I, I know that I haven't worked he...
+S01E10: 同上，PERFECT MATCH: True
+```
+
+plugin 寫回 md 的 `<!--ID: -->` 與 Anki 的 note ID **完全吻合** —— 這是同步成功的
+最終鐵證（ID 是 plugin 自己寫的，不是 agent 寫的）。
+
+### 兩個排查時踩到的技術陷阱（值得記）
+
+**陷阱 1：PowerShell 顯示 Anki 中文欄位會變空白。**
+`Invoke-RestMethod` 回傳的 `notesInfo` 欄位在 WSL 的 PowerShell 裡印出來是空字串，
+連 E08 那種確認正常的舊卡也是空的 → 容易誤判成「卡片是空的」。**結論：不要用
+PowerShell 印 Anki 欄位來驗證，改用 SQLite 直接讀 collection.anki2。**
+
+**陷阱 2：只複製 collection.anki2 會讀到過期資料。**
+Anki 25 走 WAL 模式，未 checkpoint 的寫入在 `collection.anki2-wal` 裡。
+只 cp 主檔會看到舊的筆記數（0 張 E09/E10）。**要 cp 主檔 + `-wal` 一起。**
+
+### 教訓
+
+> **驗證器的檢查方式必須跟 plugin 的解析方式一致。**
+> 舊的 REQUIRED_FIELDS 是子字串檢查 → `"|English9Qs"` 通過 → 報 ALL CHECKS PASSED，
+> 但 pipeline 其實壞著。**寬鬆的驗證器只會給假安全感。**
+>
+> 這次真正救命的不是清快取，而是「**比對各集 block 第一行**」這個動作 ——
+> 成功的那一集 vs 失敗的那一集，差異一眼就看得出來。

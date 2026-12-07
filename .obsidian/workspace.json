@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "concepts/discourse-markers.md",
+                "file": "episodes/s01e09.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "discourse-markers"
+              "title": "s01e09"
             }
           }
         ]
@@ -188,6 +188,11 @@
   },
   "active": "c47eb7c5163c7f57",
   "lastOpenFiles": [
+    "queries/card-writing-checklist.md",
+    "episodes/s01e10.md",
+    "episodes/s01e09.md",
+    "raw/transcripts/s01e09.md",
+    "concepts/discourse-markers.md",
     "concepts/cultural-references.md",
     "concepts/contractions.md",
     "episodes/s01e07.md",
@@ -216,11 +221,6 @@
     "patterns/apologizing.md",
     "entities/characters/aurora.md",
     "entities/characters/the-director.md",
-    "entities/characters/ross.md",
-    "entities/characters/minor-characters.md",
-    "entities/characters/alan.md",
-    "entities/characters/laundromat-woman.md",
-    "entities/characters/bob.md",
     "episodes/s01e06.md.bak-20261022",
     "raw/transcripts/s01e06.html",
     "raw/transcripts/s01e05.html"

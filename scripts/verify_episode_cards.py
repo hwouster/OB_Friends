@@ -49,6 +49,7 @@ the speaker-scene reference in the `A1:`/`A2:` multi-line answer, with
 """
 from __future__ import annotations
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -96,6 +97,31 @@ def check(
     if not ok and errors is not None:
         errors.append(detail or name)
     return ok
+
+
+def find_plugin_fields_dict(episode_path: Path) -> dict | None:
+    """Read the Obsidian_to_Anki plugin's live `fields_dict` if we can find it.
+
+    The plugin resolves a card's note type by looking the block's first line up
+    in this table by EXACT string. Reading the plugin's own config lets the
+    verifier cross-check against the real thing instead of a hardcoded list.
+
+    Looks for `<vault>/.obsidian/plugins/obsidian-to-anki-plugin/data.json`,
+    walking up from the episode file. Returns None when not found (the caller
+    downgrades that to a warning).
+    """
+    here = episode_path.resolve()
+    for parent in here.parents:
+        cand = parent / ".obsidian" / "plugins" / "obsidian-to-anki-plugin" / "data.json"
+        if cand.is_file():
+            try:
+                data = json.loads(cand.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                return None
+            fd = data.get("fields_dict")
+            if isinstance(fd, dict) and fd:
+                return fd
+    return None
 
 
 def main() -> int:
@@ -189,6 +215,36 @@ def main() -> int:
         else "English9Qs (plugin reads note type from line 1)",
         errors,
     )
+
+    # 3b-2. Cross-check against the PLUGIN'S OWN fields_dict when available.
+    #      The plugin looks the first line up by EXACT string in this table;
+    #      a miss means NOTE_TYPE_ERROR and the card is silently skipped.
+    #      Reading the plugin's live config catches note types this script
+    #      doesn't know about (and vice-versa).
+    plugin_cfg = find_plugin_fields_dict(args.path)
+    if plugin_cfg is not None:
+        unknown = []
+        for i, (_, _, block) in enumerate(blocks, 1):
+            blines = [ln for ln in block.split("\n") if ln.strip()]
+            first = blines[1].strip() if len(blines) > 1 and blines[0].strip() == "START" else (
+                blines[0].strip() if blines else "")
+            if first not in plugin_cfg:
+                unknown.append(f"card {i}: {first!r}")
+        check(
+            "Every note type exists in the plugin's fields_dict (live config)",
+            not unknown,
+            "; ".join(unknown[:4]) + (f" (+{len(unknown)-4} more)" if len(unknown) > 4 else "")
+            if unknown
+            else f"{len(plugin_cfg)} note types known to the plugin",
+            errors,
+        )
+    else:
+        check(
+            "Plugin fields_dict cross-check (warning)",
+            True,
+            "plugin data.json not found next to the episode — skipped",
+            warnings,
+        )
 
     # 3c. The plugin pops the LAST line of a block for the `Tags:` prefix and
     #     the `<!--ID: N-->` identifier. A trailing `t1:` line is fine, but a
