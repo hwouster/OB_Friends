@@ -744,3 +744,102 @@ var p = app.plugins.plugins["obsidian-to-anki-plugin"];
 - 全 8 集複查 START 數量：E01–E08 **全部 15 張**，vault 累計 **120 張卡**
 
 > 教訓：**驗證腳本的失敗訊息可能印在開頭，而成功訊息印在結尾。** 只看結尾 = 只看對你有利的部分。永遠看 exit code。
+
+
+## [2026-12-07] process | S01E09 + S01E10（兩集一次處理）
+
+- 逐字稿：`raw/transcripts/s01e09.md`（227 說話者行）、`s01e10.md`（229 行）
+  - 來源 `https://raw.githubusercontent.com/fangj/friends/master/season/0109.html` / `0110.html`
+  - **本次 raw.githubusercontent.com 直連可用**（先前 skill 記錄的 ghproxy.net 鏡像已 timeout，改走原站）
+  - 清理後 `raw/transcripts/` 只留 `.md`，`.html` 保留在 `/tmp`（未刪除，遵守使用者偏好）
+- 15 張分配（S01E09，Pattern C — 3 條主線各 5 張）：
+  - Rachel 薪資攻防 5：advance on my salary / terrible, terrible waitress / Does anybody need coffee / advance on my tips / here's to a lousy Christmas / thankful that your Thanksgivings sucked
+  - Monica 烹飪災難 5：actor slash model（Joey）/ I hope you get it / Bobo the Sperm Guy / I'm nine years old / seen it in reverse / keep a safe distance / yams are yamming / That's not a question / only dogs can hear you now
+  - Joey 海報 5
+  - 難度分布：A2=4, B1=8, B2=3
+- 15 張分配（S01E10，Pattern C — 3 條主線各 5 張）：
+  - Ross × Marcel 5：kinda pathe- / no-date pact / I snapped, okay? / throw this out here
+  - Phoebe × David 5：What are you doing for New Year's / it's all political / a slap in the face / valid question / break up with you / wanna be with him all the time / luminous with a delicate grace / Did I just share too much?
+  - 派對 5：I don't feel like kissing anyone tonight / I did know how to tell you / cracked my tooth
+  - 難度分布：A2=4, B1=8, B2=3
+
+### 4 項交付全數完成
+
+| # | 交付物 | 內容 |
+|---|--------|------|
+| 1 | `episodes/s01e09.md` + `s01e10.md` | 各 15 張 `START...END` 卡片，**0 個 `<!--ID: -->`** |
+| 2 | `concepts/` 7 頁 | 頻率表全部擴到 E01–E10 兩欄 + 逐集真實例句 |
+| 3 | `entities/characters/` | 6 主角各 +2 行；新建 6 個配角頁；4 個既有配角頁回填 |
+| 4 | `patterns/` 5 頁 | 各 +E07–E10 實測台詞；appearing 集數補齊到 E06 缺的 E07–E10 |
+
+### 新建配角頁（依 SCHEMA「台詞 ≥4 行建獨立頁」）
+
+| 角色 | 行數 | 為何值得獨立建頁 |
+|------|------|------------------|
+| [[david]] | **28** | 全劇唯一「用學術語言談戀愛」的人；白板上的 YES、「sweeping sorta fella」 |
+| [[max]] | 13 | 極簡補充句（Daryl Hannah / Hard quality）、「It won't be the same- but it'll still be Minsk」 |
+| [[susan]] | 21（E02:9 + E09:12） | 「Bobo the Sperm Guy」延遲揭露、「I want the baby to know my voice」 |
+| [[carol]] | 27（E02:21 + E09:6） | 「Helen Willick-Bunch-Geller」命名之戰、「that borders on child abuse」 |
+| [[sandy]] | 4 | 「mentally undressed an elf」——全劇最猛的搭訕台詞 |
+| [[girl]] | 8 | 「We did?」兩字反問拆穿搭訕 |
+
+低於門檻 → 收進 [[minor-characters]]：Terry(2)、Guy(1)、Fun Bobby(2)、Dick Clark(2)
+
+### 角色台詞行數更新（E01–E10）
+
+| 角色 | E09 | E10 | 總計 |
+|------|-----|-----|------|
+| Ross | 36 | 29 | **402** |
+| Monica | 48 | 23 | **381** |
+| Chandler | 26 | 31 | **324** |
+| Rachel | 35 | 18 | **316** |
+| Joey | 32 | 19 | **242** |
+| Phoebe | 20 | **49** | **239** |
+
+### ⚠️ 修正 skill 腳本的兩個 bug（skill 與 vault 已同步）
+
+**Bug 1：`verify_attribution.py` 的 glob 抓不到任何逐字稿**
+原本是 `glob("s*.*.md")`，但逐字稿檔名是 `s01e09.md`（`s` 後面沒有點），所以**這個檢查從頭到尾是靜默 no-op** —— 它印出 `transcripts loaded : 0` 卻仍然回報 `attribution mismatches : 0`，看起來像全數通過。
+修正為 `glob("s??e??.md")`，修正後正確載入 10 集，逐字稿歸屬檢查才真正生效。
+
+**Bug 2：`extract_characters.py` 的 SPEAKERS 白名單沒有 E09/E10 的新說話者**
+新增 Terry / Guy / Girl / Susan / Carol / Max / David / Sandy / Fun Bobby / Dick Clark。
+
+> 教訓：**「印出 0 個失敗」和「檢查了 0 個東西」在輸出上長得一樣。** 每次跑驗證器都要看它說「檢查了幾個檔案／載入了幾個逐字稿」，不能只看失敗數。
+
+### ⚠️ 修正既有頁面的重複內容
+
+`concepts/slangs.md` 有三處既存瑕疵（E08 那次回填時留下的）：
+- 「🔵 單集限定」區塊整段重複一次
+- `vestibule / atrium` 一行重複
+- E08 的條目被誤塞進「單集限定」區（應該是跨集可用）
+
+順手修掉，並把本集的 11 條新俚語加進正確的分類。
+
+### 驗證結果（全部看 exit code，不看 tail）
+
+```
+verify_episode_cards.py episodes/s01e09.md → exit=0  ALL CHECKS PASSED
+verify_episode_cards.py episodes/s01e10.md → exit=0  ALL CHECKS PASSED
+verify_wikilinks.py                        → exit=0  dead wikilinks : 0（73 個 md 檔）
+verify_quotes.py --glob "concepts/*.md,entities/characters/*.md,patterns/*.md"
+                                             → exit=0  719 verified / 0 FAILED
+verify_quotes.py --all --glob "episodes/s01e09.md,episodes/s01e10.md"
+                                             → exit=0  48 verified / 0 FAILED
+verify_attribution.py --glob "episodes/*.md,entities/characters/*.md,concepts/*.md,patterns/*.md"
+                                             → exit=0  50 files / 0 mismatches
+```
+
+### ⚠️ 自我審查：S01E10 一開始只有 13 張卡
+
+寫完 S01E10 的 15 張規劃表後，實際只寫了 13 個 `START...END` block（把兩張規劃中的條目誤判為「太單薄」而略過）。`verify_episode_cards.py` 印 `FAIL: 1 error(s) - got 13`。
+**修正方式是補卡，不是把 `--expected-cards` 調低** —— 補上「Did I just share too much?」（尷尬自檢）與「you are luminous with a kind of a delicate grace」（罕見的優雅措辭）兩張。
+全 vault 複查 START 數量：E01–E10 **全部 15 張**，累計 **150 張卡**。
+
+### 本次的語言觀察
+
+- **E09 是 S01 第一個「感恩節主題集」**，因此特別收了 5 張聚餐用語（advance on my salary / advance on my tips / yams are yamming / here's to a lousy Christmas / thankful that your Thanksgivings sucked）—— 英文生活口語裡感恩節最實用的一批
+- **E10 是 S01 縮寫密度最高的一集**：gonna 17 / y'know 11 / wanna 9 / c'mon 5 / kinda 4（≈ 35 次 / 229 行）
+- **Chandler 的「nine years old」是全劇最精準的創傷壓縮**：一句話、一個年齡、一個南瓜派記憶
+- **David 是全劇唯一把談戀愛做成實驗的人**：連回答「were you planning on kissing me ever?」都要先說 "that's definitely a valid question"
+- **Ross 的「字詞陷阱」（kinda pathe- → 硬掰成梵語）是本 vault 收錄的最高階語言喜劇**：說錯字 + 即席假造詞源

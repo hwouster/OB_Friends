@@ -1,11 +1,11 @@
 # Friends Wiki Index
 
 > 全集清单与速查。每集一行 summary。
-> Last updated: 2026-10-27 | Total pages: 44 | Episodes: 8/236 processed | Concepts: 7/7 已回填 | Characters: 6 主角 + 14 配角 | Patterns: 5/5 已回填
+> Last updated: 2026-12-07 | Total pages: 51 | Episodes: 10/236 processed | Concepts: 7/7 已回填 | Characters: 6 主角 + 20 配角 | Patterns: 5/5 已回填
 >
 > **架构完成度：** SCHEMA ✓ | index ✓ | log ✓ | 6 角色 ✓ | 7 concepts ✓ | 5 patterns ✓ | Template ✓ | integration-checklist ✓ | manual-plugin-install-guide ✓ | note-type-table-guide ✓ | anki-note-type-install-guide ✓ | anki-note-type-final-guide ✓ | ankiweb-sync-warning ✓ | notetype-table-troubleshooting ✓ | debug-addnote-console.js ✓
-> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | S01E04 ✓ | S01E05 ✓ | S01E06 ✓ | S01E07 ✓ | **S01E08 ✓**
-> **Concepts 回填：** 7/7 頁已補上 S01E01-E08 實測頻率 + 逐集真實例句（2026-10-27）✓ | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
+> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | S01E04 ✓ | S01E05 ✓ | S01E06 ✓ | S01E07 ✓ | S01E08 ✓ | **S01E09 ✓** | **S01E10 ✓**
+> **Concepts 回填：** 7/7 頁已補上 S01E01-E10 實測頻率 + 逐集真實例句（2026-12-07）✓ | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
 
 ## 🎯 学习重点
 - **日常寒暄**（Daily Greetings / Small Talk）
@@ -14,7 +14,7 @@
 ## 📊 处理进度
 | 季数 | 总集数 | 已处理 | 进度 |
 |------|--------|--------|------|
-| S01  | 24     | **8**   | 33%  |
+| S01  | 24     | **10**  | 42%  |
 | S02  | 24     | 0      | 0%   |
 | S03  | 25     | 0      | 0%   |
 | S04  | 24     | 0      | 0%   |
@@ -27,13 +27,13 @@
 
 ## 👥 角色 Entities
 
-**六位主角**（每頁含 S01E01–E08 逐集紀錄）
-- [[monica]] — Monica Geller，餐厅主厨 / 洁癖 ｜ **台詞 310 行**
-- [[rachel]] — Rachel Green，时尚产业，从逃婚新娘到妈妈 ｜ 263 行
-- [[ross]] — Ross Geller，古生物学家，3 次离婚 ｜ **337 行（本 vault 最多）**
-- [[chandler]] — Chandler Bing，IT 业，说话爱讽刺 ｜ 267 行
-- [[joey]] — Joey Tribbiani，意裔演员，女子汉 ｜ 191 行
-- [[phoebe]] — Phoebe Buffay，按摩师 + 街头艺人 ｜ 170 行
+**六位主角**（每頁含 S01E01–E10 逐集紀錄）
+- [[monica]] — Monica Geller，餐厅主厨 / 洁癖 ｜ **台詞 381 行**
+- [[rachel]] — Rachel Green，时尚产业，从逃婚新娘到妈妈 ｜ 316 行
+- [[ross]] — Ross Geller，古生物学家，3 次离婚 ｜ **402 行（本 vault 最多）**
+- [[chandler]] — Chandler Bing，IT 业，说话爱讽刺 ｜ 324 行
+- [[joey]] — Joey Tribbiani，意裔演员，女子汉 ｜ 242 行
+- [[phoebe]] — Phoebe Buffay，按摩师 + 街头艺人 ｜ **239 行**
 
 **配角**（依用户要求 2026-10-22 建独立页）
 - [[aurora]] — 义大利裔，有夫之妇+有男友，S01E06 台词最多的配角（29 行）
@@ -51,6 +51,12 @@
 - [[aunt-lillian]] — 家族長輩，喪禮籌備的實質決策者（8 行）
 - [[lowell]] — Chandler 的「同類」，一眼看穿他（7 行）
 - [[mr-heckles]] — 貓主人，「You owe me a cat」（5 行）
+- [[david]] — 科學家，用學術語言談戀愛的示範（**28 行**）
+- [[max]] — 科學家，「It won't be the same- but it'll still be Minsk」（13 行）
+- [[sandy]] — 單身媽媽，「mentally undressed an elf」（4 行）
+- [[girl]] — 地鐵模特，兩字反問拆穿搭訕（8 行）
+- [[susan]] — Carol 的伴侶，「Bobo the Sperm Guy」（21 行）
+- [[carol]] — Ross 的前妻，「Helen Willick-Bunch-Geller」命名之戰（27 行）
 - [[minor-characters]] — 次要配角索引 + 「All」群戏台词的独立价值（54 行）
 
 ## 📚 概念 Concepts（口语现象）
@@ -62,7 +68,7 @@
 - [[hedges]] — 模糊语：kind of, sort of, I guess
 - [[cultural-references]] — 文化梗
 
-## 💬 情境模式 Patterns（每頁含 S01E01–E08 實測台詞）
+## 💬 情境模式 Patterns（每頁含 S01E01–E10 實測台詞）
 - [[workplace]] — 职场情境 ｜ 抱怨/求職/試鏡/被開除 四類實測
 - [[disagreeing]] — 表达不同意 ｜ 軟式→中等→強式→反問 五級
 - [[small-talk]] — 闲聊 ｜ 開場/維持/收束/儀式化 四類
@@ -80,6 +86,8 @@
 - [[s01e06]] — The One With the Butt ✨ Joey 演 Al Pacino 屁股替身、Chandler × Aurora 車門撞鍾、Monica Kook 認證
 - [[s01e07]] — The One With the Blackout ✨ Chandler 困在 ATM 前室搭訕 Jill Goodacre、Ross 搶身高對決 Paolo、「This is so un-me」
 - [[s01e08]] — The One Where Nana Dies Twice ✨ Nana 兩度離世、Chandler 的「He's a he?」誤會、「she's not past, she's present」、Mrs. Geller 的批評式關愛
+- [[s01e09]] — The One Where Underdog Gets Away ✨ **S01 第一個感恩節主題集**、Rachel 的「advance on my salary」、Chandler 的「I'm nine years old」、「thankful that all of your Thanksgivings sucked」、Joey 的性病海報
+- [[s01e10]] — The One With the Monkey ✨ Ross 的猴子 Marcel、「kinda pathe-」字詞陷阱、**Phoebe 與科學家 David（白板上的 YES）**、no-date pact 全員破功、Dick Clark 跨年
 
 ### Season 2（待处理）
 ### Season 3（待处理）
