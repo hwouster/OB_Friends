@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "episodes/s01e07.md",
+                "file": "concepts/discourse-markers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "s01e07"
+              "title": "discourse-markers"
             }
           }
         ]
@@ -188,6 +188,9 @@
   },
   "active": "c47eb7c5163c7f57",
   "lastOpenFiles": [
+    "concepts/cultural-references.md",
+    "concepts/contractions.md",
+    "episodes/s01e07.md",
     "concepts/phrasal-verbs.md",
     "entities/characters/mr-heckles.md",
     "entities/characters/aunt-lillian.md",
@@ -199,7 +202,6 @@
     "raw/transcripts/s01e08.md",
     "entities/characters/paolo.md",
     "entities/characters/jill.md",
-    "episodes/s01e07.md",
     "scripts/verify_episode_cards.py",
     "raw/transcripts/s01e07.md",
     "concepts/hedges.md",
@@ -219,8 +221,6 @@
     "entities/characters/alan.md",
     "entities/characters/laundromat-woman.md",
     "entities/characters/bob.md",
-    "entities/characters/angela.md",
-    "entities/characters/janice.md",
     "episodes/s01e06.md.bak-20261022",
     "raw/transcripts/s01e06.html",
     "raw/transcripts/s01e05.html"
