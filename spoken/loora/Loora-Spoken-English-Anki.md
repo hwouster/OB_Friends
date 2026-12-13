@@ -2,7 +2,7 @@
 title: Loora 對話 口語糾錯 A 組（句型對照 10 句群 + 專項 5 卡）
 topic: Loora-Chunks
 difficulty: A2-B2
-tags: [Loora, spoken-english, chunks, english9qs]
+tags: [Loora::Molecular Mixology, spoken-english, chunks, english9qs]
 source: Loora 錄音 cocktail-molecular_120152.m4a（2026-12-08 分析 / 2026-12-13 重驗）
 ---
 
@@ -106,6 +106,7 @@ A1: 'I've heard about it, actually. It's kind of a new French cuisine where they
 ⚠️ 反义: 「講快一點」（會讓你更慌、拆得更碎）
 
 t1: ive-heard-about-it-actually
+Tags: Loora::Molecular_Mixology::A1 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -158,6 +159,7 @@ A1: 'something was organized'（某種東西被組織／被組裝起來）— [s
 ⚠️ 反义: 留一個沒有補語的 that's 在句尾
 
 t1: something-was-organized-by-other-material
+Tags: Loora::Molecular_Mixology::A2 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -210,6 +212,7 @@ A1: 'I wonder how it...'（我想知道它怎麼...）— [wonder 本身已含�
 ⚠️ 反义: 沒有框架時逐字往外搬
 
 t1: i-wonder-how-it-has-enhanced-the-flavors
+Tags: Loora::Molecular_Mixology::A3 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -262,6 +265,7 @@ A1: 'What I like most about it is the strawberry flavor.'（我最喜歡它的�
 ⚠️ 反义: 靠「多說話」練習（不解決檢索問題）
 
 t1: what-i-like-most-about-it-is
+Tags: Loora::Molecular_Mixology::A4 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -314,6 +318,7 @@ A1: ① 時態：'I sometimes **try**'（講習慣用一般現在式）② 缺�
 ⚠️ 反义: 放棄專業詞彙只講簡單詞（會失去原本的優勢）
 
 t1: floral-or-fruity-aromas-would-be-perfect
+Tags: Loora::Molecular_Mixology::A5 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -366,6 +371,7 @@ A1: 'drinks with subtle, not too strong aromas'（帶有細緻、不太濃郁香
 ⚠️ 反义: 「講快一點」（你會更慌）
 
 t1: drinks-with-subtle-not-too-strong-aromas
+Tags: Loora::Molecular_Mixology::A6 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -418,6 +424,7 @@ A1: ✅ 結構完全正確。**這是請求句型 + 間接問句**（Could you t
 ⚠️ 反义: 為了顯得禮貌而把句子搞複雜
 
 t1: whats-your-favorite-cocktail
+Tags: Loora::Molecular_Mixology::A7 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -470,6 +477,7 @@ A1: T.G.I. Friday's（塔吉周五）— [品牌正式名稱**不加撇號**；'
 ⚠️ 反义: 一次丟出所有資訊不給對方接話的點
 
 t1: i-always-eat-pork-ribs-roasted-with-frozen-daiquiri
+Tags: Loora::Molecular_Mixology::A8 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -522,6 +530,7 @@ A1: 'pair roasted food with fresh cocktails'（用新鮮調酒搭配烤肉）—
 ⚠️ 反义: 每個場景都重新組句
 
 t1: i-always-pair-roasted-food-with-fresh-cocktails
+Tags: Loora::Molecular_Mixology::A9 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -574,6 +583,7 @@ A1: 因為它是**回答對方的提問**，Loora 剛剛推薦了 peach bellini�
 ⚠️ 反义: 什麼都不準備就開始講
 
 t1: peach-bellini-sounds-nice
+Tags: Loora::Molecular_Mixology::A10 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -626,6 +636,7 @@ A1: 意群 = 一個可以一口氣唸完的語意單位，通常 **3–5 個詞*
 ⚠️ 反义: 對自己說「講快一點」
 
 t1: chunking-pause-at-meaning-unit-not-word
+Tags: Loora::Molecular_Mixology::B1 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -678,6 +689,7 @@ A1: 'I've heard about that.'（我有聽過那件事。）— [現在完成式 =
 ⚠️ 反义: 同時改十件事（改到什麼都記不住）
 
 t1: tense-heard-try-would
+Tags: Loora::Molecular_Mixology::B2 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -730,6 +742,7 @@ A1: 因為 "Yes" 在英文回答裡**不帶任何資訊** —— 它只是標示
 ⚠️ 反义: 'Yes, ...'（停頓）
 
 t1: opening-yes-replacement
+Tags: Loora::Molecular_Mixology::B3 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -782,6 +795,7 @@ A1: /mɪˈksɑːlədʒi/ — [重音在第二音節 **mix**；x 是 /ks/ 兩個�
 ⚠️ 反义: 只背單詞不上句子（變成新的逐字翻譯）
 
 t1: mixology-floral-molecular
+Tags: Loora::Molecular_Mixology::B4 Obsidian_to_Anki
 END
 START
 English9Qs
@@ -834,6 +848,7 @@ A1: 'let the flavors shine through'（讓風味透出來）— [shine through = 
 ⚠️ 反义: 每次對話都從零開始想怎麼說
 
 t1: borrow-loora-vocabulary-phrases
+Tags: Loora::Molecular_Mixology::B5 Obsidian_to_Anki
 END
 
 ---

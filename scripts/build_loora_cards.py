@@ -753,7 +753,7 @@ HEADER = """---
 title: Loora 對話 口語糾錯 A 組（句型對照 10 句群 + 專項 5 卡）
 topic: Loora-Chunks
 difficulty: A2-B2
-tags: [Loora, spoken-english, chunks, english9qs]
+tags: [Loora::Molecular Mixology, spoken-english, chunks, english9qs]
 source: Loora 錄音 cocktail-molecular_120152.m4a（2026-12-08 分析 / 2026-12-13 重驗）
 ---
 
@@ -833,6 +833,15 @@ FOOTER = """
 
 
 def build_card(c, idx):
+    # per-card structured tag, mirroring the Friends convention
+    # (Friends::S01E01 -> Loora::Molecular Mixology::A01)
+    code = re.search(r"Loora ([AB]\d+)", c["title"]).group(1)
+    # The plugin splits Anki tags on SPACES (TAG_SEP = " "), so a tag with a
+    # space would be split into two broken tags.  The Obsidian frontmatter
+    # keeps the readable "Loora::Molecular Mixology"; the Anki tag line uses
+    # the underscore form, which Anki displays as
+    #   Loora > Molecular_Mixology > A1
+    c["tag"] = f"Loora::Molecular_Mixology::{code}"
     out = ["START", "English9Qs"]
     out.append(f"title: {c['title']}")
     out.append(f"topic: {c['topic']}")
@@ -857,6 +866,7 @@ def build_card(c, idx):
         out.append(f"⚠️ 反义: {ant}")
         out.append("")
     out.append(f"t1: {c['t1']}")
+    out.append(f"Tags: {c['tag']} Obsidian_to_Anki")
     out.append("END")
     return "\n".join(out)
 
