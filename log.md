@@ -993,3 +993,63 @@ Anki 25 走 WAL 模式，未 checkpoint 的寫入在 `collection.anki2-wal` 裡�
 >
 > 這次真正救命的不是清快取，而是「**比對各集 block 第一行**」這個動作 ——
 > 成功的那一集 vs 失敗的那一集，差異一眼就看得出來。
+
+---
+
+## [2026-12-13] spoken | Loora 對話口語糾錯 A 組（第二個語料來源）
+
+同一個 vault 的第二種語料：**不是劇本，是學習者自己的錄音**。
+Loora AI 客服對話（9 分 37 秒，分子調酒主題）→ 15 張 Anki 卡 + 2 份報告。
+
+### 交付
+
+| 項目 | 內容 |
+|------|------|
+| `spoken/loora/Loora-Spoken-English-Anki.md` | 15 個 block，Q1/A1/t1 為主、Q2–Q9 內嵌 A1（與 episode 頁同格式） |
+| `spoken/loora/loora-sentence-level-advice.md` | 逐句建議表（10 個句群 + 意群速查表 + 發音注意點） |
+| `spoken/loora/loora-conversation-analysis.md` | 整體指標報告（2026-12-08 版） |
+| `scripts/verify_loora_cards.py` | 專用驗證器（exit 0 = 乾淨） |
+| `scripts/build_loora_cards.py` | 生成器（內容與格式分離，改內容不用重排格式） |
+
+### 卡片分配
+
+- **A1–A10**：一個 block = 一個對話句群（32 輪收斂成 10 群）。每張卡的 A1 欄位
+  都寫「你的原句 → 問題 → 建議版 → 意群切分」。
+- **B1–B5**：5 張專項規則卡 —— 意群化 / 三個時態錯誤 / 句首 Yes / 發音 / 借用 Loora 用詞。
+
+### 驗證（全部 exit 0）
+
+```
+verify_loora_cards.py  → COVERAGE: 15 blocks, 120 Q/A groups
+                         ERRORS: 0   WARNINGS: 30 (Context/Obsidian Link 空值,
+                         plugin 自動填，屬正常)
+                         ALL CHECKS PASSED          exit=0
+交叉核對               → 12 個核心建議句 雙向都對得上建議表
+                         數字一致（1.010s / 59.4wpm / 170.7s / 3.11x / 5.12 / 33.5s / 17.0s）
+git                    → remote 100 files = local 100 files，unpushed 0
+```
+
+### 教訓
+
+> **陷阱 1：Note Type 有 37 個欄位、9 組 Q/A，但實務上只活一組。**
+> `English9Qs` 的 Note Type 有 Q1–Q9 / A1–A9 / t1–t9 共 27 個問答欄位 + 9 張模板卡。
+> 但 Friends vault 的 episode 頁**每一集只寫 Q1/A1/t1**，Q2–Q9 的內容塞在 **A1 欄位內**
+> （用 `💡 同义` / `⚠️ 反义` 標記分組）。**一個 block = 一張 Anki 卡，不是九張。**
+> 我一開始照字面理解「Note Type 有 9 張模板卡」→ 寫了 Q1–Q9 獨立欄位 → 驗證器報 181 個錯誤。
+> **先看既有 episode 頁怎麼寫，不要憑 Note Type 結構猜。**
+
+> **陷阱 2：改壞的檔案不要在上面修補。**
+> 我用 regex 把 Q2–Q9 併進 A1，第一次轉換的標記（`A2:`）撞上欄位解析正則，
+> 第二次轉換時 Q/A 已被吃掉 —— 內容永久遺失。
+> 正確做法是**回到源頭（生成器腳本）重跑**，不是在壞掉的輸出上做二次轉換。
+
+> **陷阱 3：驗證器要跟 plugin 一樣解析。**
+> `verify_loora_cards.py` 用「首行精確比對 + 欄位延續到下一個 `field:` 前」的邏輯，
+> 不是子字串檢查。`Context` / `Obsidian Link` 空值**只警告不報錯** —— 那兩個欄位是
+> plugin 的 `Add Context` / `Add File Link` toggle 自動填的，本來就該是空的。
+
+> **陷阱 4：Anki 正在跑時讀 collection.anki2 不可靠。**
+> 今天查 AnkiConnect 時 `modelNames` 回空、`deckNames` 第二次也回空；
+> cp 主檔 + `-wal` 一起讀時 `col.models` 又是空字串（Anki 25 的 WAL 尚未 checkpoint）。
+> 讀不到就**不要硬鑽** —— 既有 episode 頁就是權威的格式參考，
+> 直接照它的格式寫 + 用專用驗證器驗，比讀 Anki 資料庫可靠。
