@@ -113,6 +113,8 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 - [[s01e09]] — **Thanksgiving / turkey（18 次）**、Underdog、Aramis / Obsession、Macy's、Vail、Puerto Rico、Ugly Naked Guy、Funyuns
 - [[s01e10]] — **Dick Clark / Times Square（跨年儀式）**、Minsk、Daryl Hannah / Splash / Wall Street、An Officer and a Gentleman、Santa / elf、Yoko
 
+- [[s01e11]] — **Weekend At Bernie's / Showtime / HBO / Cinemax**、Kung Pow Chicken、Euphoria Unbound、Miss Mistress Bitch、Bizarro World、Etch-a-Sketch、Agamemnon / Glen（Phoebe 給 Coma Guy 取名的備選）、Jay Leno
+
 ## 相关连结
 - [[slangs]] — 有些 slang 来自文化梗（butt double 就是演員生態的產物）
 - [[phoebe]] — 她常讲奇怪的文化梗（Freud / palm reading）

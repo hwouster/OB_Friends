@@ -170,6 +170,8 @@ tags: [disagreement, politeness, intermediate]
 - [[s01e09]] — Ross「You're wrong.」、Rachel「Because!」（單字反問逼出理由）
 - [[s01e10]] — David「No, but I'm asking-」、Chandler「I'm not saying it was a good idea, I'm saying I snapped!」
 
+- [[s01e11]] — **Chandler 的「You can say that because she's not your mom.」**（邏輯反擊）、Joey 的「In Bizarro World!! You broke the code!」（以反轉消解責備）、Coma Guy 的「Well, what do you want me to say?」（把表態責任推回去）、Rachel 的「there's no 'j' in 'engorged'」（冷面糾正）
+
 ## 相关连结
 - [[hedges]] — 软式不同意必配 hedge
 - [[discourse-markers]] — Well, / Look, / C'mon, 是不同意的开场

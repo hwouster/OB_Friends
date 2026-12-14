@@ -74,6 +74,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **"hold on camper"** 是最好用的「等等，你想清楚了嗎」句型（[[s01e05]]）
 
 ## 出现集数
+- [[s01e11]] — 42 行，與母親 Mrs. Bing 的關係主線、「THAT'S TOO MUCH INFORMATION!!」、「grow up and start being a mom」；"You can say that because she's not your mom."*<br>*"THAT'S TOO MUCH INFORMATION!!"*<br>*"This is the way that I find out. Most moms use the phone."*<br>*"I can't believe it. Paolo kissed my mom?"*<br>*"When are you gonna grow up and start being a mom?"*
 - [[s01e01]] — 招牌 "Cookie?"、不指名上司地抱怨工作、連續三次 "Did I say that out loud?"
 - [[s01e02]] — 16 行（最少）；Pink Floyd 的開場表演比喻
 - [[s01e03]] — 36 行；反對 Joey 抽菸的排比演說
@@ -82,7 +83,6 @@ sources: [raw/transcripts/s01e01.md]
 - [[s01e06]] — **58 行（本 vault 最高）**；out of my league、I'm two guys、the first guy runs the lips
 - [[s01e07]] — 25 行；ATM 前室搭訕、"gum would be perfection"、"Mental note"
 - [[s01e08]] — 37 行；「Dehydrated Japanese noodles」、"He's a he?"、"a quality"、"I could get a Brian"
-- [[s01e10]] — 31 行；"no dates, we make a pact"、"I snapped, okay?"、"throw this out here"
 - [[s01e10]] — 31 行；"no dates, we make a pact"、"I snapped, okay?"、"throw this out here"
 - [[s01e09]] — 26 行；"I'm nine years old"、"keep a safe distance from all this merriment"、"only dogs can hear you now"、"thankful that all of your Thanksgivings sucked"
 

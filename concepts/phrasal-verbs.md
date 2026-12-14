@@ -126,6 +126,8 @@ tags: [phrasal-verb, intermediate, must-know]
 - [[s01e09]] — **get away、pick up、look out**（本集片語動詞回升，標題就是 get away）
 - [[s01e10]] — **break up ×2、check in、put out**（連續第五集偏低，片語動詞確非 Friends 口語主力）
 
+- [[s01e11]] — look at ×3、grow up ×3、talk to ×2、find out ×2、come out of、turn round、go through、wake up、admit、wait for
+
 ## 相关连结
 - [[patterns/workplace]] — 职场片语动词特别多
 - [[patterns/greetings]] — 见面片语

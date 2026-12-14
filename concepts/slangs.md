@@ -131,6 +131,8 @@ tags: [slang, casual, spoken-english]
 - [[s01e09]] — **actor slash model、terrible, terrible waitress、Bobo the Sperm Guy**、shoop shoop shoop
 - [[s01e10]] — **a slap in the face、it's all political、no-date pact、I snapped、valid question、mentally undressed**
 
+- [[s01e11]] — **break the code、too much information（TMI）、secondary character、kill off、Bizarro World、dive、slugger、forbidden love**
+
 ## 相关连结
 - [[contractions]] — slang 常伴随缩写
 - [[fillers]] — 很多 slang 也是 filler

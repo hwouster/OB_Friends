@@ -177,6 +177,8 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 - [[s01e09]] — Joey「Hey, Monica, I got a question.」、Rachel「Ok, ok, that's fine. Fine.」
 - [[s01e10]] — **Rachel「What are you doing for New Year's?」**、Sandy「Hi, I'm Sandy.」、Monica「Hey everybody! It's Fun Bobby!」
 
+- [[s01e11]] — Mrs. Bing 的「Oh, hi sweetie.」（Rachel 開門）、Mrs. Bing 的「You okay there, slugger?」、Joey 的「Hey Rach.」
+
 ## 相关连结
 - [[contractions]] — "How ya doin'?" 用了缩写
 - [[slangs]] — "What's up" 是 slang

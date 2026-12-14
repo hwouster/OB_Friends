@@ -73,6 +73,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **「Oh, c'mon. She's a person, you can do it!」** 是最口語的鼓勵語（[[s01e06]]）
 
 ## 出现集数
+- [[s01e11]] — 19 行，開始寫小說《A Woman Undone》、Paolo 與 Ross 的心結；"Yeah. Thought I'd give it a shot. I'm still on the first chapter."*<br>*"Chandler, I gotta tell you, I love your mom's books!"*<br>*"And there's no 'j' in 'engorged'."*<br>*"Alright, that's it! Give it back! That's it!"*
 - [[s01e01]] — 逃婚入場、Oh my God 拉长版、「Well, it matters to me!」
 - [[s01e02]] — 38 行；「tell me all the dirt」、「Bring back the comedian」
 - [[s01e03]] — 26 行；拇指距離爭議

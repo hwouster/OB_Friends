@@ -147,6 +147,8 @@ tags: [hedge, politeness, intermediate]
 - [[s01e09]] — kind of 3、a little 3、I think 3（**maybe 為 0**，本集語氣偏直接）
 - [[s01e10]] — **I think 5、kinda 4、a little 3、I dunno 3、kind of 2**（David 的科學家式謹慎是本集 hedge 主力）
 
+- [[s01e11]] — **I guess**（Coma Guy / Mrs. Bing）、Maybe nobody's tried this、I just wish、I think、Or something to that effect
+
 ## 相关连结
 - [[fillers]] — 模糊用法很多是 filler
 - [[discourse-markers]] — 「well」也算 hedge

@@ -129,6 +129,8 @@ tags: [filler, discourse-marker, casual]
 - [[s01e09]] — like 14、so 10、uh 9、you know 9（**um 為 0**，全場改用 uh）
 - [[s01e10]] — so 22、like 12、uh 11、you know 9、**I dunno 3**（Ross 的結巴回歸）
 
+- [[s01e11]] — **y'know ×17**、Uh ×6、I mean ×4、y'know what
+
 ## 相关连结
 - [[discourse-markers]] — 进阶版的 filler
 - [[hedges]] — 模糊化用语

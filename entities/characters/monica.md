@@ -69,6 +69,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **「horribly attractive. I'll be shutting up now.」** 是喜劇演員的自我停止示範，一句話建立角色（[[s01e05]]）
 
 ## 出现集数
+- [[s01e11]] — 41 行，「Woo-woo!」車禍事件、Coma Guy 照護線、Rachel 的小說初稿；"Don't look now, but behind us is a guy who has the potential to break our hearts..."*<br>*"Okay, he's a lawyer, who teaches sculpting on the side. And- he can dance!"*<br>*"This is so typical. Y'know, we give, and we give, and we give."*<br>*"What's a 'niffle'?"*
 - [[s01e01]] — 第一集登場！否认约会、介绍 Paul、關心 Ross；**本集 59 行，她台詞最多**
 - [[s01e02]] — 28 行；阻止 Rachel 追回戒指、「I'd want yours」拿哥哥開玩笑
 - [[s01e03]] — 52 行；thumb 爭議、「I don't feel the thing」

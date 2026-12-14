@@ -75,6 +75,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **「No, I don't think this was your shot. I mean, I don't even think you just get one shot.」** 是她給 Joey 的安慰 — 這個「重新定義前提」的心態轉折非常值得學（[[s01e06]]）
 
 ## 出现集数
+- [[s01e11]] — 40 行，Coma Guy 照護線、「We thought you were different」收尾、Central Perk 唱歌；"I just wish there was something we could do."*<br>*"You know who shaved you? That was me."*<br>*"We thought you were different. But I guess it was just the coma."*<br>*"You don't have to be awake to be my man..."*
 - [[s01e01]] — 'cause 缩写、独特问题（does he eat chalk?）；**gimme 專屬請求詞**
 - [[s01e02]] — 14 行；歪頭看手掌的比喻、「but it's fine!」
 - [[s01e03]] — **38 行（最高）**；拇指災難、「I left in the Ys」

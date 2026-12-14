@@ -73,6 +73,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **「When it's your shot, you know it's your shot」** 是他給 Joey 的安慰，也是本 vault 最通用的勵志句（[[s01e06]]）
 
 ## 出现集数
+- [[s01e11]] — 62 行（**本集台詞最多**），酒後親吻 Mrs. Bing、Joey Code 事後崩潰、Rachel 與 Paolo 的心結；"C'mon, Chandler, I love your mom. I think she's a blast."*<br>*"the forbidden love of a man and his door"*<br>*"In Bizarro World!! You broke the code!"*<br>*"Okay, I think we're getting into a weird area here..."*<br>*"Yeah? How'd it go?"*
 - [[s01e01]] — Carol 离开他、mortified Hi、介绍 Rachel；誇張身體比喻首次登場
 - [[s01e02]] — **63 行（最高）**；cave people / glacier 學術比喻
 - [[s01e03]] — 33 行；Millners' farm 懷舊長篇

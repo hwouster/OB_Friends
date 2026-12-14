@@ -197,6 +197,8 @@ Phoebe 的看手相是全剧最稳定的闲聊仪式（她每次都用「(readin
 - [[s01e09]] — **Monica 的「cider's mulling, turkey's turking, yams are yamming」**、Rachel 的「advance on my tips」
 - [[s01e10]] — **Rachel 的「What are you doing for New Year's?」**、Chandler 的「throw this out here」、Ross 的「What does the phrase 'no date pact' mean to you?」
 
+- [[s01e11]] — **Chandler 的「Are there no conscious men in the city for you two?」**（反問式嘲諷開場）、Mrs. Bing 的「What is with you tonight?」（關心式提問）、Rachel 的「Thought I'd give it a shot」（謙虛自我介紹）、Phoebe 的「What about Glen? He could be a Glen.」
+
 ## 相关连结
 - [[fillers]] — 闲聊的填充引擎（uh 122 次）
 - [[greetings]] — 闲聊的开场与收尾

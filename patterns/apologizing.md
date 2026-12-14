@@ -156,6 +156,8 @@ How can I make it up to you? (弥补)
 - [[s01e09]] — Rachel「I hear what you're sayin'. I'm with you. But I'm trying really hard.」（先同意再堅持）、「Oh, sorry! Oh, sorry!」
 - [[s01e10]] — 派對上最小的形式化道歉
 
+- [[s01e11]] — **Mrs. Bing 的道歉段落**（「O-kay. Look, it, it was stupid. ... I'm sorry, honey, I promise it will never happen again. Are we okay now?」）——**道歉 → 自我貶低 → 保證 → 請求確認** 的四段式
+
 ## 相关连结
 - [[hedges]] — 道歉的 hedge 版本（I'm sorta sorry）
 - [[patterns/disagreeing]] — 拒绝别人时先加 sorry

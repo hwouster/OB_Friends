@@ -174,6 +174,8 @@ tags: [contraction, high-frequency, spoken-english]
 - [[s01e09]] — gotta ×6、gonna ×5、wanna ×3、'cause ×3（**gotta 反超 gonna，本集最高**）
 - [[s01e10]] — **gonna ×17（十集新高）**、wanna ×9、y'know ×5、kinda ×4、'cause ×3、sorta ×2
 
+- [[s01e11]] — **y'know ×17（本集最高）**、gonna ×9、c'mon ×6、wanna ×4、kinda ×4、gotta ×2、'cause ×2、gimme ×1、whaddya ×1
+
 ## 相关连结
 - [[slangs]] — 有些 slang 看起来像 contraction
 - [[fillers]] — "y'know" 同时也是 filler（本 vault 实测 57 次，是全场最高频填充物之一）

@@ -221,6 +221,8 @@ tags: [workplace, professional, intermediate, top-pick]
 - [[s01e09]] — **Rachel 的「advance on my salary」／「advance on my tips」**、Terry 的「terrible, terrible waitress」
 - [[s01e10]] — **Joey 的「it's all political」／「slap in the face」**、Chandler 的「I happen to know a Fun Bob.」
 
+- [[s01e11]] — Mrs. Bing 的暢銷作家身分（「I have sold a hundred million copies of my books」）、Rachel 開始寫小說（「Thought I'd give it a shot. I'm still on the first chapter.」）
+
 ## 相关连结
 - [[hedges]] — 职场 hedge 必备
 - [[discourse-markers]] — 会议必备

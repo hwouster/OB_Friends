@@ -1,11 +1,11 @@
 ---
 title: Minor Characters（次要配角索引）
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-15
 type: character
 tags: [character, index, side]
 sources: [raw/transcripts/s01e01.md, raw/transcripts/s01e02.md, raw/transcripts/s01e03.md]
-appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08, s01e09, s01e10]
+appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08, s01e09, s01e10, s01e11]
 ---
 
 # Minor Characters（次要配角索引）
@@ -28,6 +28,11 @@ appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08, s01
 | [[s01e09]] | **Terry**（Rachel 的老闆） | 2 | *"You're a terrible, terrible waitress. Really, really awful."* — 拒絕預支薪資的短句權威 |
 | [[s01e09]] | **Guy**（Central Perk 常客） | 1 | *"Huh?"* — 被 Rachel 開口借錢嚇到的單字反應 |
 | [[s01e10]] | **Fun Bobby**（Monica 的前男友） | 2 | *"Hey, sorry I'm late. But my, uh, grandfather, he- died about two hours ago."* — **用最輕的語氣說最重的消息** |
+| [[s01e11]] | **Paolo**（Rachel 的義大利男友） | 3 | *"Bona sera." / "Ciao, bela."* — 義大利語招呼，累積行數中 |
+| [[s01e11]] | **Jay Leno**（電視訪談主持人） | 4 | *"...Now what is this about you-you being arrested i-in London?"* — 採訪式追問，累積行數中 |
+| [[s01e11]] | **Guy**（街上被搭訕的陌生人） | 1 | *"Nice hat."* — 一句就走的路人 |
+| [[s01e11]] | **Monica and Phoebe**（齊聲） | 1 | *"Thanks."* — 群體台詞示範 |
+| [[s01e11]] | **All**（群戲） | 3 | *"Shhh." / "Awww!" / "Nooo!"* — 集體反應 |
 | [[s01e10]] | **Dick Clark**（跨年倒數主持人） | 2 | *"Hi, this is Dick Clark, live in Times Square."* — 美國跨年儀式的人形符號 |
 
 ## 「All」—— 群戲台詞的獨立價值
@@ -56,3 +61,4 @@ appears_in: [s01e01, s01e02, s01e03, s01e04, s01e05, s01e06, s01e07, s01e08, s01
 - [[janice]] / [[angela]] / [[bob]] / [[aurora]] / [[alan]] / [[laundromat-woman]] / [[the-director]] — 已独立建页的配角
 - [[s01e09]] — Terry / Guy 的來源集
 - [[s01e10]] — Fun Bobby / Dick Clark 的來源集
+- [[s01e11]] — Paolo / Jay Leno 的來源集

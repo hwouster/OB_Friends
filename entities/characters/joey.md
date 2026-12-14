@@ -74,6 +74,7 @@ sources: [raw/transcripts/s01e01.md]
 3. **「I think his butt would be angry here」** 是「用邏輯連接荒謬」的高階喜劇寫法（[[s01e06]]）
 
 ## 出现集数
+- [[s01e11]] — 32 行，Joey Code 理論、「knowledge is a tricky thing」、偷聽門縫；"In Bizarro World!! You broke the code!"*<br>*"You don't kiss your friend's mom! Sisters are okay, maybe a hot-lookin' aunt... but not a mom, never a mom!"*<br>*"Uh... y'know, knowledge is a tricky thing."*<br>*"I'll have you know that Gloria Tribbiani was a handsome woman in her day."*
 - [[s01e01]] — "gotta"、C'mon、夸张反应、「There's gotta be something wrong with him!」
 - [[s01e02]] — **僅 8 行**（背景角色）；「Are we still talking about sex?」
 - [[s01e03]] — 28 行；「It's like dating language」= 本集最出名的教學

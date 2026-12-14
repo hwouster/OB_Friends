@@ -146,6 +146,8 @@ tags: [discourse-marker, advanced, conversation-flow]
 - [[s01e09]] — Well 9、So 6、All right 5、Look 4、I mean 4（C'mon 為 0，無催促情節）
 - [[s01e10]] — **Okay 16**、So 9、Well 4、I mean 4、C'mon 3（**Okay 首次成為主力 marker**）
 
+- [[s01e11]] — Yeah、Oh my God、Look、Well、So、Okay、Right（Ross 的 8 次自我確認）
+
 ## 相关连结
 - [[fillers]] — I mean / C'mon 同時也是 filler
 - [[hedges]] — Well, 本身就是 hedge
