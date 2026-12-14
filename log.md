@@ -1137,3 +1137,78 @@ per-episode 檢查                   → S01E01…S01E11 各 15 張，TOTAL 165
 > 若要避免：在 Obsidian 的 plugin 設定中把 `episodes/s01e11.md` 加入忽略清單，
 > 或刪掉 Anki 裡 tag 為 `Friends::S01E11` 的 15 張後再掃描。
 > **這一點需要使用者自行決定保留哪一種。**
+
+---
+
+## [2026-12-15] fix | S01E11 加入 plugin 忽略清單（防重複建卡）
+
+### 問題
+S01E11 的 15 張卡是 agent 經 AnkiConnect 直建的，而 `episodes/s01e11.md` 依新規則
+**必須是 0 個 `<!--ID: -->` 註解**。若日後在 Obsidian 裡對此檔按 Scan Vault，
+plugin 會把整份檔案視為全新內容 → **再建一份 15 張的重複卡**。
+
+### 解法
+在 plugin 的 `IGNORED_FILE_GLOBS` 加上 `episodes/s01e11.md`。
+資料位置：`.obsidian/plugins/obsidian-to-anki-plugin/data.json` → `settings.IGNORED_FILE_GLOBS`
+
+```json
+"IGNORED_FILE_GLOBS": ["**/*.excalidraw.md", "episodes/s01e11.md", "**/s01e11.md"]
+```
+
+### plugin 的匹配機制（讀 main.js 原始碼確認）
+```js
+ignoredFiles = multimatch(files.map(file => file.path), data.ignored_file_globs);
+notIgnoredFiles = files.filter(file => !ignoredFiles.contains(file.path));
+```
+- `file.path` 是 **vault 相對 POSIX 路徑**
+- 用的是 **minimatch 語義**，不是萬用字元的簡單比對
+- `Scan Directory` 為空 = 掃整個 vault，**忽略清單是唯一機制**
+
+### 驗證（用 plugin 自己的 multimatch 實測，不是猜的）
+```
+node scripts/check_ignore_globs.js episodes/s01e11.md episodes/s01e10.md raw/transcripts/s01e11.md
+  MATCH   episodes/s01e11.md          <- matched by "episodes/s01e11.md"
+  -       episodes/s01e10.md
+  MATCH   raw/transcripts/s01e11.md    <- matched by "**/s01e11.md"
+
+python3 scripts/anki_ignore_globs.py check
+  vault .md files: 81
+  ignored by current globs: 2
+     episodes/s01e11.md
+     raw/transcripts/s01e11.md
+  still scanned: 79          <- 其餘 10 集 + concepts + patterns + characters + index/log 全未受影響
+```
+
+### Anki 端確認
+```
+Friends::S01E01 … S01E11  各 15 張，TOTAL 165
+unique t1 slugs: 165 of 165   duplicates: NONE
+```
+
+### 教訓
+
+> **陷阱 1：Obsidian 正在跑時改 data.json 會被覆蓋嗎？→ 不會（這次查證了）。**
+> 讀 main.js 確認：`saveAllData()` **只在 plugin 設定 UI 的 onChange 事件被觸發時**呼叫，
+> Obsidian 關閉時不會自動寫回。且實測 mtime 穩定不變。
+> **但 `onload()` 是 `this.settings = await this.loadSettings()`** ——
+> 所以 **Obsidian 重啟後才會讀到新的忽略清單**。
+> **在重啟前按 Scan Vault，仍會用記憶體裡的舊值。** → 需要重啟 Obsidian 才生效。
+
+> **陷阱 2：不要在 vault 裡放 node_modules。** 為了驗證 multimatch 而 `npm install`
+> 到 `scripts/node_modules/` 後，`verify_wikilinks.py` 立刻報 3 個假死鏈
+> （第三方 README 裡的 `[[.ch.]]` 之類語法）。
+> 修法有兩層：① 驗證器加 `EXCLUDE_DIRS` 排除 node_modules/.git/.obsidian 等
+> ② **依賴移到 vault 外** `~/.hermes/tools/node/node_modules/`，
+> 由 `check_ignore_globs.js` 依序尋找候選路徑。
+> **驗證工具的依賴不該住在被驗證的目錄裡。**
+
+> **陷阱 3：`data.json` 不在 git 裡（`.gitignore` 排除），這是刻意的。**
+> 它含 File Hashes（機器本地快取）與 Added Media。
+> **但後果是：忽略清單不會同步到 GitHub。**
+> 若日後在另一台機器 clone 這個 vault，那台機器的 plugin 不會忽略 `s01e11.md`，
+> 掃描時會重複建卡 → **換機器時必須重新執行 `scripts/anki_ignore_globs.py add <file>`。**
+> 這是「機器本地狀態 vs 可同步設定」的取捨，目前選擇保留 gitignore（正確）。
+
+> **教訓 4：改 plugin 設定前先讀原始碼，不要靠猜。** 這次讀 main.js 確認了
+> (a) 匹配用 multimatch 的 minimatch 語義 (b) `saveAllData()` 只在 UI 操作時呼叫
+> (c) `onload()` 才重新讀 settings。三個結論都直接決定了操作方式。

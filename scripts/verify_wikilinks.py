@@ -18,12 +18,24 @@ import sys
 V = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LINK_RX = re.compile(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]")
 
-# Obsidian resolves case-insensitively on some platforms; be lenient so we
-# report real breakage only.
-def resolve_table():
-    names, rels = set(), set()
+# Third-party / tooling directories must never take part in vault checks.
+# node_modules in particular ships .md files with wikilink-like syntax that
+# produces phantom "dead link" reports.
+EXCLUDE_DIRS = {"node_modules", ".git", ".obsidian", "dist", "build", "__pycache__"}
+
+
+def _md_files():
     for p in glob.glob(os.path.join(V, "**", "*.md"), recursive=True):
         rel = os.path.relpath(p, V).replace(os.sep, "/")
+        parts = rel.split("/")
+        if any(part in EXCLUDE_DIRS for part in parts):
+            continue
+        yield p, rel
+
+
+def resolve_table():
+    names, rels = set(), set()
+    for p, rel in _md_files():
         stem = os.path.splitext(os.path.basename(rel))[0]
         names.add(stem.lower())
         rels.add(rel[:-3].lower())
@@ -39,8 +51,7 @@ def main() -> int:
     dead = {}
     per_file = []
 
-    for p in sorted(glob.glob(os.path.join(V, "**", "*.md"), recursive=True)):
-        rel = os.path.relpath(p, V).replace(os.sep, "/")
+    for p, rel in sorted(_md_files()):
         txt = open(p, encoding="utf-8", errors="replace").read()
         links = [m.strip() for m in LINK_RX.findall(txt)]
         eps = sorted({l for l in links if re.fullmatch(r"s\d\de\d\d", l)})

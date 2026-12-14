@@ -21,3 +21,11 @@ findNotes
 getDeckTags
 modelNames
 version
+
+# node deps for scripts/check_ignore_globs.js (multimatch)
+scripts/node_modules/
+scripts/package.json
+scripts/package-lock.json
+
+# plugin data.json backups
+.obsidian/plugins/*/data.json.bak*
