@@ -1053,3 +1053,87 @@ git                    → remote 100 files = local 100 files，unpushed 0
 > cp 主檔 + `-wal` 一起讀時 `col.models` 又是空字串（Anki 25 的 WAL 尚未 checkpoint）。
 > 讀不到就**不要硬鑽** —— 既有 episode 頁就是權威的格式參考，
 > 直接照它的格式寫 + 用專用驗證器驗，比讀 Anki 資料庫可靠。
+
+---
+
+## [2026-12-15] process | S01E11 - The One With Mrs. Bing
+
+### 來源
+- 逐字稿：`https://raw.githubusercontent.com/fangj/friends/master/season/0111.html`（origin 直連 200，未用 mirror）
+- 清洗後：`raw/transcripts/s01e11.md`（769 行 / 3,658 字 / 20,673 chars）
+
+### 15 張分配：Pattern C — 3 storylines × 5
+- **主線 1（Monica & Phoebe / Coma Guy）5 張**：a guy who has the potential to break our hearts / I just wish there was something we could do / we give, and we give, and we give / He doesn't have anyone / We thought you were different. But I guess it was just the coma.
+- **主線 2（Chandler & Mrs. Bing）5 張**：THAT'S TOO MUCH INFORMATION / You can say that because she's not your mom / the guy's a secondary character, a complication you eventually kill off / What is with you tonight? / This is the way that I find out. Most moms use the phone.
+- **主線 3（Ross / Joey / Rachel）5 張**：In Bizarro World!! You broke the code / knowledge is a tricky thing / the forbidden love of a man and his door / Are there no conscious men in the city for you two? / Thought I'd give it a shot.
+- 難度分布：**A2=4, B1=8, B2=3**
+
+### 4 項交付
+1. ✅ **Episode page + 15 張卡** — `episodes/s01e11.md`（Pattern C，0 個 `<!--ID: -->`）
+2. ✅ **Concepts backfill** — 7/7 頁（contractions / slangs / phrasal-verbs / hedges / discourse-markers / fillers / cultural-references）各補 S01E11 頻率 + 真實例句
+3. ✅ **Character backfill** — 6 主角各補一行；**新建 2 個獨立頁**（[[mrs-bing]] 28 行、[[coma-guy]] 7 行，門檻 ≥4 行）
+4. ✅ **Pattern backfill** — small-talk / disagreeing / apologizing / workplace / greetings 各補 S01E11
+
+### 驗證（三道全過）
+```
+verify_episode_cards.py episodes/s01e11.md  → 15 blocks / 0 IDs / 難度 A2=4 B1=8 B2=3
+                                             ALL CHECKS PASSED            exit=0
+verify_attribution.py  (episodes)            → 11 逐字稿載入 / 11 檔檢查 / 0 不符
+verify_attribution.py  (concepts+chars+pat)  → 42 檔檢查 / 0 不符
+verify_quotes.py       (全 vault)            → 762 引文驗證 / 0 FAILED
+verify_wikilinks.py                         → 81 檔 / 0 死鏈
+自寫逐字比對（68 條引文逐字比對 raw/transcripts/s01e11.md） → 68/68 命中 / 0 缺失
+```
+
+### 教訓
+
+> **陷阱 1：引文「簡化」等於偽造。** 第一版 card 8 我把逐字稿的
+> `the guy's a secondary character, a, y'know, complication you eventually kill off`
+> 寫成 `a complication you eventually kill off`——省略了口語插入語 `a, y'know,`。
+> 語意一樣，但**不是逐字**。逐字比對抓到 2 處（card 8 / card 10），已全部還原。
+> **教訓：引用台詞時不要「整理」它，除非刻意標註為節錄。**
+
+> **陷阱 2：跨行合併台詞會破壞引文。** 逐字稿裡
+> `I'm leaving for New York tomorrow, which I hate-` / `but I get to see my son, who I love...`
+> 是兩行，我在 example 欄位合成一行後比對失敗。**合併 = 偽造**（skill 已有此教訓）。
+> 已改回單行逐字引文。
+
+> **陷阱 3：我的引文比對腳本第一版有 bug。** 用 `「...」` 正則時，
+> 相鄰兩段引文會被合併成一段（例如 `...「A」...「B」...` 被當成一個 span），
+> 產生 **假 MISSING**。修正方式是同時用 `「[^」]*」|"[^"]*"|'[^']*'` 三種引號配對切分。
+> **看到「引文比對失敗」先確認比對腳本本身對不對，再去改內容。**
+
+> **陷阱 4：新建角色頁要同步更新 `minor-characters` 的 `appears_in`。** 否則該頁會被當成 S01E01-E10 的產物。
+> 本次已同步更新 frontmatter 的 `appears_in` 陣列到 s01e11。
+
+> **教訓 5：既有 vault 會累積小 bug。** 本次發現 `entities/characters/chandler.md` 的
+> 「出现集数」有**兩行完全重複的 s01e10 條目**——是更早 session 的 backfill 跑兩次留下的。
+> 已一併清掉。**每次 backfill 都要先檢查目標條目是否已存在（`[[s01e11]] in s`），不要無條件 append。**
+
+> **教訓 6：wikilinks 驗證器要跑「全 vault」不是「我記得的那幾個目錄」。**
+> 本次 episode page 裡的 jay-leno 連結是死鏈（只有 4 行，未建頁）。已改成純文字 `**Jay Leno**` +
+> 指向 minor-characters 索引頁，與既有 4 行以下角色的處理方式一致。
+
+### 生成器
+本次 episode page + 15 張卡由 `scripts/build_s01e11_cards.py` 產出（內容當資料、腳本產出），
+格式一改只需改腳本重跑，輸出冪等。**沿用 skill 的「作者即資料」教訓，避免手寫 15 個 block 出錯。**
+
+### Anki 落地（AnkiConnect 直建）
+因 agent 無法驅動 Obsidian GUI 掃描，本集 15 張卡以 `scripts/push_s01e11_to_anki.py`
+**重現 plugin 的解析順序**（trim → pop `<!--ID: -->` → pop trailing `Tags: ` → parse fields）
+直接經 AnkiConnect `addNote` 建立，格式與既有 S01E01–E10 的 150 張完全一致。
+
+```
+push_s01e11_to_anki.py --dry-run  → 15 blocks, tags=[Friends::S01E11, Obsidian_to_Anki], Q1/A1/t1 全有值
+push_s01e11_to_anki.py             → 15 notes created（noteId 1797265796137 … 1797265796626）
+讀回驗證                          → notes=15, cards=15, deck=Default, model=English9Qs,
+                                   Q1/A1/t1 全部非空
+per-episode 檢查                   → S01E01…S01E11 各 15 張，TOTAL 165
+```
+
+> **注意：本次是 agent 直建，不是 plugin 掃描。** 因此 `episodes/s01e11.md` 裡
+> **仍然沒有 `<!--ID: -->` 註解**（新頁必須為 0，否則 plugin 會去找不存在的卡而 silent skip）。
+> **若日後在 Obsidian 裡對本檔按 Scan Vault，會再建立一份重複卡片。**
+> 若要避免：在 Obsidian 的 plugin 設定中把 `episodes/s01e11.md` 加入忽略清單，
+> 或刪掉 Anki 裡 tag 為 `Friends::S01E11` 的 15 張後再掃描。
+> **這一點需要使用者自行決定保留哪一種。**
