@@ -14,3 +14,10 @@ Thumbs.db
 # Generic backups
 *.bak
 *.bak_*
+
+# AnkiConnect probe leftovers (debug output files, not vault content)
+deckNames
+findNotes
+getDeckTags
+modelNames
+version
