@@ -36,3 +36,6 @@ __pycache__/
 
 # snapshot copies of the Anki collection (diagnostics)
 .anki-probe/
+
+# transient Hermes temp files
+scripts/.hermes-tmp.*
