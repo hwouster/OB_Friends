@@ -1404,3 +1404,87 @@ Friends::S01E01 … S01E12  各 15 notes = 180  ← 一張不少
 > `collection.anki2-wal` 存在且非 0 = Anki 沒乾淨退出，
 > 主檔案的內容可能是舊的。Anki 正常關閉後 WAL 會 checkpoint 並消失。
 > 這次 Anki 關閉後 WAL 檔消失、主檔案時間更新 → 確認是乾淨狀態才動手。
+
+### ⚠️ 續：第一次修復是錯的（2026-12-22 修正）
+
+希恩哥重開 Anki 同步後**報錯依舊**。追查後發現根本原因在更上游：
+
+### 真正的 enum 定義（Rust 原始碼）
+
+`rslib/src/storage/graves/mod.rs`：
+
+```rust
+#[derive(TryFromPrimitive)]
+#[repr(u8)]
+enum GraveKind { Card, Note, Deck }
+
+let kind = GraveKind::try_from(row.get::<_, u8>(1)?)
+    .or_invalid("invalid grave kind")?;
+```
+
+`#[repr(u8)]` → **變體順序即數值**：
+
+```
+type = 0   Card
+type = 1   Note
+type = 2   Deck
+```
+
+而且 `pending_graves()` 只讀 `usn = -1` 的 rows。
+
+### 我犯的錯
+
+第一版腳本抄了 `deleting-and-rebuilding-anki-notes.md` 裡寫的
+**「type 2 = card, type 4 = note」** —— 那是 **pre-2.1.55 的 Python Anki 約定**，
+Rust 版早就改了。結果：
+
+| 我以為 | 實際 | 後果 |
+|--------|------|------|
+| type=2 = CARD | type=2 = **Deck** | 語意錯（不報錯但保護失效）|
+| type=4 = NOTE | type=**1** = Note | 4 不在 enum → **同步爆掉** |
+| type=0/1 = 非法 | type=**0/1 = Card/Note，完全合法！** | 我誤刪了 6 條合法 rows ❌ |
+
+**我刪掉的 6 條全是孤兒**（事先已驗證 oid 不存在於 notes/cards），所以沒有實質損失，
+但方向完全反了 —— 真正的元凶（15 條 type=4）還在。
+
+### 正確的修復（改值而非刪除）
+
+真實種類無法從 live tables 得知（物件已被刪）→ **從備份檔反查**：
+「某個 oid 還在某個備份裡存在」的那個備份，就是記錄下它被刪除的備份。
+
+```
+oid=1797135719749  type=[4]        -> 1 (Note)
+oid=1797135719750  type=[2]        -> 0 (Card)
+oid=1797135719755  type=[2, 4]     -> 1 (Note)   <- 同一個 Note 被寫了兩次
+...（共 16 個 oid：15 Note + 1 Card，0 條未解決）
+```
+
+```
+修復後：
+  pending graves            : 30 → 16 rows（重複的合併掉）
+  pending kind distribution : {'Card': 1, 'Note': 15}
+  INVALID kind              : 0
+  duplicate (oid, type)     : 0
+  notes / cards             : 182 / 333（未變）
+  orphan cards              : 0
+  Friends::S01E01…E12       : 各 15 notes = 180 ✓
+```
+
+備份：`collection.anki2.bak_before_grave_fix_20261222_000916`
+
+### 追加教訓
+
+> **教訓 6：enum 的值會隨版本改變，文件不會跟著改。**
+> 這次 skill 自己的 `deleting-and-rebuilding-anki-notes.md` 裡就寫著舊約定，
+> 我照抄後就錯了。**寫入 enum 欄位前，去讀目前版本的原始碼定義。**
+> 更糟的是：舊值和新值**看起來都像合法的數字**（2 和 4），沒有任何型別或範圍檢查會攔住你。
+
+> **教訓 7：合法值也可能是錯的 kind。**
+> `type=2`（Deck）不會讓同步報錯 —— 它只是安靜地告訴 AnkiWeb「刪掉的是一個牌組」，
+> 於是那條墓碑**沒有保護到被刪的筆記**。
+> **所以修復不能只處理「非法值」，必須解析每個 oid 的真實種類並改正語意。**
+
+> **教訓 8：使用者回報「沒修好」是最有價值的訊號。**
+> 第一版修復後我信心滿滿地回報「REPAIRED」，但希恩哥重開 Anki 後錯誤依舊。
+> **如果一次修復沒有讓症狀消失，就代表診斷錯了 —— 回去查根本原因，不要在同一方向再試一次。**
+> 這次正是靠著「錯誤依舊」才查到 Rust enum 的真正定義。
