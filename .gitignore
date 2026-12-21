@@ -33,3 +33,6 @@ scripts/package-lock.json
 # Python bytecode (scripts/__pycache__ from py_compile runs)
 __pycache__/
 *.pyc
+
+# snapshot copies of the Anki collection (diagnostics)
+.anki-probe/
