@@ -158,6 +158,11 @@ How can I make it up to you? (弥补)
 
 - [[s01e11]] — **Mrs. Bing 的道歉段落**（「O-kay. Look, it, it was stupid. ... I'm sorry, honey, I promise it will never happen again. Are we okay now?」）——**道歉 → 自我貶低 → 保證 → 請求確認** 的四段式
 
+### S01E12 — 互相道歉的喜劇節奏
+- **Phoebe 先自曝三件事**：「I never lie.」— 道歉前的鋪陳
+- **互相推卸**：「No, I'm sorry! No I'm sorry! No I'm sorry!」— 兩人同時道歉造成喜劇效果
+- **一起定罪**：「I don't know...right, he's the pig!」／「Such a pig!」— 道歉不成反而一起罵人
+
 ## 相关连结
 - [[hedges]] — 道歉的 hedge 版本（I'm sorta sorry）
 - [[patterns/disagreeing]] — 拒绝别人时先加 sorry

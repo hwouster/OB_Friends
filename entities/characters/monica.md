@@ -61,6 +61,7 @@ sources: [raw/transcripts/s01e01.md]
 | **平行重複** | 「they feel the thing, I don't feel the thing.」（[[s01e03]]） |
 | **尷尬暫停** | 「...horribly attractive. I'll be shutting up now.」（[[s01e05]]） |
 | **歇后語式崩潰** | 「STOP IT!! ...Oh my God. It's true! Who am I?」（[[s01e06]]） |
+| [[s01e12]] | 接 Aunt Syl 電話處理十二層千層派；Phoebe 來道歉時還記得遞千層派 | "Paolo, I really hate you for what you did to Rachel, but I still have five of these, so heat it at 375 until the cheese bubbles." | **討厭歸討厭、食物照送** —— 把大事說小的輕描淡寫法 |
 
 ### 學習建議
 

@@ -92,6 +92,7 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 | **Java Joe's** | 60 年代的年輕人咖啡屋 | [[s01e08]] Monica: *"Me and the gang at Java Joe's"* — 家族老照片背面的說明 |
 | **Sweet 'n' Lo's** | 美國懷舊糖果（薄荷糖） | [[s01e08]] Ross: *"Her Sweet 'n' Los. How she was always stealing them from- from restaurants."* — Nana 的代表性格，開棺時整片灑下來 |
 | **Financial Services / Payroll** | 公司部門（情節用名） | [[s01e08]] Lowell / Brian 的部門 — Chandler 的同事情境設定 |
+| **boy scouts could have camped under there** | 那裡面塞得下整個童子軍營地 | [[s01e12]] Phoebe: *"Oh, boy scouts could have camped under there."* | — **極度誇張的尺寸比喻** |
 
 ### 分類觀察
 
@@ -122,3 +123,4 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 - [[ross]] — 科學與學術文化梗（Richard Leakey / 古生物學）
 - [[chandler]] — Grinch 心軟的比喻是他自創的
 - [[s01e06]] — 本 vault 文化梗密度最高的一集
+- [[s01e12]] — **Odd Couple、I Dream of Jeannie、Danielle Steele、Uma Thurman、boy scouts、T.G.I. Friday's、foosball、hibachi**

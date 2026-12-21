@@ -70,6 +70,7 @@ Carol 幾乎每一句都以反問收尾，**反問句是英文裡「我不同意
 |----|------|----------|----------|
 | [[s01e02]] | 宣布懷孕 → 與 Ross / Susan 為寶寶取名爭論 | *"I'm pregnant."*<br>*"Hello? It's not gonna be Helen Geller."*<br>*"No, actually, um, we talked about Helen Willick-Bunch."*<br>*"Ross. You're not actually suggesting Helen Willick-Bunch-Geller? 'Cause I think that borders on child abuse."*<br>*"Ross? That opens my cervix."*<br>*"Give me a 'for instance'."* | ★★ **把名字疊成長到荒謬 + 扣上「child abuse」的帽子** = 命名之戰的頂峰<br>★ **用最短句投遞最重磅的消息**（I'm pregnant）<br>★ **醫學措辭製造喜劇**（opens my cervix）<br>★ **反問句收尾**（Hello? / A lesbian?） |
 | [[s01e09]] | 讓 Ross 對著孕肚說話、唱歌 | *"Anytime you're ready."*<br>*"Just aim for the bump."*<br>*"So don't do it, it's fine. You don't have to do it just because Susan does it."*<br>*"Look, you don't have to talk to it. You can sing to it if you want."*<br>*"No, no that was the first."* | ★ **把尷尬的尷尬責任推給對方**（You don't have to do it just because Susan does it）<br>★ **用誇張的建議化解尷尬**（Just aim for the bump）<br>★ **誘導式提議**（You can sing to it if you want） |
+| [[s01e12]] | 背景角色，12 行 —— 接待抱千層派來的 Ross，公布羊膜穿刺結果 | "So, I got the results of the amnio today." | — 與 Susan 一起期待寶寶性別 |
 
 ## 出现集数
 - [[s01e02]] — 21 行；懷孕宣布、Helen Willick-Bunch-Geller 命名之戰

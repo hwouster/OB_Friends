@@ -179,6 +179,11 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 
 - [[s01e11]] — Mrs. Bing 的「Oh, hi sweetie.」（Rachel 開門）、Mrs. Bing 的「You okay there, slugger?」、Joey 的「Hey Rach.」
 
+### S01E12 — 見面招呼與介紹
+- **Joey 到 Carol 家**：「Hey hey, come on in!」— 重複 hey 是熱情招呼
+- **Ross 抱著派**：「Hey, hello! mmwa! I brought all the books, and Monica sends her love, along with this lasagna.」— 進門先交代「我帶了什麼」
+- **Paolo 打招呼**：「Buon Giorno, Bella Phoebe!」— 義大利語問候直接接英語
+
 ## 相关连结
 - [[contractions]] — "How ya doin'?" 用了缩写
 - [[slangs]] — "What's up" 是 slang

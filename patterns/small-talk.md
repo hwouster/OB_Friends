@@ -199,6 +199,11 @@ Phoebe 的看手相是全剧最稳定的闲聊仪式（她每次都用「(readin
 
 - [[s01e11]] — **Chandler 的「Are there no conscious men in the city for you two?」**（反問式嘲諷開場）、Mrs. Bing 的「What is with you tonight?」（關心式提問）、Rachel 的「Thought I'd give it a shot」（謙虛自我介紹）、Phoebe 的「What about Glen? He could be a Glen.」
 
+### S01E12 — 破冰與自我介紹
+- **Rachel 問 Poconos**：「So, did I hear Poconos?」— 開頭用「So, did I hear...?」確認剛聽到的資訊
+- **Phoebe 三件事自我介紹**：「there are three things that you should know about me. One, my friends are the most important thing in my life, two, I never lie, and three, I make the best oatmeal raisin cookies in the world.」— **用編號列舉建立好感**
+- **Monica 的職業疑問**：「Aunt Syl, I did this as a favor, I am not a caterer.」— 用「I am not X」劃清界線
+
 ## 相关连结
 - [[fillers]] — 闲聊的填充引擎（uh 122 次）
 - [[greetings]] — 闲聊的开场与收尾

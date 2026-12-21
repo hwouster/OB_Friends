@@ -65,6 +65,7 @@ sources: [raw/transcripts/s01e01.md]
 | **喜劇化處理難堪** | 把痛苦轉成戲劇表演（頭紗踩心 / 打開 Twister） |
 | **結巴** | 情感衝擊時的標誌（I just... I can't / Nono, I th-） |
 | **疊加理由** | 「And I- and also, it's an extra seat...」（[[s01e06]]） |
+| [[s01e12]] | 宣布 Poconos 之旅；被 Phoebe 告知 Paolo 的事後崩潰，與 Phoebe 一起罵出「pig man」 | "Oh, but he was my pig man...how did I not see this?" | 自我解嘲金句：「I just liked it better before it was better.」 |
 
 ### 學習建議
 

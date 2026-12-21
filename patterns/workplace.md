@@ -223,6 +223,11 @@ tags: [workplace, professional, intermediate, top-pick]
 
 - [[s01e11]] — Mrs. Bing 的暢銷作家身分（「I have sold a hundred million copies of my books」）、Rachel 開始寫小說（「Thought I'd give it a shot. I'm still on the first chapter.」）
 
+### S01E12 — 職場／財務用語的日常化
+- **Joey 的成本分攤**：「Ok, ok, How about if we split it?」— split = 分攤（split the bill / split the cost）
+- **Ross 的面試式用語**：「I think what you need is to develop a more sophisticated screening process.」— screening process = 篩選流程
+- **Chandler 的合資顧慮**：「it's a pretty big commitment」— commitment = 把錢與未來綁在一起的投入
+
 ## 相关连结
 - [[hedges]] — 职场 hedge 必备
 - [[discourse-markers]] — 会议必备

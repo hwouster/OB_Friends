@@ -29,3 +29,7 @@ scripts/package-lock.json
 
 # plugin data.json backups
 .obsidian/plugins/*/data.json.bak*
+
+# Python bytecode (scripts/__pycache__ from py_compile runs)
+__pycache__/
+*.pyc

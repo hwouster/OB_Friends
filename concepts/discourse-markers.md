@@ -147,6 +147,7 @@ tags: [discourse-marker, advanced, conversation-flow]
 - [[s01e10]] — **Okay 16**、So 9、Well 4、I mean 4、C'mon 3（**Okay 首次成為主力 marker**）
 
 - [[s01e11]] — Yeah、Oh my God、Look、Well、So、Okay、Right（Ross 的 8 次自我確認）
+- [[s01e12]] — **you know ×7、I mean ×8、well ×6、like ×9、so ×8、anyway、right、ok**
 
 ## 相关连结
 - [[fillers]] — I mean / C'mon 同時也是 filler

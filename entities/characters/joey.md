@@ -66,6 +66,7 @@ sources: [raw/transcripts/s01e01.md]
 | **重複祈使句** | 「C'mon, sit. Just sit down, sit.」— 用重複安撫對方（[[s01e04]]） |
 | **毫無修飾的誠實** | 「There's gotta be something wrong with him!」（[[s01e01]]） |
 | **舞台演員的自我指涉** | 「I think his butt would be angry here」（[[s01e06]]） |
+| [[s01e12]] | 撞倒桌子卻用「That's the rule」耍賴；鼓勵 Ross 搶先追 Rachel | "Yes, now is when you swoop! ...You're like, like the anti-Paolo!" | 把感情問題說成「反 Paolo」的策略；口語標誌是疊字「like, like」 |
 
 ### 學習建議
 

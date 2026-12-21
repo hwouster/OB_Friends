@@ -88,6 +88,7 @@ tags: [phrasal-verb, intermediate, must-know]
 | **check in** | 打個招呼、報到 | [[s01e10]] Ross：*"I'm not saying he has to spend the whole evening with me, but at least check in."* — 對動物（也對人）表達「我還在這裡」|
 | **look out** | 小心 | [[s01e09]] Phoebe：*"Look out, incoming pumpkin pie!"* — 朋友間的即時警告|
 | **put out** | 熄滅（火）／滅火 | [[s01e10]] Max：*"Yoko."* → 派對上把火源移開的用語 |
+| **split it** | 各付一半 | [[s01e12]] Joey: *"Ok, ok, How about if we split it?"* | — **split = 分攤（費用）** |
 
 ### 逐集真實例句
 
@@ -135,3 +136,4 @@ tags: [phrasal-verb, intermediate, must-know]
 - [[contractions]] — 片語動詞少，縮寫才是 Friends 口语主力
 - [[chandler]] — "hold on camper" 的发明人
 - [[s01e01]] — 本 vault 片語動詞密度最高的一集
+- [[s01e12]] — **move out ×3、split it、make out of、run off and get married、heat up、throw out、pick up、swoop in、kicked our butts、broke up**

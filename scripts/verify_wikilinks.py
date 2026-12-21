@@ -24,6 +24,22 @@ LINK_RX = re.compile(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]")
 EXCLUDE_DIRS = {"node_modules", ".git", ".obsidian", "dist", "build", "__pycache__"}
 
 
+def _strip_code(txt: str) -> str:
+    """Blank out inline-code spans and fenced code blocks.
+
+    Obsidian does not resolve a wikilink that sits inside backticks, and
+    neither should this checker. Without this, any page that *documents*
+    wikilink syntax (e.g. log.md quoting a third-party README's `[[.ch.]]`)
+    is reported as a dead link — a false positive that masks real ones.
+    """
+    # fenced blocks (``` ... ```), including an unterminated trailing fence
+    txt = re.sub(r"```.*?```", lambda m: " " * len(m.group(0)), txt, flags=re.S)
+    txt = re.sub(r"```.*$", lambda m: " " * len(m.group(0)), txt, flags=re.S)
+    # inline code spans
+    txt = re.sub(r"`[^`\n]*`", lambda m: " " * len(m.group(0)), txt)
+    return txt
+
+
 def _md_files():
     for p in glob.glob(os.path.join(V, "**", "*.md"), recursive=True):
         rel = os.path.relpath(p, V).replace(os.sep, "/")
@@ -53,7 +69,7 @@ def main() -> int:
 
     for p, rel in sorted(_md_files()):
         txt = open(p, encoding="utf-8", errors="replace").read()
-        links = [m.strip() for m in LINK_RX.findall(txt)]
+        links = [m.strip() for m in LINK_RX.findall(_strip_code(txt))]
         eps = sorted({l for l in links if re.fullmatch(r"s\d\de\d\d", l)})
         per_file.append((rel, len(links), eps))
         for l in links:

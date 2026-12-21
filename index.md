@@ -1,11 +1,11 @@
 # Friends Wiki Index
 
 > 全集清单与速查。每集一行 summary。
-> Last updated: 2026-12-15 | Total pages: 53 | Episodes: 11/236 processed | Concepts: 7/7 已回填 | Characters: 6 主角 + 22 配角 | Patterns: 5/5 已回填
+> Last updated: 2026-12-21 | Total pages: 53 | Episodes: 12/236 processed | Concepts: 7/7 已回填 | Characters: 6 主角 + 22 配角 | Patterns: 5/5 已回填
 >
 > **架构完成度：** SCHEMA ✓ | index ✓ | log ✓ | 6 角色 ✓ | 7 concepts ✓ | 5 patterns ✓ | Template ✓ | integration-checklist ✓ | manual-plugin-install-guide ✓ | note-type-table-guide ✓ | anki-note-type-install-guide ✓ | anki-note-type-final-guide ✓ | ankiweb-sync-warning ✓ | notetype-table-troubleshooting ✓ | debug-addnote-console.js ✓
-> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | S01E04 ✓ | S01E05 ✓ | S01E06 ✓ | S01E07 ✓ | S01E08 ✓ | S01E09 ✓ | **S01E10 ✓** | **S01E11 ✓**
-> **Concepts 回填：** 7/7 頁已補上 S01E01-E11 實測頻率 + 逐集真實例句（2026-12-15）✓ | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
+> **已处理：** S01E01 ✓ | S01E02 ✓ | S01E03 ✓ | S01E04 ✓ | S01E05 ✓ | S01E06 ✓ | S01E07 ✓ | S01E08 ✓ | S01E09 ✓ | **S01E10 ✓** | **S01E11 ✓** | **S01E12 ✓**
+> **Concepts 回填：** 7/7 頁已補上 S01E01-E12 實測頻率 + 逐集真實例句（2026-12-21）✓ | **Obsidian_to_Anki 手动安装完成** ✓ | **English9Qs Note Type + 37 字段** ✓ | **同义/反义卡优化** ✓
 
 ## 🎯 学习重点
 - **日常寒暄**（Daily Greetings / Small Talk）
@@ -91,6 +91,7 @@
 - [[s01e09]] — The One Where Underdog Gets Away ✨ **S01 第一個感恩節主題集**、Rachel 的「advance on my salary」、Chandler 的「I'm nine years old」、「thankful that all of your Thanksgivings sucked」、Joey 的性病海報
 - [[s01e10]] — The One With the Monkey ✨ Ross 的猴子 Marcel、「kinda pathe-」字詞陷阱、**Phoebe 與科學家 David（白板上的 YES）**、no-date pact 全員破功、Dick Clark 跨年
 - [[s01e11]] — The One With Mrs. Bing ✨ **Chandler 的母親 Nora 首次登場**（暢銷小說家）、Monica 的「Woo-woo!」車禍與 Coma Guy 照護線、Ross 酒後親吻 Mrs. Bing、Joey Code 理論、Rachel 開始寫小說
+- [[s01e12]] — The One With the Dozen Lasagnas ✨ **S01 season finale**、Rachel 與 Paolo 的 Poconos 之旅與 Phoebe 的「made a pass at me」告白、Ross 拒絕知道胎兒性別（「absolutely not」）、Chandler 與 Joey 合買桌子的「commitment」之爭、Rachel 與 Phoebe 合力罵出「pig man」、Monica 的 foosball 屠殺與「I'm having a boy!」
 
 ### Season 2（待处理）
 ### Season 3（待处理）

@@ -74,6 +74,7 @@ Ross 對著肚子唱歌時，她一直在旁邊鼓勵。重複祈使句（Keep s
 |----|------|----------|----------|
 | [[s01e02]] | 跟 Carol 一起為寶寶取名（Helen / Minnie） | *"We agreed on Minnie."*<br>*"Oh, please! What's wrong with Helen?"*<br>*"It's my baby too."* | ★ **為名字僵持不下**（反問收尾）<br>★ **孕婦的短句表態**（It's my baby too） |
 | [[s01e09]] | 跟 Carol 同住、懷孕中；Ross 來拿頭骨時被告知外號 | *"No, she's at a faculty meeting."*<br>*"What, you don't think they can hear sounds in there?"*<br>*"I want the baby to know my voice."*<br>*"But um, we just refer to you as Bobo the Sperm Guy."*<br>*"Keep singing! Keep singing!"* | ★★ **延遲揭露荒謬外號**（先肯定再翻轉）<br>★ **字面事實回應諷刺**（Yes, I'm familiar with the concept）<br>★ **「I want the baby to know my voice」= 本集最動人的一句**<br>★ **重複祈使句鼓勵**（Keep singing!） |
+| [[s01e12]] | 背景角色，5 行 —— 與 Carol 一起等 Ross 離開 | "All right, who should we call first, your folks, or Deb and Rona?" | — 稱呼「your folks」而非「your parents」 |
 
 ## 出现集数
 - [[s01e02]] — 9 行；寶寶取名之爭

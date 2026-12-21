@@ -83,6 +83,7 @@ tags: [filler, discourse-marker, casual]
 | **erm** | 0 | 5 | 0 | 0 | 3 | 2 | 0 | 0 | 0 | 0 | **10** | 英式/略書 spelling |
 | **kind of** | 1 | 2 | 0 | 2 | 1 | 1 | 4 | 1 | 3 | 2 | **17** | 也算 hedge |
 | **or something** | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **2** | [[s01e01]] |
+| **um, um, ok, um** | 嗯嗯，好，嗯 | [[s01e12]] Phoebe: *"Um, um, Rachel can we talk for a sec?"* Phoebe: *"Ok, um, ok, um,"* | — ** Phoebe 緊張時的 um 連發** |
 | **I dunno** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 3 | **9** | [[ross]] / [[phoebe]] 不確定時 |
 
 **注意：y'know 57 次**（見 [[contractions]]）— 這個總量比 you know 還高，是 Friends 台詞口感的關鍵。
@@ -130,6 +131,7 @@ tags: [filler, discourse-marker, casual]
 - [[s01e10]] — so 22、like 12、uh 11、you know 9、**I dunno 3**（Ross 的結巴回歸）
 
 - [[s01e11]] — **y'know ×17**、Uh ×6、I mean ×4、y'know what
+- [[s01e12]] — **um ×12、uh ×6、like ×9、you know ×7、I mean ×8、well ×6**
 
 ## 相关连结
 - [[discourse-markers]] — 进阶版的 filler

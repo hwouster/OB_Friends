@@ -172,6 +172,11 @@ tags: [disagreement, politeness, intermediate]
 
 - [[s01e11]] — **Chandler 的「You can say that because she's not your mom.」**（邏輯反擊）、Joey 的「In Bizarro World!! You broke the code!」（以反轉消解責備）、Coma Guy 的「Well, what do you want me to say?」（把表態責任推回去）、Rachel 的「there's no 'j' in 'engorged'」（冷面糾正）
 
+### S01E12 — 反對的三種策略
+- **明確拒絕**：「No, no, no, no, no, I don't want to know, absolutely not.」（Ross 拒絕知道胎兒性別）
+- **假設性擔憂**：「Well, it's a pretty big commitment, I mean, what if one of us wants to move out?」（Chandler 對合買桌子的顧慮）
+- **情緒性宣洩**：「I am so sick of guys. I don't want to look at another guy, I don't want to think about another guy.」（Rachel 宣布戒男人）
+
 ## 相关连结
 - [[hedges]] — 软式不同意必配 hedge
 - [[discourse-markers]] — Well, / Look, / C'mon, 是不同意的开场

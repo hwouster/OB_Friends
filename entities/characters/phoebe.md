@@ -67,6 +67,7 @@ sources: [raw/transcripts/s01e01.md]
 | **否定後立刻更正** | 「not just Freud, it's Freud」— 自我修飾（[[s01e06]]） |
 | **重複追問** | 「Based on this play? ...Based on this play!」（[[s01e05]]） |
 | **直白的荒謬** | 「those stupid soda people gave me seven thousand dollars for the thumb」（[[s01e03]]） |
+| [[s01e12]] | 在按摩院被 Paolo 對了「made a move」；向 Rachel 坦白三件事後才說出真相 | "Three, I make the best oatmeal raisin cookies in the world." | 以專業含蓄的按摩師用語描述尷尬事；緊張時 um 連發 |
 
 ### 學習建議
 

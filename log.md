@@ -1212,3 +1212,108 @@ unique t1 slugs: 165 of 165   duplicates: NONE
 > **教訓 4：改 plugin 設定前先讀原始碼，不要靠猜。** 這次讀 main.js 確認了
 > (a) 匹配用 multimatch 的 minimatch 語義 (b) `saveAllData()` 只在 UI 操作時呼叫
 > (c) `onload()` 才重新讀 settings。三個結論都直接決定了操作方式。
+
+---
+
+## [2026-12-21] process | S01E12 - The One With the Dozen Lasagnas
+
+> **S01 season finale。** 希恩哥指示「繼續做 Friends S01E11 + S01E12」，
+> 開工時發現 **S01E11 已於 2026-12-15 完整交付**（4 個 commit），
+> 因此本次只做 **S01E12**。
+
+### 來源
+- 逐字稿：`https://raw.githubusercontent.com/fangj/friends/master/season/0112.html`（origin 直連 200，未用 mirror）
+- 清洗後：`raw/transcripts/s01e12.md`（720 行 / 20,633 chars）
+- 集名：**The One With the Dozen Lasagnas**（首播 1994-12-15）
+
+### 15 張分配：Pattern C — 3 storylines × 5
+- **主線 1（Rachel & Paolo / Poconos）5 張**：we are way past the fling thing / Paolo made a pass at me / first weekend away together / such a pig / a more sophisticated screening process
+- **主線 2（Ross / Carol & Susan / 孕事）5 張**：I don't want to know, absolutely not / pig man / You're like, like the anti-Paolo / you deserve so much better than him / I'm having a boy
+- **主線 3（Chandler & Joey / Phoebe / 桌子）5 張**：How about if we split it? / what if one of us wants to move out / it's your moral obligation / the best oatmeal raisin cookies in the world / big red insects suggest fine dining
+- 難度分布：**A2=5, B1=4, B2=3, C1=2**（本季跨度最大的一集）
+
+### 4 項交付
+1. ✅ **Episode page + 15 張卡** — `episodes/s01e12.md`（Pattern C，0 個 `<!--ID: -->`，由 `scripts/build_s01e12_cards.py` 產出）
+2. ✅ **Concepts backfill** — 7/7 頁各補 S01E12 頻率行；slangs / phrasal-verbs / fillers / cultural-references 另補真實例句表列
+3. ✅ **Character backfill** — 6 主角（chandler / joey / monica / ross / rachel / phoebe）+ 3 配角頁（carol 12 行 / susan 5 行 / paolo 7 行）各補一行
+4. ✅ **Pattern backfill** — small-talk / disagreeing / apologizing / workplace / greetings 各補 S01E12 專段
+
+### 驗證
+```
+verify_episode_cards.py episodes/s01e12.md  → 15 blocks / 0 IDs / bad-notetype 0
+                                             ALL CHECKS PASSED            exit=0
+verify_quotes.py       (episodes/s01e12)    → 29 引文驗證 / 0 FAILED        exit=0
+verify_attribution.py  (episodes)           → 12 逐字稿載入 / 1 檔檢查 / 0 不符  exit=0
+verify_attribution.py  (concepts+chars+pat) → 42 檔檢查 / 0 不符              exit=0
+verify_wikilinks.py                         → 83 檔 / 0 死鏈                exit=0
+自寫 quote pre-check（backfill 腳本內建）    → all quotes present ✓
+```
+
+### 教訓
+
+> **陷阱 1：引文「簡化」等於偽造（第二次踩到）。**
+> 我第一版把逐字稿的 `Paolo made a pass at me` 寫成 `he made a pass at me`，
+> 把 `You're like, like the anti-Paolo!` 寫成 `You're like the anti-Paolo`。
+> 兩處都是「語意一樣但不是逐字」，`verify_quotes.py` 的 6 詞滑動視窗直接抓到 3 條失敗。
+> **教訓：title / content 欄位裡的引號內容也是引文**，同樣必須逐字 ——
+> 只在 A1/A2 檢查是不夠的，verifier 掃全文。
+
+> **陷阱 2：`append_table_row` 的冪等檢查太寬。**
+> 我原本用「整個檔案是否已有 `[[s01e12]]`」判斷要不要插列，
+> 但頻率表那一步會先插入 `[[s01e12]]`，導致例句表列被誤判為「已存在」而跳過。
+> **修法：檢查「這一行本身」是否已存在，不要檢查檔案層級的 marker。**
+
+> **陷阱 3：`verify_wikilinks.py` 會把 inline code 裡的 `[[...]]` 當真連結。**
+> `log.md` 裡描述語法錯誤的引述 `` `[[.ch.]]` `` 被報成死鏈。
+> **修法（改 verifier，不是改內容）**：Obsidian 本身不解析反引號內的 wikilink，
+> 所以檢查器也不該解析 —— 新增 `_strip_code()` 先把 inline code 與 fenced block 抹白。
+> **修好後：83 檔 / 0 死鏈。**
+
+> **陷阱 4：144 條引文失敗是 pre-existing，不是本次造成的。**
+> 用 `git stash` 做 baseline diff 確認：baseline 也是 144 條、檔案分佈完全相同，
+> 本次回填讓 verified 從 1230 → 1244（+14），失敗數不變。
+> 那些是教科書例句（teaching examples），依 skill 記載不該算失敗。
+> **教訓：看到大量失敗先 baseline-diff，不要急著改內容。**
+
+> **陷阱 5：`/tmp` 對 native Windows Python 不可見。**
+> `curl -o /tmp/0112.html` 後 `python3 scripts/clean_transcript.py /tmp/0112.html ...`
+> 會 FileNotFoundError（bash 的 /tmp 與 Windows Python 的 /tmp 不同）。
+> **修法：直接下載到 vault 目錄再執行。**
+
+### Anki 落地（AnkiConnect 直建）
+因 agent 無法驅動 Obsidian GUI 掃描，本集 15 張卡以 `scripts/push_s01e12_to_anki.py`
+**重現 plugin 的解析順序**（trim → pop `<!--ID: -->` → pop trailing `Tags: ` → parse fields）
+直接經 AnkiConnect `addNote` 建立，格式與既有 S01E01–E11 完全一致。
+
+```
+push_s01e12_to_anki.py --dry-run  → 15 blocks, tags=[Friends::S01E12, Obsidian_to_Anki],
+                                   Q1/A1/t1 全有值
+push_s01e12_to_anki.py             → 15 notes created（noteId 1797865278303 … 1797865278760）
+讀回驗證（verify_s01e12_in_anki.py）
+  → s01e01…s01e12 各 15 notes，TOTAL 180
+  → unique t1 slugs: 180 of 180   duplicates: NONE
+  → S01E12: 9 個必要欄位全部 populated + inline Q2 群組完整
+  → decks in collection: 2、English9Qs present
+```
+
+> **注意：本次是 agent 直建，不是 plugin 掃描。** 因此 `episodes/s01e12.md` 裡
+> **仍然沒有 `<!--ID: -->` 註解**（新頁必須為 0）。
+> **已加入 plugin 忽略清單**（`scripts/anki_ignore_globs.py add episodes/s01e12.md`），
+> 避免日後 Scan Vault 重複建卡。
+> ⚠️ 但 `data.json` 被 gitignore 排除 —— **換機器時需重新執行該腳本**。
+
+> **E01–E10 是 15 notes / 30 cards，E11–E12 是 15 notes / 15 cards。**
+> 差異原因：E01–E10 是 plugin 掃描建立的，當時 Q1..Q9 全部填滿，
+> 觸發了 Note Type 的多個 card template；agent 直建只填 Q1/A1/t1 → 一 note 一 card。
+> **notes 數一致（都是 15），既有卡片完全沒被動到。**
+
+### 工具鏈
+```
+scripts/build_s01e12_cards.py   — 內容當資料、腳本產出（可重跑，冪等）
+scripts/backfill_s01e12.py      — 概念/角色/情境回填（含 quote pre-check 與冪等檢查）
+scripts/push_s01e12_to_anki.py  — AnkiConnect 直建（重現 plugin 解析順序）
+scripts/verify_s01e12_in_anki.py — 讀回驗證（各集 notes/cards、重複 slug、欄位 populated）
+scripts/anki_ignore_globs.py    — plugin 忽略清單（防重複建卡）
+scripts/clean_transcript.py     — HTML → markdown
+scripts/verify_*.py             — 卡片結構 / 引文 / 歸屬 / 死鏈
+```

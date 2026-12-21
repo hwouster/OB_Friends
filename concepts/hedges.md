@@ -156,3 +156,4 @@ tags: [hedge, politeness, intermediate]
 - [[patterns/disagreeing]] — 委婉反對必備
 - [[rachel]] — I dunno 是她的口頭習慣
 - [[s01e06]] — I suppose mainly sexual 的說話人 Aurora 在本集（配角，依 SCHEMA 不建獨立角色頁）— 职场 hedge 必备
+- [[s01e12]] — **I think ×9、maybe、I guess、probably、sort of、you know ×7、I mean ×8**

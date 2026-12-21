@@ -175,6 +175,7 @@ tags: [contraction, high-frequency, spoken-english]
 - [[s01e10]] — **gonna ×17（十集新高）**、wanna ×9、y'know ×5、kinda ×4、'cause ×3、sorta ×2
 
 - [[s01e11]] — **y'know ×17（本集最高）**、gonna ×9、c'mon ×6、wanna ×4、kinda ×4、gotta ×2、'cause ×2、gimme ×1、whaddya ×1
+- [[s01e12]] — **don't ×18、it's ×15、you're ×11、I'm ×10、that's ×7、you're gonna ×4、gonna ×4、I'd ×2、'cause ×2**
 
 ## 相关连结
 - [[slangs]] — 有些 slang 看起来像 contraction

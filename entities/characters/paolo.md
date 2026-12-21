@@ -42,6 +42,7 @@ appears_in: [s01e07]
 | 集 | 主線 | 代表台詞 | 口語特色 |
 |----|------|----------|----------|
 | [[s01e07]] | 抱著貓出場 → 被 Rachel 帶回家 → 與 Ross 搶身高對峙 | *(something Italian)*<br>*"Thing?"*<br>*"Ah, you... have the sex?"*<br>*"Bed?"*<br>*"Si."*<br>*"Poco... a leetle."*<br>*(pointing at game) "Monopoly!"*<br>*(something romantic in Italian about Rachel and the stars)* | ★ **單詞回問**：「Thing?」「Bed?」— 用最小的單位確認最抽象的概念<br>★ **直白化抽象詞**：把 "a thing" 翻譯成 "have the sex"<br>★ **用肢體替代解釋**：指著遊戲說 "Monopoly!"<br>★ **英義混血**：「Poco... a leetle.」是全劇最可愛的非母語者示範 |
+| [[s01e12]] | 背景角色，7 行 —— Rachel 的義大利男友，對 Phoebe 在按摩時出手，後來被 Rachel 分手 | "Uh, I am, uh, to say good-bye." | — 被 Rachel 把衣服從陽台丟下去 |
 
 ### 語言學習價值
 
