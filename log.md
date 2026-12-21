@@ -1317,3 +1317,90 @@ scripts/anki_ignore_globs.py    — plugin 忽略清單（防重複建卡）
 scripts/clean_transcript.py     — HTML → markdown
 scripts/verify_*.py             — 卡片結構 / 引文 / 歸屬 / 死鏈
 ```
+
+---
+
+## [2026-12-21] fix | AnkiWeb 同步失敗：`invalid grave kind`
+
+### 症狀
+希恩哥同步 Anki 到 AnkiWeb 時彈出錯誤：**`invalid grave kind`**，同步完全中止
+（推不上去、拉不下來）。
+
+### 診斷
+直接讀 `collection.anki2` 的 `graves` 表：
+
+```
+type=0    count=3   <- 非法 kind
+type=1    count=3   <- 非法 kind
+type=2    count=15  <- CARD，正常
+type=4    count=15  <- NOTE，正常
+```
+
+**Anki 的合法 grave kind 只有 `type=2 (CARD)` 與 `type=4 (NOTE)`**
+（`type=3` 是 schema ≤17 的舊 NOTE 值）。同步伺服器會逐條驗證 graves，
+碰到第一條不合法就中止 —— 所以是**整個同步掛掉**，不是部分失敗。
+
+那 6 條的 `usn` 是 33/34，而正確手動刪除寫的是 `usn=-1`（本地刪除未同步）
+→ 判定為早期髒資料。
+
+### 安全性驗證（刪除前必做）
+逐一檢查那 6 個 oid 是否還對應任何東西：
+- `notes` / `cards` 中皆**不存在**
+- **0 條指向現存物件** → 全部是孤兒，刪掉不影響任何活卡片
+- 那 30 條合法 graves 完全不動（它們是「別把這批筆記拉回來」的墓碑）
+
+### 修復
+新增 `scripts/fix_invalid_grave_kinds.py`：
+
+- `--check`：**Anki 執行中也能跑** —— 探測的是 `.anki-probe/` 裡的快照副本
+  （db + `-wal` 一起複製），完全不碰 live collection
+- `--fix`：寫入前檢查 port 8765 必須空、`-wal` 必須 0 bytes 或不存在
+- 只刪「type 非法 **且** oid 已不存在於 notes/cards」的 rows
+- **保護機制**：type 非法但 oid 指向現存物件的 row **不刪**，只報告
+- 自動備份 `collection.anki2.bak_before_grave_fix_<stamp>`
+
+```
+檢查  → invalid-kind graves: 6   (protected: 0)
+修復  → 備份 → collection.anki2.bak_before_grave_fix_20261221_232548
+      → invalid-kind graves: 6 → 0
+      → graves total: 30（30 條合法 graves 完整保留）
+      → notes / cards: 182 / 333（完全未變）
+      → orphan cards: 0
+      → REPAIRED
+```
+
+### 修復後驗證（全新連線）
+```
+notes total      : 182
+cards total      : 333
+orphan cards     : 0
+notes w/o cards  : 0
+Friends::S01E01 … S01E12  各 15 notes = 180  ← 一張不少
+```
+
+### 教訓
+
+> **陷阱 1：enum 欄位會被腳本寫壞，然後炸在離很遠的地方。**
+> `type` 是一個 enum（2/3/4），但錯誤的刪除腳本寫進了 0 和 1。
+> **炸點不在寫入時（那時沒有任何報錯），而在幾週後的 AnkiWeb 同步時。**
+> → 寫入 tombstone 前先確認 enum 的合法值。
+
+> **陷阱 2：同步失敗是「全有或全無」。**
+> 伺服器碰到第一條不合法就直接 abort，**所以 6 條髒資料讓整個同步停擺**，
+> 而不是只影響那 6 個物件。診斷時要從「整體失敗」推回到「資料表層級的
+> 枚舉值錯誤」，而不是逐個物件排查。
+
+> **陷阱 3：修復必須是外科手術式的。**
+> 「把 graves 清空」是最直覺的做法 —— **但那會讓 AnkiWeb 把你之前合法刪除的
+> 30 個物件全部拉回來。** 正確做法是只刪「kind 非法且已是孤兒」的那些，
+> 並對「kind 非法但仍指向活物件」的行設保護。
+
+> **教訓 4：唯讀診斷不該需要停機。**
+> 第一版 `--check` 直接開 live DB → `database is locked`（Anki 開著）。
+> 改成**複製 db + `-wal` 到快照再讀**，使用者不必為了「看一下」而關 Anki。
+> **但寫入仍然必須停機** —— 那條不能讓步。
+
+> **教訓 5：檢查 DB 前先看 WAL。**
+> `collection.anki2-wal` 存在且非 0 = Anki 沒乾淨退出，
+> 主檔案的內容可能是舊的。Anki 正常關閉後 WAL 會 checkpoint 並消失。
+> 這次 Anki 關閉後 WAL 檔消失、主檔案時間更新 → 確認是乾淨狀態才動手。
