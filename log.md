@@ -1488,3 +1488,84 @@ oid=1797135719755  type=[2, 4]     -> 1 (Note)   <- 同一個 Note 被寫了兩�
 > 第一版修復後我信心滿滿地回報「REPAIRED」，但希恩哥重開 Anki 後錯誤依舊。
 > **如果一次修復沒有讓症狀消失，就代表診斷錯了 —— 回去查根本原因，不要在同一方向再試一次。**
 > 這次正是靠著「錯誤依舊」才查到 Rust enum 的真正定義。
+
+---
+
+## [2026-12-22] backfill | 補齊 S01E11 / S01E12 的 concepts 與 entities
+
+希恩哥指出：**「S01E11 跟 S01E12 忘記更新 concepts 及 entities 的內容，補一下」**。
+
+### 先審計，不要靠 grep 猜
+
+第一次用 `grep -c "s01e11"` 數引用次數，得到誤導性的結論
+（concepts 每檔 1-2 行、patterns 各 1 行，看起來像「已經有」）。
+寫了 `scripts/audit_episode_backfill.py` 改成檢查**結構**才看出真相：
+
+| 檢查 | 意義 |
+|---|---|
+| `own_section` | 該集有沒有自己的專屬段落（patterns 用 `### S01E12 —`，concepts 用 `**[[s01e12]]** —`）|
+| `real_quotes` | 該集的行裡有沒有帶**引號原文**的句子 |
+
+> **教訓：引用次數 ≠ 回填完成度。**
+> 「出現集数」裡的一行頻率統計（`y'know ×17`）**不是**回填 ——
+> 交付契約要求的是**真實例句**。頻率數字和例句是兩件事。
+
+### 實際缺口
+
+| 位置 | S01E11 | S01E12 |
+|---|---|---|
+| `concepts/`（7 檔） | ❌ 只有頻率，無例句 | ❌ 4 檔無例句 |
+| `patterns/`（5 檔） | ❌ 只有一行，無專屬段落 | ✅ 已有 |
+| `entities/characters/`（6 主角） | ✅ | ✅ |
+| `entities/characters/`（配角） | ✅ | ❌ minor-characters 缺 E12 行 |
+
+### 新工具
+
+- **`scripts/extract_concept_examples.py`** — 從逐字稿抽逐字原句，可自我驗證
+- **`scripts/audit_episode_backfill.py`** — 審計每集在 concepts/patterns/entities 的覆蓋，標 GAP
+- **`scripts/backfill_concepts_e11_e12.py`** / **`backfill_patterns_e11.py`** / **`backfill_entities_e12.py`** — 三個冪等回填腳本
+
+### 關鍵技術點：stage direction 只能切邊緣
+
+`verify_quotes.py` 的比對規則是：**把整份逐字稿壓成單行，要求引文的「前 6 個詞」逐字出現**。
+
+所以：
+- 引文中間的 stage direction **不能動**（第 6 詞之後都沒事）
+- 開頭或結尾的 stage direction **必須切掉**（會改變前 6 個詞）
+- **結尾要「切」而不是「取代」** —— 否則句末標點會消失，引文看起來像被截斷
+
+### 抓到的兩個歸屬錯誤
+
+抽取器第一版產生了 5 個 MISS，追查後發現是 **speaker 標籤錯了**：
+
+| 原文 | 我原本寫的 | 事實 |
+|---|---|---|
+| `Rachel: Oh, hi sweetie.` | Mrs. Bing | **Rachel** 說的 |
+| `Phoebe: (Walks up with her guitar) Hey Rach.` | Joey | **Phoebe** 說的 |
+
+這正是 skill 裡「**驗證歸屬，不只驗證字面**」警告的情況 ——
+字面對了、speaker 錯了。`verify_attribution.py` 最終報 **0 mismatches**。
+
+### 驗證結果
+
+```
+quotes verified  : 1322
+quotes FAILED    : 144   ← 全是既有的教科書例句
+attribution      : 0 mismatches (42 files)
+dead wikilinks   : 0 (83 files)
+audit            : S01E11 / S01E12 零 GAP
+```
+
+**baseline 差異確認**（`git stash` 對比）：**新增失敗 = 0**。
+
+### 追加教訓
+
+> **教訓 9：審計工具要檢查「結構」，不是檢查「字串」。**
+> `grep -c "s01e11"` 數的是「這集被提到幾次」，
+> 但交付契約要的是「這集有沒有自己的內容段落」。
+> 兩個數字可以差很遠 —— 這次每個檔只有 1-2 行，但那一行是空殼。
+
+> **教訓 10：抽取器要內建「用消費端的規則自我驗證」。**
+> `extract_concept_examples.py` 直接複刻 `verify_quotes.py` 的比對邏輯
+> （壓平逐字稿 + 前 6 詞逐字比對），每個候選引文在寫入前就先過一次。
+> 這讓「引文必然可驗」成為**結構性保證**，而不是事後補救。
