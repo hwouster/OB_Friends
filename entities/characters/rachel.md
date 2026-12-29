@@ -55,6 +55,7 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e08]] | 跟 Paolo 講電話炫耀、喪禮踩進泥、追問母親真相 | *"Bon giorno, caro mio."*<br>*"I'm talking to Rome."*<br>*"Oh no! My new Paolo shoes!"*<br>*"Do you think things would have been better if you'd just told her the truth?"*<br>*"Sure. I just sharpened her this morning."* | ★ **義大利語打招呼**（Bon giorno, caro mio）<br>★ **炫耀式重複**（I'm talking to Rome）— 連說兩次<br>★ **用一句話製造反轉**（I just sharpened her this morning）— 回應 Phoebe 對亡者的懷念<br>★ **追問式的關懷**（Do you think things would have been better if...） |
 | [[s01e09]] | 本集主線：跟老闆談預支薪資 → 跟客人開口 → 朋友湊錢買票 → 機場班機沒了 | *"do you think it would be possible if I got a $100 advance in my salary?"*<br>*"Does anybody need coffee?"*<br>*"I got the tickets! I got the tickets! Five hours from now, shoop, shoop, shoop."*<br>*"Oh, god, this is great! The plane is gone, so it looks like I'm stuck here with you guys."* | ★★ **用「do you think it would be possible」把請求包裝成詢問**<br>★ **用服務姿態（coffee）化解尷尬**<br>★ **「shoop, shoop, shoop」= Rachel 的最強口頭禪之一**（數錢） |
 | [[s01e10]] | 提議跨年 → Paolo 放鴿子 → 在機場被女司機毆打 → 跟 Monica 一起被打 | *"Hey, do you guys know what you're doing for New Year's?"*<br>*"Rome. Jerk missed his flight."*<br>*"this blonde planet with a pocketbook- starts yelling at me"*<br>*"...I think that bitch cracked my tooth."* | ★ **用「What are you doing for New Year's?」開啟跨年話題**<br>★ **「this blonde planet with a pocketbook」= 精準到刻薄的場景描寫**<br>★ **髒話放在最後** = 情緒最高點 |
+| [[s01e12]] | 宣布 Poconos 之旅；被 Phoebe 告知 Paolo 的事後崩潰，與 Phoebe 一起罵出「pig man」 | "Oh, but he was my pig man...how did I not see this?" | 自我解嘲金句：「I just liked it better before it was better.」 |
 
 ### 她的口語統計特徵
 
@@ -65,7 +66,6 @@ sources: [raw/transcripts/s01e01.md]
 | **喜劇化處理難堪** | 把痛苦轉成戲劇表演（頭紗踩心 / 打開 Twister） |
 | **結巴** | 情感衝擊時的標誌（I just... I can't / Nono, I th-） |
 | **疊加理由** | 「And I- and also, it's an extra seat...」（[[s01e06]]） |
-| [[s01e12]] | 宣布 Poconos 之旅；被 Phoebe 告知 Paolo 的事後崩潰，與 Phoebe 一起罵出「pig man」 | "Oh, but he was my pig man...how did I not see this?" | 自我解嘲金句：「I just liked it better before it was better.」 |
 
 ### 學習建議
 

@@ -116,7 +116,7 @@ tags: [slang, casual, spoken-english]
 | **valid question** | 合理的問題 | [[s01e10]] David: *"Uh, that's definitely a, uh, valid question."* — **迴避正面回答前的台階詞** |
 | **mentally undressed** | 在腦中脫掉衣服 | [[s01e10]] Sandy: *"it was probably the first time I ever mentally undressed an elf."* — 全劇最猛的搭訕台詞 |
 | **the bll is drrbing** | 牙齒被打裂（含混發音） | [[s01e10]] Rachel: *"Vrrbddy, the bll is drrbing."* — **被打掉牙齒時的含混說法** |
-| **pig man** | 豬人（臨時綽號） | [[s01e12]] Rachel: *"...pig...pig man!"* Phoebe: *"Yes, good!"* | — **輪流接話把形容詞疊到結論** |
+| **pig man** | 豬人（臨時綽號） | [[s01e12]] Rachel: *"...pig...pig man!"* Phoebe: *"Yes, good!"* — **輪流接話把形容詞疊到結論**|
 
 ---
 

@@ -119,11 +119,9 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 | [[s01e05]] | *"Hello! Were we at the same table? It's like... cocktails in Appalachia."* | [[monica]] | 用諺式開頭製造玩笑 |
 | [[s01e06]] | *"Oh, c'mon. She's a person, you can do it!"* | [[rachel]] | 鼓勵式鼓勵（最口語） |
 | [[s01e06]] | *"Oh, right, right. How was your date, 'Chand-lrr'?"* | [[monica]] | 帶調侃的問候（模仿對方口音） |
-| [[s01e06]] | *"Oh, right, right. How was your date, 'Chand-lrr'?"* | [[monica]] | 帶調侃的問候（模仿對方口音） |
 | [[s01e07]] | *"Hi everyone."* | [[joey]] | ★ 帶著蠟燭進門的最低限度招呼 |
 | [[s01e07]] | *"Everybody? Shh, shhh. Uhhh... Central Perk is proud to present the music of Miss Phoebe Buffay."* | [[rachel]] | ★ **主持式開場：用噓聲控場** + 完整介紹 |
 | [[s01e07]] | *"Hi Mom, it's Jill."* | [[jill]] | ★ 最短的自我介紹（只報名字不報姓） |
-| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳過長的開場白 |
 | [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳過長的開場白 |
 | [[s01e08]] | *"Hey gorgeous, how's it going?"* | [[shelley]] | ★★ **辦公室招呼：稱讚 + 寒暄一次完成**（最口語的 How's it going?） |
 | [[s01e08]] | *"Hey, Chandler."* | [[lowell]] | ★ **最簡短的名稱招呼** — 對比 Shelley 的熱情 |
@@ -139,18 +137,16 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 | [[s01e03]] | *"I'll call you tomorrow."* | [[monica]] — 對客人的禮貌道別 |
 | [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] — 轉身前的順口提醒 |
 | [[s01e06]] | *"Good night."* / *"Night."* | 全員 — 最簡短道別 |
-| [[s01e06]] | *"Good night."* / *"Night."* | 全員 — 最簡短道別 |
 | [[s01e07]] | *"Well, goodbye Chandler. I had a great blackout."* | [[jill]] — ★ **把災難詞翻轉成讚美詞**（最漂亮的道別） |
-| [[s01e07]] | *"See ya."* | [[jill]] — 最隨意的道別 |
 | [[s01e07]] | *"See ya."* | [[jill]] — 最隨意的道別 |
 | [[s01e08]] | *"Okay, goodbye..."* | [[shelley]] — ★ **尷尬退場的「假道別」**（邊退邊說） |
 | [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] — ★ 事後補來的道歉開場 |
-| [[s01e09]] | *"Hey, Monica, I got a question."* | [[joey]] | ★ 招呼 + 立刻給一個小請求（跟 [[s01e01]] 的「Hey Pheebs, you wanna help?」同一結構） |
-| [[s01e09]] | *"Ok, ok, that's fine. Fine. Hey, I'm sorry about that spill before."* | [[rachel]] | ★ 被拒絕後立刻換一個新話題（最實際的尷尬轉場） |
-| [[s01e10]] | *"Hey, do you guys know what you're doing for New Year's?"* | [[rachel]] | ★★ **「節日計劃」是英美最穩定的閒聊開場**（回答零壓力，且自然引出「你有約嗎」） |
-| [[s01e10]] | *"Hi, I'm Sandy."* | [[sandy]] | ★ **最簡單的自我介紹：只報名字** |
-| [[s01e10]] | *"Hey everybody! It's Fun Bobby!"* | [[monica]] | ★ 開門前先報名字 + 名字前綴（Fun Bobby 的綽號） |
-| [[s01e10]] | *"C'mon in!"* | [[joey]] | ★ 招呼對方進門的標準說法 |
+| [[s01e09]] | *"Hey, Monica, I got a question."* | [[joey]] ★ 招呼 + 立刻給一個小請求（跟 [[s01e01]] 的「Hey Pheebs, you wanna help?」同一結構） |
+| [[s01e09]] | *"Ok, ok, that's fine. Fine. Hey, I'm sorry about that spill before."* | [[rachel]] ★ 被拒絕後立刻換一個新話題（最實際的尷尬轉場） |
+| [[s01e10]] | *"Hey, do you guys know what you're doing for New Year's?"* | [[rachel]] ★★ **「節日計劃」是英美最穩定的閒聊開場**（回答零壓力，且自然引出「你有約嗎」） |
+| [[s01e10]] | *"Hi, I'm Sandy."* | [[sandy]] ★ **最簡單的自我介紹：只報名字** |
+| [[s01e10]] | *"Hey everybody! It's Fun Bobby!"* | [[monica]] ★ 開門前先報名字 + 名字前綴（Fun Bobby 的綽號） |
+| [[s01e10]] | *"C'mon in!"* | [[joey]] ★ 招呼對方進門的標準說法 |
 
 ### 🔑 從六集提煉的寒暄公式
 

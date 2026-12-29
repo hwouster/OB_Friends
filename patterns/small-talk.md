@@ -114,9 +114,7 @@ tags: [small-talk, social, beginner-friendly, top-pick]
 | [[s01e04]] | *"So c'mon, you guys, tell me all the dirt!"* | [[rachel]] | ★ **dirt = 八卦的标准词** |
 | [[s01e05]] | *"Hello! Were we at the same table?"* | [[monica]] | 似曾相识 |
 | [[s01e06]] | *"Oh, I wanna see! Lemme see! Lemme see!"* | [[phoebe]] | 看手相（她的招牌话题） |
-| [[s01e06]] | *"Oh, I wanna see! Lemme see! Lemme see!"* | [[phoebe]] | 看手相（她的招牌话题） |
 | [[s01e07]] | *"Everybody? Shh, shhh. Uhhh... Central Perk is proud to present the music of Miss Phoebe Buffay."* | [[rachel]] | ★ **主持式開場：用噓聲 + 停頓控場** |
-| [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳型開場 |
 | [[s01e07]] | *"Hi. Um, I want to start with a song thats about that moment when you suddenly realize what life is all about."* | [[phoebe]] | ★ 演出前鋪陳型開場 |
 | [[s01e08]] | *"Hey gorgeous, how's it going?"* | [[shelley]] | ★★ **稱讚 + 寒暄的雙合一開場** |
 | [[s01e08]] | *"Well, this is fascinating. So, uh, what is it about me?"* | [[chandler]] | ★★ **用「這真有意思」開啟一個自我相關的話題** |
@@ -129,10 +127,8 @@ tags: [small-talk, social, beginner-friendly, top-pick]
 | [[s01e03]] | *"Who-who wants fair? Y'know, I just want things back."* | [[ross]] | ★ 结巴 = 情绪掩饰 |
 | [[s01e02]] | *"I mean, didn't you think you were just gonna meet somone, fall in love- and that'd be it?"* | [[rachel]] | ★ **反问维持对话方向** |
 | [[s01e01]] | *"Well actually thanks, but I think I'm just gonna hang out here tonight."* | [[rachel]] | ★ 用 kinda 软化「我改主意了」 |
-| [[s01e01]] | *"Well actually thanks, but I think I'm just gonna hang out here tonight."* | [[rachel]] | ★ 用 kinda 软化「我改主意了」 |
 | [[s01e07]] | *"Would you like to call somebody?"* | [[jill]] | ★★ **「提議式關懷」：不追問，給一個具體可執行的出口** |
 | [[s01e07]] | *"Would you like some gum?"* | [[jill]] | ★ 用小物件把對話繼續下去 |
-| [[s01e07]] | *"Yeah, about 300 guys I went to high school with."* | [[chandler]] | ★ **用誇張迴避尷尬提問** |
 | [[s01e07]] | *"Yeah, about 300 guys I went to high school with."* | [[chandler]] | ★ **用誇張迴避尷尬提問** |
 | [[s01e08]] | *"So how's it going there in Financial Services?"* | [[chandler]] | ★★ **用「那邊」指定對方的工作範圍** — 問得很具體又不越界 |
 | [[s01e08]] | *"What is it about me?"* | [[chandler]] | ★ **直接問「我給人的印象是什麼」** — 屬於自我揭露型話題 |
@@ -147,9 +143,7 @@ tags: [small-talk, social, beginner-friendly, top-pick]
 | [[s01e01]] | *"I just gotta go ah, go ah..."* | [[monica]] | ★ 不想走但要走的拖延 |
 | [[s01e03]] | *"I'll call you tomorrow."* | [[monica]] | 留一个再见的钩子 |
 | [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] | ★ 顺口一提（结尾时不突兀地转换话题） |
-| [[s01e06]] | *"Mon, you-you gonna leave your shoes out here?"* | [[rachel]] | ★ 顺口一提（结尾时不突兀地转换话题） |
 | [[s01e07]] | *"See ya."* | [[jill]] | ★ 最隨意的一次性道別 |
-| [[s01e07]] | *"That better?"* | [[jill]] | ★ **幫完忙後用一句輕問句收尾**（比 Are you OK 更不尷尬） |
 | [[s01e07]] | *"That better?"* | [[jill]] | ★ **幫完忙後用一句輕問句收尾**（比 Are you OK 更不尷尬） |
 | [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] | ★ **事後補道歉的開場**（Look, 是軟化詞） |
 | [[s01e08]] | *"Good, Shelley. I'm just gonna go flush myself down the toilet now..."* | [[shelley]] | ★★ **用第三人稱自稱結束尷尬對話**（最有效的解脫法） |

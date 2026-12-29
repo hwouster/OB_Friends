@@ -51,6 +51,7 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e08]] | 失去外婆、跟媽媽的長談、追問真相、穿 Nana 的耳環 | *"The fuzzy little mints at the bottom of her purse."*<br>*"Do you think things would have been better if you'd just told her the truth?"*<br>*"That sounds like Nana."*<br>*"Define fun."*<br>*"Thank you. They're yours."* | ★★ **本集是她的情感核心**（Nana 的離世）<br>★ **用記憶細節懷念**（purse 底部的模糊薄荷糖）<br>★ **用追問逼近真相**（Do you think things would have been better if...）<br>★ **「Define fun.」= 三個字反問** — 她的招牌<br>★ **最後一句的無聲爆彈**：耳環原來是 Nana 的 |
 | [[s01e09]] | 本集戲份最重（48 行）：烹飪感恩節大餐 → 火雞烤焦 → 鑰匙不見 → 崩潰哭出來 | *"Mmm, looking good. Ok, cider's mulling, turkey's turking, yams are yamming."*<br>*"All right, fine. Tonight's potatoes will be both mashed with lumps, and in the form of tots."*<br>*"Ok, three kinds of potatoes coming up."*<br>*"Does anybody care what kind of potatoes I want? Nooooo, no, no!"* | ★★ **用「同根詞 + -ing」排比報烹飪進度**（本集招牌）<br>★ **崩潰時的自我控訴**：沒人問她想要什麼馬鈴薯<br>★ **照顧所有人而沒人照顧她** — 主角的委屈線 |
 | [[s01e10]] | 聖誕節裝飾、跟 Rachel 一起被打、找 Fun Bobby、十二點的「So I'm kissing everyone?」 | *"Ross! He's playing with my spatulas again!"*<br>*"Do you always have to bring him here?"*<br>*"I'm guessing your new girlfriend wouldn't urinate on my coffee table."*<br>*"So I'm kissing everyone?"* | ★ **照顧動物邊界的語氣**（my spatulas）<br>★ **用反問句做推測而非指責**<br>★ **「So I'm kissing everyone?」= 全劇最乾脆的接梗** |
+| [[s01e12]] | 接 Aunt Syl 電話處理十二層千層派；Phoebe 來道歉時還記得遞千層派 | "Paolo, I really hate you for what you did to Rachel, but I still have five of these, so heat it at 375 until the cheese bubbles." | **討厭歸討厭、食物照送** —— 把大事說小的輕描淡寫法 |
 
 ### 她的口語統計特徵
 
@@ -61,7 +62,6 @@ sources: [raw/transcripts/s01e01.md]
 | **平行重複** | 「they feel the thing, I don't feel the thing.」（[[s01e03]]） |
 | **尷尬暫停** | 「...horribly attractive. I'll be shutting up now.」（[[s01e05]]） |
 | **歇后語式崩潰** | 「STOP IT!! ...Oh my God. It's true! Who am I?」（[[s01e06]]） |
-| [[s01e12]] | 接 Aunt Syl 電話處理十二層千層派；Phoebe 來道歉時還記得遞千層派 | "Paolo, I really hate you for what you did to Rachel, but I still have five of these, so heat it at 375 until the cheese bubbles." | **討厭歸討厭、食物照送** —— 把大事說小的輕描淡寫法 |
 
 ### 學習建議
 

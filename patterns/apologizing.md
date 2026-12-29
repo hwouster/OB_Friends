@@ -107,9 +107,7 @@ How can I make it up to you? (弥补)
 | [[s01e05]] | *"Well, maybe I am a little."* （接 *"I'm not proud of this."*） | [[joey]] | **承認但不完全道歉** |
 | [[s01e06]] | *"Based on this play? ...Based on this play!"* | [[phoebe]] | **用重複代替反駁** |
 | [[s01e06]] | *"I'm sorry, but..."* 後立刻接 *"He's in the bathroom. I don't think you wanna go in there!"* | [[monica]] | **警告而非道歉** |
-| [[s01e06]] | *"I'm sorry, but..."* 後立刻接 *"He's in the bathroom. I don't think you wanna go in there!"* | [[monica]] | **警告而非道歉** |
 | [[s01e07]] | *"Sorry, it's not."* | [[jill]] | ★ **輕到極致的道歉**（只為口香糖不是無糖） |
-| [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **說完錯話後用自問代替道歉** |
 | [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **說完錯話後用自問代替道歉** |
 | [[s01e08]] | *"Hey. Look, I'm sorry about yesterday, I, um-"* | [[shelley]] | ★★ **「Look, I'm sorry...」+ 結巴** = 事後補來的尷尬道歉 |
 | [[s01e08]] | *"Sorry. ..Y'know..."* 類型：Mrs. Geller: *"Me? I'm fine, fine."* | [[mrs-geller]] | ★ **先否認再補一句**：聲明自己沒事才怪 |
@@ -120,7 +118,6 @@ How can I make it up to you? (弥补)
 |----|----------|--------|------|
 | [[s01e03]] | *"Yeah, well, I had a great time with you.. I just can't stand your friends."* | [[alan]] | **先誇再拒** = 拒絕的完整模板 |
 | [[s01e05]] | *"Eww, I don't wanna do that."* | [[phoebe]] | **I don't wanna = 拒絕的最低姿態** |
-| [[s01e01]] | *"Okay, look, this is probably for the best, y'know? Independence."* | [[monica]] | **用「為你好」框架迴避道歉** |
 | [[s01e01]] | *"Okay, look, this is probably for the best, y'know? Independence."* | [[monica]] | **用「為你好」框架迴避道歉** |
 | [[s01e07]] | *"Oh, then no thanks. What the hell was that?"* | [[chandler]] | ★ **用自我質問代替道歉**（WTF 讓自己不用說 sorry） |
 

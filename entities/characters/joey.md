@@ -56,6 +56,7 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e08]] | 喪禮偷看球賽、「hearing disability」藉口 | *"Now, see, I don't believe any of that. I think once you're dead, you're dead! You're gone! You're worm food!"*<br>*"(realises his tactlessness) ...So Chandler looks gay, huh?"*<br>*"Just a, uh... hearing disability."*<br>*"Seventeen-fourteen Giants... three minutes to go in the third."* | ★ **用粗率直白談死亡**（worm food）然後立刻察覺失言<br>★ **用正式得離譜的醫學名詞當藉口**（hearing disability）<br>★ **播報比分**（Seventeen-fourteen Giants... three minutes to go in the third）= 體育口吻 |
 | [[s01e09]] | 自封「actor slash model」→ 地鐵搭訕模特 → 轉身看到自己的性病海報 | *"As of today, I am officially Joey Tribbiani, actor slash model."*<br>*"You were the Obsession girl, right? I was the Aramis guy."*<br>*"You're the best in the business."*<br>*"Set another place for Thanksgiving. My entire family thinks I have VD."* | ★★ **「actor slash model」= X slash Y 疊加身分的自封頭銜**<br>★ **用品牌名假裝熟識的搭訕法**（Obsession girl / Aramis guy）<br>★ **災難的三段遞進**：地鐵看到 → 朋友竊笑 → 全家誤會 |
 | [[s01e10]] | 落選聖誕老人只當上精靈 → 在超市遇到單身媽媽 Sandy → 帶她來派對 | *"Ah, I'm gonna be one of his helpers. It's just such a slap in the face, y'know?"*<br>*"He's not even jolly, it's all political."*<br>*"Sandy! Hi! C'mon in! (She enters, followed by a young boy and a younger girl)...You brought your kids."*<br>*"Alrightalrightalright. (Kisses him. Ross takes a photo) There."* | ★ **用「slap in the face」比喻被降級**<br>★ **用「it's all political」解釋影視圈的關係運作**<br>★ **被小孩盯著而停下來的尷尬喜劇** |
+| [[s01e12]] | 撞倒桌子卻用「That's the rule」耍賴；鼓勵 Ross 搶先追 Rachel | "Yes, now is when you swoop! ...You're like, like the anti-Paolo!" | 把感情問題說成「反 Paolo」的策略；口語標誌是疊字「like, like」 |
 
 ### 他的口語統計特徵
 
@@ -66,7 +67,6 @@ sources: [raw/transcripts/s01e01.md]
 | **重複祈使句** | 「C'mon, sit. Just sit down, sit.」— 用重複安撫對方（[[s01e04]]） |
 | **毫無修飾的誠實** | 「There's gotta be something wrong with him!」（[[s01e01]]） |
 | **舞台演員的自我指涉** | 「I think his butt would be angry here」（[[s01e06]]） |
-| [[s01e12]] | 撞倒桌子卻用「That's the rule」耍賴；鼓勵 Ross 搶先追 Rachel | "Yes, now is when you swoop! ...You're like, like the anti-Paolo!" | 把感情問題說成「反 Paolo」的策略；口語標誌是疊字「like, like」 |
 
 ### 學習建議
 

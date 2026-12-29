@@ -98,7 +98,6 @@ tags: [disagreement, politeness, intermediate]
 | [[s01e03]] | *"No, no, no. They say it's the same as the distance from the tip of a guy's thumb to the tip of his index finger."* | [[monica]] | ★ **No, no, no 三连 + 冷笑话** |
 | [[s01e06]] | *"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-"* | [[ross]] | 中等：用「学术词」把话题引开 |
 | [[s01e02]] | *"I just don't wanna give them any more ammunition than they already have."* | [[monica]] | ★ 用「战略」理由反对 |
-| [[s01e02]] | *"I just don't wanna give them any more ammunition than they already have."* | [[monica]] | ★ 用「战略」理由反对 |
 | [[s01e07]] | *"No, no, no. Technically the... sex is not... being had, but that's... see, that's not the point."* | [[ross]] | ★ **用繞圈的否定掩飾真正要說的話** |
 | [[s01e07]] | *"No, no, no. I'm not in the zone."* | [[ross]] | ★ **No 三連 + 單純否認**（沒有理由） |
 
@@ -121,7 +120,6 @@ tags: [disagreement, politeness, intermediate]
 | [[s01e06]] | *"So explain something to me here, uh, what kind of a relationship do you imagine us having?"* | [[chandler]] | ★ 反问逼对方交代 |
 | [[s01e05]] | *"Why would someone do that?! ...One might wonder."* | [[monica]] | ★ 反问 + 补一句内涵 |
 | [[s01e06]] | *"Why can't we just have what we have now?"* | [[aurora]] | ★ 反问隐藏真实需求 |
-| [[s01e06]] | *"Why can't we just have what we have now?"* | [[aurora]] | ★ 反问隐藏真实需求 |
 | [[s01e08]] | *"Do you think things would have been better if you'd just told her the truth?"* | [[monica]] | ★★ **用反問逼對方表明立場** |
 | [[s01e08]] | *"Define fun."* | [[monica]] | ★★ **兩個字的反問** — 全劇最精簡的追問 |
 | [[s01e08]] | *"You don't think I could get a Brian?"* | [[chandler]] | ★ **用反問把對方的判斷反彈回去** |
@@ -132,9 +130,7 @@ tags: [disagreement, politeness, intermediate]
 |----|----------|--------|------|
 | [[s01e06]] | *"Well, y'know, monogamy can be a, uh, tricky concept. I mean, anthropologically speaking-"* | [[ross]] | ★ **用学术词假装在讨论，其实是不想回答** |
 | [[s01e02]] | *"Marsha, these are cave people. Okay? They have issues like 'Gee, that glacier's getting kinda close.' See?"* | [[ross]] | ★ 用类比回避真实问题 |
-| [[s01e02]] | *"Marsha, these are cave people. Okay? They have issues like 'Gee, that glacier's getting kinda close.' See?"* | [[ross]] | ★ 用类比回避真实问题 |
 | [[s01e07]] | *"Probably. But you know, I'll tell you something. Passion is way overrated."* | [[ross]] | ★★ **用抽象觀念整句迴避告白** — 本集最典型的學術式逃避 |
-| [[s01e07]] | *"Well, it was the only thing to do there that didn't have a line."* | [[ross]] | ★ 用「事實上的唯一解」岔開話題 |
 | [[s01e07]] | *"Well, it was the only thing to do there that didn't have a line."* | [[ross]] | ★ 用「事實上的唯一解」岔開話題 |
 | [[s01e08]] | *"No, I think some things are better left unsaid. I think it's nicer when people just get along."* | [[mrs-geller]] | ★★ **用「不說比較好」整套結束討論** — 全 vault 最成熟的婉拒 |
 | [[s01e08]] | *"No! Nonono, wait a sec. I may have something in the back."* | [[ross]] | ★ **No + Nonono 雙重否定立刻補救** |

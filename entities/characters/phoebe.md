@@ -57,6 +57,7 @@ sources: [raw/transcripts/s01e01.md]
 | [[s01e08]] | 相信靈魂還在、拿鉛筆懷念 Debbie、替 Chandler 診斷「homosexual hair」 | *"Yeah, you have homosexual hair."*<br>*"Maybe that's 'cause she's not really gone."*<br>*"Hm, I mean maybe no-one ever really goes. Ever since my mom died, every now and then, I get the feeling that she's like right here, y'know?"*<br>*"Y'know, I dunno who this is, but it's not Debbie."* | ★★ **用直白的標籤命名**（homosexual hair）= 她的招牌風格<br>★ **靈性發言**（no-one ever really goes）<br>★ **用一個物件承載思念**（Debbie 與那支鉛筆）<br>★ **「it's not Debbie」= 用玩笑否定感動** |
 | [[s01e09]] | 拿南瓜派揮舞逗 Chandler、提議用火雞聽胎兒說話、吐槽 Underdog 被射下來 | *"Look out, incoming pumpkin pie!"*<br>*"Oh, I believe it. I think the baby can totally hear everything."*<br>*"Yeah, but did they have to shoot him down? I mean, that was just mean."*<br>*"Ooh, you guys have to make a wish."* | ★ **用食物揮舞製造即時喜劇**（incoming pumpkin pie）<br>★ **對荒謬事件保持道德憤怒**（did they have to shoot him down?）<br>★ **掰餅餅的「make a wish」規則** |
 | [[s01e10]] | **本集台詞最多（49 行）**：唱歌唱到一半被科學家搭訕 → 跟 David 談戀愛 → 幫他說服自己 | *"I made a man with eyes of coal... That my mom was dead in the kitchen?"*<br>*"Is it something that you would like to share with the entire group?"*<br>*"he-he's smarter, and gentler, and sweeter... I just- I just wanna be with him all the time."*<br>*"Oh, you are so going to Minsk. You belong in Minsk."* | ★★ **本集是 Phoebe 的主線集**（她主動搭話、主動示愛、主動替對方做決定）<br>★ **用詩歌詞描述悲傷**（I made a man with eyes of coal）<br>★ **「Did I just share too much?」= 尷尬自檢**<br>★ **替對方做決定的溫柔強硬**（You belong in Minsk） |
+| [[s01e12]] | 在按摩院被 Paolo 對了「made a move」；向 Rachel 坦白三件事後才說出真相 | "Three, I make the best oatmeal raisin cookies in the world." | 以專業含蓄的按摩師用語描述尷尬事；緊張時 um 連發 |
 
 ### 她的口語統計特徵
 
@@ -67,7 +68,6 @@ sources: [raw/transcripts/s01e01.md]
 | **否定後立刻更正** | 「not just Freud, it's Freud」— 自我修飾（[[s01e06]]） |
 | **重複追問** | 「Based on this play? ...Based on this play!」（[[s01e05]]） |
 | **直白的荒謬** | 「those stupid soda people gave me seven thousand dollars for the thumb」（[[s01e03]]） |
-| [[s01e12]] | 在按摩院被 Paolo 對了「made a move」；向 Rachel 坦白三件事後才說出真相 | "Three, I make the best oatmeal raisin cookies in the world." | 以專業含蓄的按摩師用語描述尷尬事；緊張時 um 連發 |
 
 ### 學習建議
 
