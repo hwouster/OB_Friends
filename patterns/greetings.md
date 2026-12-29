@@ -184,6 +184,12 @@ tags: [daily-life, high-frequency, beginner-friendly, top-pick]
 - **Ross 抱著派**：「Hey, hello! mmwa! I brought all the books, and Monica sends her love, along with this lasagna.」— 進門先交代「我帶了什麼」
 - **Paolo 打招呼**：「Buon Giorno, Bella Phoebe!」— 義大利語問候直接接英語
 
+### S01E11 — 見面招呼與作家式的寒暄
+- **Rachel**：*"Oh, hi sweetie."* — **hi sweetie** ——見到長輩先用暱稱開門，是社交的暖場
+- **Mrs. Bing**：*"You okay there, slugger?"* — **slugger** 一語雙關：既是稱呼，也預告她「有祕密」
+- **Phoebe**：*"Hey Rach."* — **Hey Rach.** ——縮寫式的熟稔招呼，日常場合最常見
+- **Rachel**：*"Hi! Sorry- sorry we're late, we, uh, kinda just, y'know, lost track of time."* — 道歉式開場——**we're late** 開頭就進入社交協商
+
 ## 相关连结
 - [[contractions]] — "How ya doin'?" 用了缩写
 - [[slangs]] — "What's up" 是 slang

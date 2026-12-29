@@ -135,6 +135,14 @@ tags: [hedge, politeness, intermediate]
 - 直接 → *"We're mainly sexual."*
   **hedge →** Aurora: *"I **suppose** mainly sexual."* ← I suppose 把露骨內容包裝成推測，是本集最漂亮的一次 hedge
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **kinda** — ×4、sorta — 把話說軟的緩衝詞 — Phoebe: *"Oh! And, he's the kinda guy who, when you're talking, he's listening, y'know, and not saying 'Yeah, I understand' but really wondering what you look like naked."* / Phoebe: *"Yeah, we-we feel kinda responsible."*
+- **maybe** — Phoebe: *"Maybe nobody's tried this."* / Joey: *"You don't kiss your friend's mom! Sisters are okay, maybe a hot-lookin' aunt... but not a mom, never a mom!"*
+
+**[[s01e12]]** — The One With the Booze
+- **I guess** — 、sort of、maybe — 委婉表態 — Rachel: *"I guess you don't."*
+- **maybe** — Monica: *"Aunt Syl, stop yelling! All I'm saying is that if you had told me vegetarian lasagna, I would have made vegetarian lasagna. (pauses, listens to person on phone) Well, the meat's only every third layer, maybe you could scrape."*
+
 ## 出现集数
 - [[s01e01]] — maybe 8、kinda 6、probably 4
 - [[s01e02]] — kinda 4、a little 3

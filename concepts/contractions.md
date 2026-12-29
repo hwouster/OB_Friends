@@ -162,6 +162,15 @@ tags: [contraction, high-frequency, spoken-english]
 - Q3: 写完整：I ____ go now.
 - A3: I gotta go now.（我现在得走了）
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **y'know** — ×17（本集最高）— 幾乎每一句都在用 — Phoebe: *"Oh! And, he's the kinda guy who, when you're talking, he's listening, y'know, and not saying 'Yeah, I understand' but really wondering what you look like naked."* / Chandler: *"Y'know, we don't have to watch this. Weekend At Bernie's is on Showtime, HBO, and Cinemax."* / Jay Leno: *"Y'know, don't take this wrong, I-I just don't see you a-as a mom, somehow.. I don't mean that, I don't mean that bad..."* / Rachel: *"Hi! Sorry- sorry we're late, we, uh, kinda just, y'know, lost track of time."*
+- **c'mon** — Joey: *"C'mon, she's your mom!"* / Ross: *"C'mon, Chandler, I love your mom. I think she's a blast."*
+- **gimme** — Mrs. Bing: *"Oooh, c'mon, shut up, it's fun. Gimme a hug. (They both sit down) Well, I think we're ready for some tequila."*
+
+**[[s01e12]]** — The One With the Booze
+- **don't** — ×18、it's ×15、you're ×11 — 最高頻的三個縮寫 — Joey: *"How come you don't live with Mommy? (pause; shows Ross less than amused) How come Mommy lives with that other lady? (pause; Ross still looks less than amused; Joey smiling) What's a lesbian? (playfully hits Ross)"* / Carol: *"Don't you want to know about the sex?"* / Ross: *"No, no, no, no, no, I don't want to know, absolutely not. I think, you know, I think you should know until you look down there, and say, oop, there it is! (pauses) Or isn't..."*
+- **it's** — Rachel: *"Honey, you can say it, Poconos, Poconos, it's like Poc-o-nos"* / Chandler: *"Ah, it's just a weekend, big deal!"*
+
 ## 出现集数
 - [[s01e01]] — gotta（Joey）、'cause（Phoebe）
 - [[s01e02]] — gonna ×15（本集最高密度）

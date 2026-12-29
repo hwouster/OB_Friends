@@ -204,6 +204,12 @@ Phoebe 的看手相是全剧最稳定的闲聊仪式（她每次都用「(readin
 - **Phoebe 三件事自我介紹**：「there are three things that you should know about me. One, my friends are the most important thing in my life, two, I never lie, and three, I make the best oatmeal raisin cookies in the world.」— **用編號列舉建立好感**
 - **Monica 的職業疑問**：「Aunt Syl, I did this as a favor, I am not a caterer.」— 用「I am not X」劃清界線
 
+### S01E11 — 作家式閒聊與自嘲
+- **Rachel**：*"Yeah. Thought I'd give it a shot. I'm still on the first chapter. Now, do you think his 'love stick can be liberated from its denim prison'?"* — **Thought I'd give it a shot** ——謙虛式自我介紹，開頭就把期待壓低
+- **Mrs. Bing**：*"Oh, Ross, listen to me. I have sold a hundred million copies of my books, and y'know why?"* — 用**銷量**開場自我介紹——Mrs. Bing 的炫耀永遠是數字先行
+- **Chandler**：*"Y'know, of all my friends, no-one knows the crap I go through with my mom more than you."* — **the crap I go through** ——與至親相處的疲憊感，是抱怨型閒聊
+- **Phoebe**：*"What about Glen? He could be a Glen."* — **What about Glen? He could be a Glen.** ——把陌生人拉進對話的提問法
+
 ## 相关连结
 - [[fillers]] — 闲聊的填充引擎（uh 122 次）
 - [[greetings]] — 闲聊的开场与收尾

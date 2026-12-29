@@ -177,6 +177,11 @@ tags: [disagreement, politeness, intermediate]
 - **假設性擔憂**：「Well, it's a pretty big commitment, I mean, what if one of us wants to move out?」（Chandler 對合買桌子的顧慮）
 - **情緒性宣洩**：「I am so sick of guys. I don't want to look at another guy, I don't want to think about another guy.」（Rachel 宣布戒男人）
 
+### S01E11 — 反駁與辯解
+- **Ross**：*"No! Okay, you mean, you're not gonna talk to her, you're not gonna tell her how you feel?"* — **you're not gonna talk to her** ——用將來式表達當下的情緒決斷
+- **Chandler**：*"You can say that because she's not your mom."* — **You can say that because she's not your mom.** ——以「你可以說，因為…」反擊對方的特權
+- **Joey**：*"You don't kiss your friend's mom! Sisters are okay, maybe a hot-lookin' aunt... but not a mom, never a mom!"* — **Joey Code** 的邏輯推演——用一套虛構規則解釋禁忌
+
 ## 相关连结
 - [[hedges]] — 软式不同意必配 hedge
 - [[discourse-markers]] — Well, / Look, / C'mon, 是不同意的开场

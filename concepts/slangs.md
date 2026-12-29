@@ -120,6 +120,15 @@ tags: [slang, casual, spoken-english]
 
 ---
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **Bizarro World** — Joey Code、secondary character、complication — 本集自創語 — Joey: *"In Bizarro World!! You broke the code!"*
+- **code** — Joey: *"Chandler, I didn't kiss her, he did! (To Ross) See what happens when you break the code?"*
+- **slugger** — Mrs. Bing: *"You okay there, slugger?"*
+
+**[[s01e12]]** — The One With the Booze
+- **lesbian** — 、pig、booze — 本集用語 — Joey: *"How come you don't live with Mommy? (pause; shows Ross less than amused) How come Mommy lives with that other lady? (pause; Ross still looks less than amused; Joey smiling) What's a lesbian? (playfully hits Ross)"*
+- **pig** — Rachel: *"I don't know...right, he's the pig!"* / Rachel: *"Oh, God, he's such a pig,"*
+
 ## 出现集数
 - [[s01e01]] — "Oh my God"（Joey）、"C'mon"（Joey）、"Cookie?"（Chandler）、"Sweetie"（Monica）
 - [[s01e02]] — gonna ×15、口語密度高

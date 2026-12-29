@@ -118,6 +118,16 @@ tags: [filler, discourse-marker, casual]
 - Phoebe: *"Oh, ok, you know what I don't get? The way guys can do so many mean things..."*
 - Chandler: *"No, I know, but it's just so hard, you know? I mean, you're sitting there..."*
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **I mean** — y'know ×17、Uh ×6、I mean ×4 — Mrs. Bing 的作家式口語 — Monica: *"Why did I 'woo-hoo'? I mean, what was I hoping would happen? That-that he'd turn round and say 'I love that sound, I must have you now'?"* / Monica: *"I wish we at least knew his name... Look at that face. I mean, even sleeping, he looks smart. I bet he's a lawyer."*
+- **well** — Chandler: *"Yeah, well, you wouldn't think it was cool if you're eleven years old and all your friends are passing around page 79 of 'Mistress Bitch.'"* / Chandler: *"Well, I think you need to come out of your shell just a little."*
+- **actually** — Phoebe: *"Well, actually it's just from me."*
+
+**[[s01e12]]** — The One With the Booze
+- **um** — ×12、uh ×6、like ×9 — Phoebe 緊張時的 um 連發 — Ross: *"The sex? (chuckles) Um, I'm having enough trouble with the image of you and Susan together, when you throw in Tanya (miming washing hair, that's the best I could think of), yaw..."* / Phoebe: *"Um, that's really your decision, I mean, some people prefer, you know, to take off...oh whoops! You're being naked!"* / Phoebe: *"Um, um, Rachel can we talk for a sec?"*
+- **uh** — Carol: *"Uh, that's our friend Tanya."* / Ross: *"Uh, never mind, I don't want to know."*
+- **like** — Ross: *"Yup! You could plunk me down in the middle of any woman's uterus, no compass, and I can find my way out of there like that!"* / Joey: *"Hey Ross, listen, you know that right now, your baby's only this big? (measures about 2 inches with his thumb and index finger) This is your baby. (in baby-like voice) Hi Daddy!"*
+
 ## 出现集数
 - [[s01e01]] — um 18、like 9、I mean 6
 - [[s01e02]] — uh 27（本集最高）、um 19

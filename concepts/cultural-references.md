@@ -102,6 +102,14 @@ Friends 大量引用美国 90 年代的流行文化（电影、音乐、政治�
 - **好萊塢產業內幕**（Estelle Leonard / butt double）— 諷刺經紀與選角生態
 - **地理**（Brooklyn / Yammon）— 紐約本地梗
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **Weekend At Bernie's** — 、Showtime/HBO/Cinemax、Paolo — Chandler: *"Y'know, we don't have to watch this. Weekend At Bernie's is on Showtime, HBO, and Cinemax."*
+- **Paolo** — Mrs. Bing: *"No. Because I know how to write men that women fall in love with. Believe me, I cannot sell a Paolo. People will not turn three hundred twenty-five pages for a Paolo. C'mon, the guy's a secondary character, a, y'know, complication you eventually kill off."* / Chandler: *"I can't believe it. Paolo kissed my mom?"*
+
+**[[s01e12]]** — The One With the Booze
+- **Buon Giorno** — 、Lasagna、Massage Parlor — Paolo: *"Buon Giorno, Bella Phoebe!"*
+- **lasagna** — Monica: *"Aunt Syl, stop yelling! All I'm saying is that if you had told me vegetarian lasagna, I would have made vegetarian lasagna. (pauses, listens to person on phone) Well, the meat's only every third layer, maybe you could scrape."*
+
 ## 出现集数
 - [[s01e01]] — Rachel 的 Blockbuster 打工、中央咖啡館初登場
 - [[s01e02]] — 產檢、醫療文化

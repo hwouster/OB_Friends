@@ -228,6 +228,11 @@ tags: [workplace, professional, intermediate, top-pick]
 - **Ross 的面試式用語**：「I think what you need is to develop a more sophisticated screening process.」— screening process = 篩選流程
 - **Chandler 的合資顧慮**：「it's a pretty big commitment」— commitment = 把錢與未來綁在一起的投入
 
+### S01E11 — 作家訪談與出版業的職場語
+- **Jay Leno**：*"...Now what is this about you-you being arrested i-in London? What is that all about?"* — 採訪式追問——**you being arrested in London?** 略帶冒犯的娛樂產業提問
+- **Mrs. Bing**：*"No. Because I know how to write men that women fall in love with. Believe me, I cannot sell a Paolo. People will not turn three hundred twenty-five pages for a Paolo. C'mon, the guy's a secondary character, a, y'know, complication you eventually kill off."* — 用**頁數**講出版業：*People will not turn three hundred twenty-five pages for a Paolo.*
+- **Chandler**：*"Y'know, we don't have to watch this. Weekend At Bernie's is on Showtime, HBO, and Cinemax."* — **Showtime, HBO, and Cinemax** ——把三個頻道串成一氣呵成的抱怨
+
 ## 相关连结
 - [[hedges]] — 职场 hedge 必备
 - [[discourse-markers]] — 会议必备

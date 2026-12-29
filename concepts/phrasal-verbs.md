@@ -115,6 +115,16 @@ tags: [phrasal-verb, intermediate, must-know]
 - Chandler: *"Thank God you didn't try to fan out the magazines."* ← fan out 在日常語境裡指「不用攤開（保持整齊）」
 - Joey: *"Yeah, they said I acted too much with it."* ← 導演批評演員的職場用語
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **grow up** — look at ×3、grow up ×3、talk to ×2 — 本集片語動詞回升 — Joey: *"No, no. He said ”When are you gonna grow up and start being a mom?”"* / Joey: *"Then she came back with ”The question is, when are you gonna grow up and realise I have a bomb?”"*
+- **look at** — Monica: *"I wish we at least knew his name... Look at that face. I mean, even sleeping, he looks smart. I bet he's a lawyer."* / Phoebe: *"Look at you! How, how do you feel?"*
+- **come out of** — Chandler: *"Well, I think you need to come out of your shell just a little."*
+- **go through** — Chandler: *"Y'know, of all my friends, no-one knows the crap I go through with my mom more than you."*
+
+**[[s01e12]]** — The One With the Booze
+- **move out** — ×3、split it、make out of、heat up — Chandler: *"Well, it's a pretty big commitment, I mean, what if one of us wants to move out?"*
+- **split it** — Joey: *"Ok, ok, How about if we split it?"*
+
 ## 出现集数
 - [[s01e01]] — go out with、walk out on、figure out、calm down（本 vault 片語動詞最密集的集）
 - [[s01e02]] — come over / come by

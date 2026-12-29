@@ -134,6 +134,14 @@ tags: [discourse-marker, advanced, conversation-flow]
 **[[s01e02]]** — Well 17 次 / Anyway 8 次
 - 六集裡 Well 密度與 [[s01e05]] 並列最高
 
+**[[s01e11]]** — The One With Mrs. Bing
+- **so** — anyway / so / I mean — 對話轉場的主力 — Rachel: *"Chandler, I gotta tell you, I love your mom's books! I love her books! I cannot get on a plane without one! I mean, this is so cool!"* / Ross: *"Ah, so then his plane didn't explode in a big ball of fire?... Just a dream I had- but, phew."* / Jay Leno: *"Alright, so now you're doing this whole book tour thing, how is that going?"*
+
+**[[s01e12]]** — The One With the Booze
+- **so** — 、well、okay — 轉場與思考停頓 — Monica: *"So, did I hear Poconos?"* / Carol: *"So, I got the results of the amnio today."* / Susan: *"So, so, did you hear?"*
+- **well** — Monica: *"Aunt Syl, stop yelling! All I'm saying is that if you had told me vegetarian lasagna, I would have made vegetarian lasagna. (pauses, listens to person on phone) Well, the meat's only every third layer, maybe you could scrape."* / Susan: *"Oh, well, is it what we thought it would be?"*
+- **okay** — Phoebe: *"Oh, okay, I don't know what you just said, so let's get started."* / Monica: *"We should get over there and see if she's okay. (switching places with Ross) Just one...second! Score! (Monica scores, high-fives with Ross) Game! Come on."*
+
 ## 出现集数
 - [[s01e01]] — Well 10、Look 7、Anyway 7
 - [[s01e02]] — Well 17、Anyway 8、So 7

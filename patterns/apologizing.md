@@ -163,6 +163,11 @@ How can I make it up to you? (弥补)
 - **互相推卸**：「No, I'm sorry! No I'm sorry! No I'm sorry!」— 兩人同時道歉造成喜劇效果
 - **一起定罪**：「I don't know...right, he's the pig!」／「Such a pig!」— 道歉不成反而一起罵人
 
+### S01E11 — Mrs. Bing 的道歉四段式
+- **Mrs. Bing**：*"Really stupid. And I don't even know how it happened. I'm sorry, honey, I promise it will never happen again. Are we okay now?"* — **道歉 → 自我貶低 → 保證 → 請求確認** 的完整四段式，本集最完整的一次道歉
+- **Ross**：*"Yeah, um, I don't know if you noticed, but he had a lot to drink, and you know how he gets when he's drun..uh... (He has caught sight of Joey scowling at him) I can't do this, I did it, it was me, I'm sorry, I kissed your mom."* — **I did it, it was me** ——先認罪再道歉，最誠實也最無處可躲的版本
+- **Monica**：*"Oh, sorry."* — **Oh, sorry.** ——兩個字的極簡道歉，日常場合的最小單位
+
 ## 相关连结
 - [[hedges]] — 道歉的 hedge 版本（I'm sorta sorry）
 - [[patterns/disagreeing]] — 拒绝别人时先加 sorry
